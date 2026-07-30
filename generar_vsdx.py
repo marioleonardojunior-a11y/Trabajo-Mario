@@ -316,11 +316,7 @@ def build_page():
         shapes.append(card_label(ids, f"card_{i}_b", pts[-1], pts[-2], c_to))
 
         # Nombre de la relacion sobre el tramo mas largo
-        best, best_len = 0, -1.0
-        for k in range(len(pts) - 1):
-            seg = ((pts[k + 1][0] - pts[k][0]) ** 2 + (pts[k + 1][1] - pts[k][1]) ** 2) ** 0.5
-            if seg > best_len:
-                best_len, best = seg, k
+        best = M.label_segment(pts)
         mx = (pts[best][0] + pts[best + 1][0]) / 2
         my = (pts[best][1] + pts[best + 1][1]) / 2
         w, h = 1.5, 0.20
@@ -336,53 +332,43 @@ def build_page():
 
     # Titulo
     shapes.append(
-        text_shape(ids, "titulo", 1.8, M.PAGE_H - 1.35, 20.0, 0.45,
+        text_shape(ids, "titulo", 1.5, M.PAGE_H - 1.30, 24.0, 0.50,
                    [CHAR_TITLE], [(0, M.TITLE)], halign=0, valign=1)
     )
     shapes.append(
-        text_shape(ids, "subtitulo", 1.8, M.PAGE_H - 1.72, 24.0, 0.28,
+        text_shape(ids, "subtitulo", 1.5, M.PAGE_H - 1.72, 26.0, 0.30,
                    [CHAR_SUB], [(0, M.SUBTITLE)], halign=0, valign=1)
     )
 
     # Leyenda
-    lg_left, lg_bottom, lg_w, lg_h = 1.8, 2.4, 9.6, 3.9
+    lg_left, lg_bottom, lg_w, lg_h = M.LEGEND_BOX
     shapes.append(
         text_shape(ids, "leyenda_marco", lg_left, lg_bottom, lg_w, lg_h,
                    [CHAR_LEGEND], [(0, "")], fill="#FBFBFD", line="#B9C4CF")
     )
-    leg_runs = [CHAR_LEGEND_B] + [CHAR_LEGEND] * 7
-    leg_lines = [
-        "Leyenda",
-        "PK   clave primaria  (negrita y subrayada)",
-        "FK   clave ajena  (cursiva)",
-        "PF   clave primaria compuesta y a la vez ajena",
-        "UK   clave alternativa / unique",
-        "1 — N   uno a muchos          1 — 1   uno a uno",
-        "Borde discontinuo:  entidad debil / asociativa",
-        "Color del encabezado:  area funcional del subsistema",
-    ]
-    parts = [(i, ln + ("\n" if i < len(leg_lines) - 1 else "")) for i, ln in enumerate(leg_lines)]
+    leg_runs = [CHAR_LEGEND_B] + [CHAR_LEGEND] * (len(M.LEGEND) - 1)
+    parts = [(i, ln + ("\n" if i < len(M.LEGEND) - 1 else ""))
+             for i, ln in enumerate(M.LEGEND)]
     shapes.append(
-        text_shape(ids, "leyenda_texto", lg_left + 0.25, lg_bottom + 0.2,
-                   lg_w - 0.5, lg_h - 0.4, leg_runs, parts, halign=0, valign=0)
+        text_shape(ids, "leyenda_texto", lg_left + 0.22, lg_bottom + 0.2,
+                   lg_w - 0.44, lg_h - 0.4, leg_runs, parts, halign=0, valign=0)
     )
 
-    # Areas funcionales (muestras de color)
-    y = lg_bottom - 0.55
-    x = lg_left
+    # Areas funcionales (muestras de color), apiladas al pie de la leyenda
+    y = lg_bottom + 0.32 + 0.30 * (len(M.AREAS) - 1)
     for key, (hdr, body, label) in M.AREAS.items():
         shapes.append(
-            text_shape(ids, f"area_{key}", x, y, 0.3, 0.2, [CHAR_LEGEND], [(0, "")],
-                       fill=hdr, line=hdr)
+            text_shape(ids, f"area_{key}", lg_left + 0.24, y, 0.26, 0.17,
+                       [CHAR_LEGEND], [(0, "")], fill=hdr, line=hdr)
         )
         shapes.append(
-            text_shape(ids, f"area_lbl_{key}", x + 0.38, y - 0.02, 2.1, 0.24,
+            text_shape(ids, f"area_lbl_{key}", lg_left + 0.60, y - 0.04, 4.6, 0.25,
                        [CHAR_LEGEND], [(0, label)], halign=0, valign=1)
         )
-        x += 2.6
+        y -= 0.30
 
     # Notas / reglas de negocio
-    nt_left, nt_bottom, nt_w, nt_h = 12.4, 2.4, 12.6, 3.9
+    nt_left, nt_bottom, nt_w, nt_h = M.NOTES_BOX
     shapes.append(
         text_shape(ids, "notas_marco", nt_left, nt_bottom, nt_w, nt_h,
                    [CHAR_LEGEND], [(0, "")], fill="#FBFBFD", line="#B9C4CF")
@@ -392,8 +378,8 @@ def build_page():
         (i, ln + ("\n" if i < len(M.NOTES) - 1 else "")) for i, ln in enumerate(M.NOTES)
     ]
     shapes.append(
-        text_shape(ids, "notas_texto", nt_left + 0.25, nt_bottom + 0.2,
-                   nt_w - 0.5, nt_h - 0.4, note_runs, note_parts, halign=0, valign=0)
+        text_shape(ids, "notas_texto", nt_left + 0.22, nt_bottom + 0.18,
+                   nt_w - 0.44, nt_h - 0.36, note_runs, note_parts, halign=0, valign=0)
     )
 
     return shapes

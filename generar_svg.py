@@ -60,11 +60,7 @@ def build():
             cy = pt[1] + uy * 0.26 + ux * 0.14
             o.append(f'<text class="card" x="{X(cx)}" y="{Y(cy) + 3}">{txt}</text>')
 
-        best, best_len = 0, -1.0
-        for k in range(len(p) - 1):
-            seg = ((p[k + 1][0] - p[k][0]) ** 2 + (p[k + 1][1] - p[k][1]) ** 2) ** 0.5
-            if seg > best_len:
-                best_len, best = seg, k
+        best = M.label_segment(p)
         mx = (p[best][0] + p[best + 1][0]) / 2
         my = (p[best][1] + p[best + 1][1]) / 2
         label = rel["name"]
@@ -116,48 +112,39 @@ def build():
             y -= M.ATTR_H
 
     # --- Titulo ---
-    o.append(f'<text class="ttl" x="{X(1.8)}" y="{Y(M.PAGE_H - 1.05)}">'
+    o.append(f'<text class="ttl" x="{X(1.5)}" y="{Y(M.PAGE_H - 1.00)}">'
              f'{escape(M.TITLE)}</text>')
-    o.append(f'<text class="stl" x="{X(1.8)}" y="{Y(M.PAGE_H - 1.48)}">'
+    o.append(f'<text class="stl" x="{X(1.5)}" y="{Y(M.PAGE_H - 1.48)}">'
              f'{escape(M.SUBTITLE)}</text>')
 
     # --- Leyenda ---
-    lg_l, lg_b, lg_w, lg_h = 1.8, 2.4, 9.6, 3.9
+    lg_l, lg_b, lg_w, lg_h = M.LEGEND_BOX
     o.append(f'<rect x="{X(lg_l)}" y="{Y(lg_b + lg_h)}" width="{X(lg_w)}" '
              f'height="{X(lg_h)}" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>')
-    leg = [
-        ("lgb", "Leyenda"),
-        ("lg", "PK   clave primaria  (negrita y subrayada)"),
-        ("lg", "FK   clave ajena  (cursiva)"),
-        ("lg", "PF   clave primaria compuesta y a la vez ajena"),
-        ("lg", "UK   clave alternativa / unique"),
-        ("lg", "1 — N   uno a muchos          1 — 1   uno a uno"),
-        ("lg", "Borde discontinuo:  entidad debil / asociativa"),
-        ("lg", "Color del encabezado:  area funcional del subsistema"),
-    ]
-    yy = lg_b + lg_h - 0.36
-    for cls, txt in leg:
-        o.append(f'<text class="{cls}" x="{X(lg_l + 0.25)}" y="{Y(yy)}">{escape(txt)}</text>')
-        yy -= 0.42
+    yy = lg_b + lg_h - 0.30
+    for i, txt in enumerate(M.LEGEND):
+        cls = "lgb" if i == 0 else "lg"
+        o.append(f'<text class="{cls}" x="{X(lg_l + 0.22)}" y="{Y(yy)}">{escape(txt)}</text>')
+        yy -= 0.30
 
-    xx = lg_l
-    ay = lg_b - 0.55
+    ay = lg_b + 0.32 + 0.30 * (len(M.AREAS) - 1)
     for key, (hc, bc, label) in M.AREAS.items():
-        o.append(f'<rect x="{X(xx)}" y="{Y(ay + 0.2)}" width="{X(0.3)}" '
-                 f'height="{X(0.2)}" fill="{hc}"/>')
-        o.append(f'<text class="lg" x="{X(xx + 0.38)}" y="{Y(ay + 0.04)}">'
+        o.append(f'<rect x="{X(lg_l + 0.24)}" y="{Y(ay + 0.17)}" width="{X(0.26)}" '
+                 f'height="{X(0.17)}" fill="{hc}"/>')
+        o.append(f'<text class="lg" x="{X(lg_l + 0.60)}" y="{Y(ay + 0.02)}">'
                  f'{escape(label)}</text>')
-        xx += 2.6
+        ay -= 0.30
 
     # --- Notas ---
-    nt_l, nt_b, nt_w, nt_h = 12.4, 2.4, 12.6, 3.9
+    nt_l, nt_b, nt_w, nt_h = M.NOTES_BOX
     o.append(f'<rect x="{X(nt_l)}" y="{Y(nt_b + nt_h)}" width="{X(nt_w)}" '
              f'height="{X(nt_h)}" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>')
-    yy = nt_b + nt_h - 0.36
+    paso = (nt_h - 0.46) / max(len(M.NOTES) - 1, 1)
+    yy = nt_b + nt_h - 0.30
     for i, ln in enumerate(M.NOTES):
         cls = "lgb" if i == 0 else "lg"
-        o.append(f'<text class="{cls}" x="{X(nt_l + 0.25)}" y="{Y(yy)}">{escape(ln)}</text>')
-        yy -= 0.245
+        o.append(f'<text class="{cls}" x="{X(nt_l + 0.22)}" y="{Y(yy)}">{escape(ln)}</text>')
+        yy -= paso
 
     o.append("</svg>")
     return "\n".join(o)
