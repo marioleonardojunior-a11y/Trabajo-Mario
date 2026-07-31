@@ -354,18 +354,30 @@ def build_page():
                    lg_w - 0.44, lg_h - 0.4, leg_runs, parts, halign=0, valign=0)
     )
 
-    # Areas funcionales (muestras de color), apiladas al pie de la leyenda
-    y = lg_bottom + 0.32 + 0.30 * (len(M.AREAS) - 1)
+    # Areas funcionales: caja propia, con cada fila colocada explicitamente
+    ar_left, ar_bottom, ar_w, ar_h = M.AREAS_BOX
+    shapes.append(
+        text_shape(ids, "areas_marco", ar_left, ar_bottom, ar_w, ar_h,
+                   [CHAR_LEGEND], [(0, "")], fill="#FBFBFD", line="#B9C4CF")
+    )
+    paso = (ar_h - 0.5) / (len(M.AREAS) + 1)
+    y = ar_bottom + ar_h - 0.20 - 0.28
+    shapes.append(
+        text_shape(ids, "areas_titulo", ar_left + 0.22, y, ar_w - 0.44, 0.28,
+                   [CHAR_LEGEND_B], [(0, "Areas funcionales")], halign=0, valign=1)
+    )
+    y -= paso * 1.4
     for key, (hdr, body, label) in M.AREAS.items():
         shapes.append(
-            text_shape(ids, f"area_{key}", lg_left + 0.24, y, 0.26, 0.17,
+            text_shape(ids, f"area_{key}", ar_left + 0.24, y, 0.30, 0.20,
                        [CHAR_LEGEND], [(0, "")], fill=hdr, line=hdr)
         )
         shapes.append(
-            text_shape(ids, f"area_lbl_{key}", lg_left + 0.60, y - 0.04, 4.6, 0.25,
+            text_shape(ids, f"area_lbl_{key}", ar_left + 0.68, y - 0.04,
+                       ar_w - 0.92, 0.28,
                        [CHAR_LEGEND], [(0, label)], halign=0, valign=1)
         )
-        y -= 0.30
+        y -= paso
 
     # Notas / reglas de negocio
     nt_left, nt_bottom, nt_w, nt_h = M.NOTES_BOX

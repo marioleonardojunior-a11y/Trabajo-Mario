@@ -1,728 +1,1069 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="3456.0" height="2376.0" viewBox="0 0 3456.0 2376.0" font-family="Calibri, Carlito, DejaVu Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="4104.0" height="2898.72" viewBox="0 0 4104.0 2898.72" font-family="Calibri, Carlito, DejaVu Sans, sans-serif">
 <style>.hdr{font-weight:700;fill:#fff;font-size:9.7px}.sub{font-style:italic;fill:#E3ECF5;font-size:6.1px}.pk{font-weight:700;text-decoration:underline;font-size:7.6px;fill:#1A1A1A}.fk{font-style:italic;font-size:7.6px;fill:#1A1A1A}.at{font-size:7.6px;fill:#1A1A1A}.nt{font-style:italic;font-size:6.1px;fill:#8A8A8A}.card{font-weight:700;fill:#B02418;font-size:8.3px;text-anchor:middle}.rel{font-style:italic;fill:#44586B;font-size:6.8px;text-anchor:middle}.ttl{font-weight:700;fill:#1F3864;font-size:18.7px}.stl{fill:#5A6B7B;font-size:9.7px}.lg{font-size:7.9px;fill:#1A1A1A}.lgb{font-weight:700;font-size:8.6px;fill:#1F3864}</style>
-<rect width="3456.0" height="2376.0" fill="#FFFFFF"/>
-<polyline points="669.6,324.0 525.6,324.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="650.88" y="337.08">1</text>
-<text class="card" x="544.32" y="316.92">N</text>
-<rect x="577.1" y="311.5" width="41.0" height="10" fill="#FFFFFF"/>
-<text class="rel" x="597.6" y="319.5">dispone de</text>
-<polyline points="1087.2,324.0 1231.2,324.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1105.92" y="316.92">1</text>
-<text class="card" x="1212.48" y="337.08">N</text>
-<rect x="1135.4" y="311.5" width="47.599999999999994" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1159.2" y="319.5">se divide en</text>
-<polyline points="1648.8,324.0 1792.8,324.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1667.52" y="316.92">1</text>
-<text class="card" x="1774.08" y="337.08">N</text>
-<rect x="1703.6" y="311.5" width="34.4" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1720.8" y="319.5">contiene</text>
-<polyline points="899.28,553.68 899.28,640.8 1306.37,640.8 1306.37,698.4" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="909.36" y="575.4">1</text>
-<text class="card" x="1296.29" y="682.68">N</text>
-<rect x="1079.02" y="628.3" width="47.599999999999994" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1102.82" y="636.3">es inicio de</text>
-<polyline points="982.8,553.68 982.8,612.0 1364.83,612.0 1364.83,698.4" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="992.88" y="575.4">1</text>
-<text class="card" x="1354.75" y="682.68">N</text>
-<rect x="1148.37" y="599.5" width="50.9" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1173.82" y="607.5">es destino de</text>
-<polyline points="1855.44,445.68 1855.44,612.0 1573.63,612.0 1573.63,698.4" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1865.52" y="467.4">1</text>
-<text class="card" x="1563.55" y="682.68">N</text>
-<rect x="1692.3899999999999" y="599.5" width="44.3" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1714.54" y="607.5">embarca por</text>
-<polyline points="2396.16,532.08 2396.16,640.8 1728.0,640.8 1728.0,756.0 1648.8,756.34" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="2406.24" y="553.8">1</text>
-<text class="card" x="1667.48" y="749.18">N</text>
-<rect x="2049.83" y="628.3" width="24.5" height="10" fill="#FFFFFF"/>
-<text class="rel" x="2062.08" y="636.3">opera</text>
-<polyline points="2563.2,532.08 2563.2,698.4" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="2573.28" y="553.8">1</text>
-<text class="card" x="2553.12" y="682.68">N</text>
-<rect x="2541.0499999999997" y="602.74" width="44.3" height="10" fill="#FFFFFF"/>
-<text class="rel" x="2563.2" y="610.74">posee flota</text>
-<polyline points="2916.0,864.0 2772.0,864.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="2897.28" y="877.08">1</text>
-<text class="card" x="2790.72" y="856.92">N</text>
-<rect x="2818.55" y="851.5" width="50.9" height="10" fill="#FFFFFF"/>
-<text class="rel" x="2844.0" y="859.5">es del modelo</text>
-<polyline points="2354.4,936.0 1648.8,936.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="2335.68" y="949.08">1</text>
-<text class="card" x="1667.52" y="928.92">N</text>
-<rect x="1989.35" y="923.5" width="24.5" height="10" fill="#FFFFFF"/>
-<text class="rel" x="2001.6" y="931.5">cubre</text>
-<polyline points="1231.2,900.0 1087.2,900.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1212.48" y="913.08">1</text>
-<text class="card" x="1105.92" y="892.92">N</text>
-<rect x="1145.3" y="887.5" width="27.799999999999997" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1159.2" y="895.5">admite</text>
-<polyline points="525.6,864.0 669.6,864.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="544.32" y="856.92">1</text>
-<text class="card" x="650.88" y="877.08">N</text>
-<rect x="582.0500000000001" y="851.5" width="31.099999999999998" height="10" fill="#FFFFFF"/>
-<text class="rel" x="597.6" y="859.5">realiza</text>
-<polyline points="774.0,1036.08 774.0,1202.4 358.56,1202.4 358.56,1288.8" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="784.08" y="1057.8">1</text>
-<text class="card" x="348.48" y="1273.08">1</text>
-<rect x="552.38" y="1189.9" width="27.799999999999997" height="10" fill="#FFFFFF"/>
-<text class="rel" x="566.28" y="1197.9">genera</text>
-<polyline points="950.4,1036.08 950.4,1288.8" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="960.48" y="1057.8">1</text>
-<text class="card" x="940.32" y="1273.08">N</text>
-<rect x="934.85" y="1149.94" width="31.099999999999998" height="10" fill="#FFFFFF"/>
-<text class="rel" x="950.4" y="1157.94">factura</text>
-<polyline points="1440.0,1144.08 1440.0,1288.8" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1450.08" y="1165.8">1</text>
-<text class="card" x="1429.92" y="1273.08">N</text>
-<rect x="1427.75" y="1203.94" width="24.5" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1440.0" y="1211.94">lleva</text>
-<polyline points="1523.52,1792.8 1523.52,1518.48" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1513.44" y="1777.08">1</text>
-<text class="card" x="1533.6" y="1540.2">N</text>
-<rect x="1499.72" y="1643.14" width="47.599999999999994" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1523.52" y="1651.14">participa en</text>
-<polyline points="2437.92,992.88 2437.92,1202.4 2106.0,1202.4 2106.0,1288.8" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="2448.0" y="1014.6">1</text>
-<text class="card" x="2095.92" y="1273.08">N</text>
-<rect x="2258.06" y="1189.9" width="27.799999999999997" height="10" fill="#FFFFFF"/>
-<text class="rel" x="2271.96" y="1197.9">recibe</text>
-<polyline points="1615.39,1792.8 1615.39,1728.0 1943.14,1728.0 1943.14,1648.08" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1605.31" y="1777.08">1</text>
-<text class="card" x="1953.22" y="1669.8">N</text>
-<rect x="1763.71" y="1715.5" width="31.099999999999998" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1779.26" y="1723.5">ejecuta</text>
-<polyline points="669.6,469.89 54.0,469.89 54.0,1692.0 1264.61,1692.0 1264.61,1792.8" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="650.88" y="482.97">1</text>
-<text class="card" x="1254.53" y="1777.08">N</text>
-<rect x="642.0999999999999" y="1679.5" width="34.4" height="10" fill="#FFFFFF"/>
-<text class="rel" x="659.3" y="1687.5">emplea a</text>
-<polyline points="1335.6,1792.8 1335.6,1749.6 1419.12,1749.6 1419.12,1792.8" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="6 4"/>
-<text class="card" x="1325.52" y="1777.08">1</text>
-<text class="card" x="1409.04" y="1777.08">N</text>
-<rect x="1358.51" y="1737.1" width="37.7" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1377.36" y="1745.1">supervisa</text>
-<polyline points="1648.8,1944.0 1792.8,1944.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1667.52" y="1936.92">1</text>
-<text class="card" x="1774.08" y="1957.08">1</text>
-<rect x="1701.95" y="1931.5" width="37.7" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1720.8" y="1939.5">es piloto</text>
-<polyline points="1648.8,2158.26 2282.4,2158.26 2282.4,1978.52 2354.4,1978.52" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1667.52" y="2151.18">1</text>
-<text class="card" x="2335.68" y="1991.6">1</text>
-<rect x="1945.1" y="2145.76" width="41.0" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1965.6" y="2153.76">es azafata</text>
-<polyline points="1231.2,1908.0 1087.2,1908.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="1212.48" y="1921.08">1</text>
-<text class="card" x="1105.92" y="1900.92">N</text>
-<rect x="1142.0" y="1895.5" width="34.4" height="10" fill="#FFFFFF"/>
-<text class="rel" x="1159.2" y="1903.5">acredita</text>
-<polyline points="525.6,1872.0 669.6,1872.0" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
-<text class="card" x="544.32" y="1864.92">1</text>
-<text class="card" x="650.88" y="1885.08">N</text>
-<rect x="572.15" y="1859.5" width="50.9" height="10" fill="#FFFFFF"/>
-<text class="rel" x="597.6" y="1867.5">es hablado en</text>
-<rect x="108.0" y="172.8" width="417.6" height="316.08" rx="6" fill="#EAF1F8" stroke="#1F4E79" stroke-width="0.9"/>
-<path d="M 108.0 212.4 L 108.0 178.8 A 6 6 0 0 1 114.0 172.8 L 519.6 172.8 A 6 6 0 0 1 525.6 178.8 L 525.6 212.4 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="0.9"/>
-<text class="hdr" x="316.8" y="198.72" text-anchor="middle">PISTA</text>
-<text class="at" x="115.2" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="138.24" y="227.52">id_pista</text>
-<text class="at" x="115.2" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="138.24" y="249.12">id_aeropuerto</text>
-<text class="at" x="115.2" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="138.24" y="270.72">designacion</text>
-<text class="nt" x="518.4" y="270.72" text-anchor="end">ej. 09L/27R</text>
-<text class="at" x="115.2" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="292.32">longitud_m</text>
-<text class="at" x="115.2" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="313.92">ancho_m</text>
-<text class="at" x="115.2" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="335.52">orientacion_grados</text>
-<text class="at" x="115.2" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="357.12">tipo_superficie</text>
-<text class="nt" x="518.4" y="357.12" text-anchor="end">asfalto / hormigon</text>
-<text class="at" x="115.2" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="378.72">resistencia_pcn</text>
-<text class="at" x="115.2" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="400.32">tipo_iluminacion</text>
-<text class="at" x="115.2" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="421.92">categoria_ils</text>
-<text class="nt" x="518.4" y="421.92" text-anchor="end">CAT I / II / III</text>
-<text class="at" x="115.2" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="443.52">estado</text>
-<text class="nt" x="518.4" y="443.52" text-anchor="end">operativa / cerrada</text>
-<text class="at" x="115.2" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="465.12">fecha_ultima_inspeccion</text>
-<rect x="669.6" y="172.8" width="417.6" height="380.88" rx="6" fill="#EAF1F8" stroke="#1F4E79" stroke-width="0.9"/>
-<path d="M 669.6 212.4 L 669.6 178.8 A 6 6 0 0 1 675.6 172.8 L 1081.2 172.8 A 6 6 0 0 1 1087.2 178.8 L 1087.2 212.4 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="0.9"/>
-<text class="hdr" x="878.4" y="198.72" text-anchor="middle">AEROPUERTO</text>
-<text class="at" x="676.8" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="699.84" y="227.52">id_aeropuerto</text>
-<text class="at" x="676.8" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="699.84" y="249.12">codigo_iata</text>
-<text class="nt" x="1080.0" y="249.12" text-anchor="end">3 letras</text>
-<text class="at" x="676.8" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="699.84" y="270.72">codigo_icao</text>
-<text class="nt" x="1080.0" y="270.72" text-anchor="end">4 letras</text>
-<text class="at" x="676.8" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="292.32">nombre</text>
-<text class="at" x="676.8" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="313.92">ciudad</text>
-<text class="at" x="676.8" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="335.52">pais</text>
-<text class="at" x="676.8" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="357.12">direccion</text>
-<text class="at" x="676.8" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="378.72">latitud</text>
-<text class="at" x="676.8" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="400.32">longitud</text>
-<text class="at" x="676.8" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="421.92">altitud_m</text>
-<text class="at" x="676.8" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="443.52">zona_horaria</text>
-<text class="at" x="676.8" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="465.12">num_terminales</text>
-<text class="at" x="676.8" y="486.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="486.72">num_pistas</text>
-<text class="at" x="676.8" y="508.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="508.32">telefono_informacion</text>
-<text class="at" x="676.8" y="529.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="529.92">web</text>
-<rect x="1231.2" y="172.8" width="417.6" height="294.48" rx="6" fill="#EAF1F8" stroke="#1F4E79" stroke-width="0.9"/>
-<path d="M 1231.2 212.4 L 1231.2 178.8 A 6 6 0 0 1 1237.2 172.8 L 1642.8 172.8 A 6 6 0 0 1 1648.8 178.8 L 1648.8 212.4 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="0.9"/>
-<text class="hdr" x="1440.0" y="198.72" text-anchor="middle">TERMINAL</text>
-<text class="at" x="1238.4" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="1261.44" y="227.52">id_terminal</text>
-<text class="at" x="1238.4" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1261.44" y="249.12">id_aeropuerto</text>
-<text class="at" x="1238.4" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="1261.44" y="270.72">codigo</text>
-<text class="nt" x="1641.6" y="270.72" text-anchor="end">ej. T4</text>
-<text class="at" x="1238.4" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="292.32">nombre</text>
-<text class="at" x="1238.4" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="313.92">tipo</text>
-<text class="nt" x="1641.6" y="313.92" text-anchor="end">nacional / internac.</text>
-<text class="at" x="1238.4" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="335.52">num_plantas</text>
-<text class="at" x="1238.4" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="357.12">superficie_m2</text>
-<text class="at" x="1238.4" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="378.72">capacidad_pax_hora</text>
-<text class="at" x="1238.4" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="400.32">num_mostradores</text>
-<text class="at" x="1238.4" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="421.92">anio_apertura</text>
-<text class="at" x="1238.4" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="443.52">estado</text>
-<rect x="1792.8" y="172.8" width="417.6" height="272.88" rx="6" fill="#EAF1F8" stroke="#1F4E79" stroke-width="0.9"/>
-<path d="M 1792.8 212.4 L 1792.8 178.8 A 6 6 0 0 1 1798.8 172.8 L 2204.4 172.8 A 6 6 0 0 1 2210.4 178.8 L 2210.4 212.4 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="0.9"/>
-<text class="hdr" x="2001.6" y="198.72" text-anchor="middle">PUERTA_EMBARQUE</text>
-<text class="at" x="1800.0" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="1823.04" y="227.52">id_puerta</text>
-<text class="at" x="1800.0" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1823.04" y="249.12">id_terminal</text>
-<text class="at" x="1800.0" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="1823.04" y="270.72">codigo</text>
-<text class="nt" x="2203.2" y="270.72" text-anchor="end">ej. T4-J52</text>
-<text class="at" x="1800.0" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="292.32">numero</text>
-<text class="at" x="1800.0" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="313.92">tipo</text>
-<text class="nt" x="2203.2" y="313.92" text-anchor="end">finger / remota</text>
-<text class="at" x="1800.0" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="335.52">dispone_pasarela</text>
-<text class="at" x="1800.0" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="357.12">capacidad_aeronave</text>
-<text class="nt" x="2203.2" y="357.12" text-anchor="end">tamano max.</text>
-<text class="at" x="1800.0" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="378.72">planta</text>
-<text class="at" x="1800.0" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="400.32">estado</text>
-<text class="at" x="1800.0" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="421.92">fecha_ultima_revision</text>
-<rect x="2354.4" y="172.8" width="417.6" height="359.28" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
-<path d="M 2354.4 212.4 L 2354.4 178.8 A 6 6 0 0 1 2360.4 172.8 L 2766.0 172.8 A 6 6 0 0 1 2772.0 178.8 L 2772.0 212.4 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
-<text class="hdr" x="2563.2" y="198.72" text-anchor="middle">AEROLINEA</text>
-<text class="at" x="2361.6" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="2384.64" y="227.52">id_aerolinea</text>
-<text class="at" x="2361.6" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="2384.64" y="249.12">codigo_iata</text>
-<text class="nt" x="2764.8" y="249.12" text-anchor="end">2 letras</text>
-<text class="at" x="2361.6" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="2384.64" y="270.72">codigo_icao</text>
-<text class="nt" x="2764.8" y="270.72" text-anchor="end">3 letras</text>
-<text class="at" x="2361.6" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="292.32">nombre</text>
-<text class="at" x="2361.6" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="2384.64" y="313.92">num_permiso_operacion</text>
-<text class="nt" x="2764.8" y="313.92" text-anchor="end">AOC</text>
-<text class="at" x="2361.6" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="335.52">autoridad_emisora</text>
-<text class="nt" x="2764.8" y="335.52" text-anchor="end">AESA / EASA / …</text>
-<text class="at" x="2361.6" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="357.12">fecha_expedicion_permiso</text>
-<text class="at" x="2361.6" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="378.72">fecha_caducidad_permiso</text>
-<text class="at" x="2361.6" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="400.32">pais_origen</text>
-<text class="at" x="2361.6" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="421.92">alianza</text>
-<text class="nt" x="2764.8" y="421.92" text-anchor="end">Star / SkyTeam / …</text>
-<text class="at" x="2361.6" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="443.52">tipo_operador</text>
-<text class="nt" x="2764.8" y="443.52" text-anchor="end">regular / charter</text>
-<text class="at" x="2361.6" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="465.12">flota_total</text>
-<text class="at" x="2361.6" y="486.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="486.72">telefono_atencion</text>
-<text class="at" x="2361.6" y="508.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="508.32">web</text>
-<rect x="108.0" y="698.4" width="417.6" height="359.28" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
-<path d="M 108.0 738.0 L 108.0 704.4 A 6 6 0 0 1 114.0 698.4 L 519.6 698.4 A 6 6 0 0 1 525.6 704.4 L 525.6 738.0 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
-<text class="hdr" x="316.8" y="724.32" text-anchor="middle">PASAJERO</text>
-<text class="at" x="115.2" y="753.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="138.24" y="753.12">id_pasajero</text>
-<text class="at" x="115.2" y="774.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="774.72">tipo_documento</text>
-<text class="nt" x="518.4" y="774.72" text-anchor="end">DNI / pasaporte</text>
-<text class="at" x="115.2" y="796.32" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="138.24" y="796.32">num_documento</text>
-<text class="at" x="115.2" y="817.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="817.92">nombre</text>
-<text class="at" x="115.2" y="839.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="839.52">apellido1</text>
-<text class="at" x="115.2" y="861.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="861.12">apellido2</text>
-<text class="at" x="115.2" y="882.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="882.72">fecha_nacimiento</text>
-<text class="at" x="115.2" y="904.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="904.32">sexo</text>
-<text class="at" x="115.2" y="925.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="925.92">nacionalidad</text>
-<text class="at" x="115.2" y="947.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="947.52">email</text>
-<text class="at" x="115.2" y="969.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="969.12">telefono</text>
-<text class="at" x="115.2" y="990.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="990.72">direccion</text>
-<text class="at" x="115.2" y="1012.32" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="138.24" y="1012.32">num_viajero_frecuente</text>
-<text class="at" x="115.2" y="1033.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1033.92">nivel_fidelizacion</text>
-<rect x="669.6" y="698.4" width="417.6" height="337.68" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
-<path d="M 669.6 738.0 L 669.6 704.4 A 6 6 0 0 1 675.6 698.4 L 1081.2 698.4 A 6 6 0 0 1 1087.2 704.4 L 1087.2 738.0 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
-<text class="hdr" x="878.4" y="724.32" text-anchor="middle">RESERVA</text>
-<text class="at" x="676.8" y="753.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="699.84" y="753.12">id_reserva</text>
-<text class="at" x="676.8" y="774.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="699.84" y="774.72">localizador</text>
-<text class="nt" x="1080.0" y="774.72" text-anchor="end">6 caracteres</text>
-<text class="at" x="676.8" y="796.32" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="699.84" y="796.32">id_pasajero</text>
-<text class="at" x="676.8" y="817.92" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="699.84" y="817.92">id_vuelo</text>
-<text class="at" x="676.8" y="839.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="839.52">fecha_reserva</text>
-<text class="at" x="676.8" y="861.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="861.12">canal_venta</text>
-<text class="nt" x="1080.0" y="861.12" text-anchor="end">web / agencia / …</text>
-<text class="at" x="676.8" y="882.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="882.72">clase</text>
-<text class="nt" x="1080.0" y="882.72" text-anchor="end">turista / business</text>
-<text class="at" x="676.8" y="904.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="904.32">tarifa_base</text>
-<text class="at" x="676.8" y="925.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="925.92">tasas</text>
-<text class="at" x="676.8" y="947.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="947.52">precio_total</text>
-<text class="at" x="676.8" y="969.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="969.12">moneda</text>
-<text class="at" x="676.8" y="990.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="990.72">estado</text>
-<text class="at" x="676.8" y="1012.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1012.32">fecha_cancelacion</text>
-<rect x="1231.2" y="698.4" width="417.6" height="445.68" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
-<path d="M 1231.2 738.0 L 1231.2 704.4 A 6 6 0 0 1 1237.2 698.4 L 1642.8 698.4 A 6 6 0 0 1 1648.8 704.4 L 1648.8 738.0 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
-<text class="hdr" x="1440.0" y="724.32" text-anchor="middle">VUELO</text>
-<text class="at" x="1238.4" y="753.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="1261.44" y="753.12">id_vuelo</text>
-<text class="at" x="1238.4" y="774.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="1261.44" y="774.72">numero_vuelo</text>
-<text class="nt" x="1641.6" y="774.72" text-anchor="end">unico por fecha</text>
-<text class="at" x="1238.4" y="796.32" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1261.44" y="796.32">id_aerolinea</text>
-<text class="at" x="1238.4" y="817.92" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1261.44" y="817.92">matricula</text>
-<text class="at" x="1238.4" y="839.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1261.44" y="839.52">id_aerop_inicio</text>
-<text class="nt" x="1641.6" y="839.52" text-anchor="end">-&gt; AEROPUERTO</text>
-<text class="at" x="1238.4" y="861.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1261.44" y="861.12">id_aerop_destino</text>
-<text class="nt" x="1641.6" y="861.12" text-anchor="end">-&gt; AEROPUERTO</text>
-<text class="at" x="1238.4" y="882.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1261.44" y="882.72">id_puerta</text>
-<text class="at" x="1238.4" y="904.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="904.32">fecha</text>
-<text class="at" x="1238.4" y="925.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="925.92">hora_salida_prevista</text>
-<text class="at" x="1238.4" y="947.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="947.52">hora_llegada_prevista</text>
-<text class="at" x="1238.4" y="969.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="969.12">hora_salida_real</text>
-<text class="at" x="1238.4" y="990.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="990.72">hora_llegada_real</text>
-<text class="at" x="1238.4" y="1012.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1012.32">duracion_min</text>
-<text class="at" x="1238.4" y="1033.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1033.92">distancia_km</text>
-<text class="at" x="1238.4" y="1055.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1055.52">tipo</text>
-<text class="nt" x="1641.6" y="1055.52" text-anchor="end">nacional / internac.</text>
-<text class="at" x="1238.4" y="1077.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1077.12">plazas_ofertadas</text>
-<text class="at" x="1238.4" y="1098.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1098.72">plazas_libres</text>
-<text class="at" x="1238.4" y="1120.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1120.32">estado</text>
-<rect x="2354.4" y="698.4" width="417.6" height="294.48" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
-<path d="M 2354.4 738.0 L 2354.4 704.4 A 6 6 0 0 1 2360.4 698.4 L 2766.0 698.4 A 6 6 0 0 1 2772.0 704.4 L 2772.0 738.0 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
-<text class="hdr" x="2563.2" y="724.32" text-anchor="middle">AVION</text>
-<text class="at" x="2361.6" y="753.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="2384.64" y="753.12">matricula</text>
-<text class="nt" x="2764.8" y="753.12" text-anchor="end">ej. EC-MXY</text>
-<text class="at" x="2361.6" y="774.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="2384.64" y="774.72">id_aerolinea</text>
-<text class="at" x="2361.6" y="796.32" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="2384.64" y="796.32">id_modelo</text>
-<text class="at" x="2361.6" y="817.92" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="2384.64" y="817.92">num_serie</text>
-<text class="at" x="2361.6" y="839.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="839.52">fecha_fabricacion</text>
-<text class="at" x="2361.6" y="861.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="861.12">fecha_alta_en_flota</text>
-<text class="at" x="2361.6" y="882.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="882.72">horas_vuelo_totales</text>
-<text class="at" x="2361.6" y="904.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="904.32">ciclos_totales</text>
-<text class="at" x="2361.6" y="925.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="925.92">configuracion_cabina</text>
-<text class="at" x="2361.6" y="947.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="947.52">estado</text>
-<text class="nt" x="2764.8" y="947.52" text-anchor="end">operativo / taller</text>
-<text class="at" x="2361.6" y="969.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="969.12">fecha_proxima_revision</text>
-<rect x="2916.0" y="698.4" width="417.6" height="316.08" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
-<path d="M 2916.0 738.0 L 2916.0 704.4 A 6 6 0 0 1 2922.0 698.4 L 3327.6 698.4 A 6 6 0 0 1 3333.6 704.4 L 3333.6 738.0 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
-<text class="hdr" x="3124.8" y="724.32" text-anchor="middle">MODELO_AVION</text>
-<text class="at" x="2923.2" y="753.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="2946.24" y="753.12">id_modelo</text>
-<text class="at" x="2923.2" y="774.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="774.72">fabricante</text>
-<text class="nt" x="3326.4" y="774.72" text-anchor="end">Airbus / Boeing</text>
-<text class="at" x="2923.2" y="796.32" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="2946.24" y="796.32">denominacion</text>
-<text class="nt" x="3326.4" y="796.32" text-anchor="end">ej. A320-200</text>
-<text class="at" x="2923.2" y="817.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="817.92">capacidad_max_pax</text>
-<text class="at" x="2923.2" y="839.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="839.52">capacidad_carga_kg</text>
-<text class="at" x="2923.2" y="861.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="861.12">autonomia_km</text>
-<text class="at" x="2923.2" y="882.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="882.72">velocidad_crucero_kmh</text>
-<text class="at" x="2923.2" y="904.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="904.32">num_motores</text>
-<text class="at" x="2923.2" y="925.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="925.92">tipo_motor</text>
-<text class="at" x="2923.2" y="947.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="947.52">envergadura_m</text>
-<text class="at" x="2923.2" y="969.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="969.12">longitud_m</text>
-<text class="at" x="2923.2" y="990.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2946.24" y="990.72">peso_max_despegue_kg</text>
-<rect x="108.0" y="1288.8" width="417.6" height="272.88" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
-<path d="M 108.0 1328.4 L 108.0 1294.8 A 6 6 0 0 1 114.0 1288.8 L 519.6 1288.8 A 6 6 0 0 1 525.6 1294.8 L 525.6 1328.4 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
-<text class="hdr" x="316.8" y="1314.72" text-anchor="middle">TARJETA_EMBARQUE</text>
-<text class="at" x="115.2" y="1343.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="138.24" y="1343.52">id_tarjeta</text>
-<text class="at" x="115.2" y="1365.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="138.24" y="1365.12">id_reserva</text>
-<text class="nt" x="518.4" y="1365.12" text-anchor="end">UNIQUE -&gt; 1:1</text>
-<text class="at" x="115.2" y="1386.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="138.24" y="1386.72">codigo_barras</text>
-<text class="at" x="115.2" y="1408.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1408.32">asiento</text>
-<text class="at" x="115.2" y="1429.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1429.92">grupo_embarque</text>
-<text class="at" x="115.2" y="1451.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1451.52">secuencia</text>
-<text class="at" x="115.2" y="1473.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1473.12">hora_embarque</text>
-<text class="at" x="115.2" y="1494.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1494.72">prioridad</text>
-<text class="at" x="115.2" y="1516.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1516.32">fecha_emision</text>
-<text class="at" x="115.2" y="1537.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1537.92">canal_emision</text>
-<text class="nt" x="518.4" y="1537.92" text-anchor="end">web / mostrador</text>
-<rect x="669.6" y="1288.8" width="417.6" height="316.08" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
-<path d="M 669.6 1328.4 L 669.6 1294.8 A 6 6 0 0 1 675.6 1288.8 L 1081.2 1288.8 A 6 6 0 0 1 1087.2 1294.8 L 1087.2 1328.4 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
-<text class="hdr" x="878.4" y="1314.72" text-anchor="middle">EQUIPAJE</text>
-<text class="at" x="676.8" y="1343.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="699.84" y="1343.52">id_equipaje</text>
-<text class="at" x="676.8" y="1365.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="699.84" y="1365.12">id_reserva</text>
-<text class="at" x="676.8" y="1386.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="699.84" y="1386.72">etiqueta</text>
-<text class="at" x="676.8" y="1408.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1408.32">tipo</text>
-<text class="nt" x="1080.0" y="1408.32" text-anchor="end">mano / bodega</text>
-<text class="at" x="676.8" y="1429.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1429.92">peso_kg</text>
-<text class="at" x="676.8" y="1451.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1451.52">alto_cm</text>
-<text class="at" x="676.8" y="1473.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1473.12">ancho_cm</text>
-<text class="at" x="676.8" y="1494.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1494.72">largo_cm</text>
-<text class="at" x="676.8" y="1516.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1516.32">exceso_peso</text>
-<text class="at" x="676.8" y="1537.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1537.92">importe_exceso</text>
-<text class="at" x="676.8" y="1559.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1559.52">estado</text>
-<text class="at" x="676.8" y="1581.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1581.12">ubicacion_actual</text>
-<rect x="1231.2" y="1288.8" width="417.6" height="229.68" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9" stroke-dasharray="5 3"/>
-<path d="M 1231.2 1328.4 L 1231.2 1294.8 A 6 6 0 0 1 1237.2 1288.8 L 1642.8 1288.8 A 6 6 0 0 1 1648.8 1294.8 L 1648.8 1328.4 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9" stroke-dasharray="5 3"/>
-<text class="hdr" x="1440.0" y="1306.08" text-anchor="middle">TRIPULACION_VUELO</text>
-<text class="sub" x="1440.0" y="1319.04" text-anchor="middle">entidad asociativa (N:M)</text>
-<text class="at" x="1238.4" y="1343.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
-<text class="pk" x="1261.44" y="1343.52">id_vuelo</text>
-<text class="at" x="1238.4" y="1365.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
-<text class="pk" x="1261.44" y="1365.12">id_empleado</text>
-<text class="at" x="1238.4" y="1386.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1386.72">rol</text>
-<text class="nt" x="1641.6" y="1386.72" text-anchor="end">cmte. / copil. / TCP</text>
-<text class="at" x="1238.4" y="1408.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1408.32">posicion_cabina</text>
-<text class="at" x="1238.4" y="1429.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1429.92">hora_presentacion</text>
-<text class="at" x="1238.4" y="1451.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1451.52">horas_servicio</text>
-<text class="at" x="1238.4" y="1473.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1473.12">dietas</text>
-<text class="at" x="1238.4" y="1494.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1494.72">observaciones</text>
-<rect x="1792.8" y="1288.8" width="417.6" height="359.28" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
-<path d="M 1792.8 1328.4 L 1792.8 1294.8 A 6 6 0 0 1 1798.8 1288.8 L 2204.4 1288.8 A 6 6 0 0 1 2210.4 1294.8 L 2210.4 1328.4 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
-<text class="hdr" x="2001.6" y="1314.72" text-anchor="middle">MANTENIMIENTO</text>
-<text class="at" x="1800.0" y="1343.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="1823.04" y="1343.52">id_mantenimiento</text>
-<text class="at" x="1800.0" y="1365.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1823.04" y="1365.12">matricula</text>
-<text class="at" x="1800.0" y="1386.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1823.04" y="1386.72">id_empleado</text>
-<text class="at" x="1800.0" y="1408.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1408.32">tipo</text>
-<text class="nt" x="2203.2" y="1408.32" text-anchor="end">preventivo / correct.</text>
-<text class="at" x="1800.0" y="1429.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1429.92">nivel</text>
-<text class="nt" x="2203.2" y="1429.92" text-anchor="end">linea / hangar</text>
-<text class="at" x="1800.0" y="1451.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1451.52">descripcion</text>
-<text class="at" x="1800.0" y="1473.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1473.12">fecha_inicio</text>
-<text class="at" x="1800.0" y="1494.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1494.72">fecha_fin</text>
-<text class="at" x="1800.0" y="1516.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1516.32">horas_empleadas</text>
-<text class="at" x="1800.0" y="1537.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1537.92">costo_piezas</text>
-<text class="at" x="1800.0" y="1559.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1559.52">costo_mano_obra</text>
-<text class="at" x="1800.0" y="1581.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1581.12">costo_total</text>
-<text class="at" x="1800.0" y="1602.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1602.72">resultado</text>
-<text class="at" x="1800.0" y="1624.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1624.32">fecha_proxima_revision</text>
-<rect x="108.0" y="1792.8" width="417.6" height="143.28" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
-<path d="M 108.0 1832.4 L 108.0 1798.8 A 6 6 0 0 1 114.0 1792.8 L 519.6 1792.8 A 6 6 0 0 1 525.6 1798.8 L 525.6 1832.4 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
-<text class="hdr" x="316.8" y="1818.72" text-anchor="middle">IDIOMA</text>
-<text class="at" x="115.2" y="1847.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="138.24" y="1847.52">id_idioma</text>
-<text class="at" x="115.2" y="1869.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="138.24" y="1869.12">codigo_iso</text>
-<text class="nt" x="518.4" y="1869.12" text-anchor="end">ej. es, en</text>
-<text class="at" x="115.2" y="1890.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1890.72">nombre</text>
-<text class="at" x="115.2" y="1912.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="138.24" y="1912.32">familia_linguistica</text>
-<rect x="669.6" y="1792.8" width="417.6" height="208.08" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9" stroke-dasharray="5 3"/>
-<path d="M 669.6 1832.4 L 669.6 1798.8 A 6 6 0 0 1 675.6 1792.8 L 1081.2 1792.8 A 6 6 0 0 1 1087.2 1798.8 L 1087.2 1832.4 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9" stroke-dasharray="5 3"/>
-<text class="hdr" x="878.4" y="1810.08" text-anchor="middle">EMPLEADO_IDIOMA</text>
-<text class="sub" x="878.4" y="1823.04" text-anchor="middle">entidad asociativa (N:M)</text>
-<text class="at" x="676.8" y="1847.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
-<text class="pk" x="699.84" y="1847.52">id_empleado</text>
-<text class="at" x="676.8" y="1869.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
-<text class="pk" x="699.84" y="1869.12">id_idioma</text>
-<text class="at" x="676.8" y="1890.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1890.72">nivel</text>
-<text class="nt" x="1080.0" y="1890.72" text-anchor="end">A1 … C2 (MCER)</text>
-<text class="at" x="676.8" y="1912.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1912.32">certificado</text>
-<text class="at" x="676.8" y="1933.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1933.92">entidad_certificadora</text>
-<text class="at" x="676.8" y="1955.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1955.52">fecha_acreditacion</text>
-<text class="at" x="676.8" y="1977.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="699.84" y="1977.12">fecha_caducidad</text>
-<rect x="1231.2" y="1792.8" width="417.6" height="445.68" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
-<path d="M 1231.2 1832.4 L 1231.2 1798.8 A 6 6 0 0 1 1237.2 1792.8 L 1642.8 1792.8 A 6 6 0 0 1 1648.8 1798.8 L 1648.8 1832.4 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
-<text class="hdr" x="1440.0" y="1818.72" text-anchor="middle">EMPLEADO</text>
-<text class="at" x="1238.4" y="1847.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
-<text class="pk" x="1261.44" y="1847.52">id_empleado</text>
-<text class="at" x="1238.4" y="1869.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="1261.44" y="1869.12">num_empleado</text>
-<text class="at" x="1238.4" y="1890.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1261.44" y="1890.72">id_aeropuerto</text>
-<text class="at" x="1238.4" y="1912.32" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
-<text class="fk" x="1261.44" y="1912.32">id_supervisor</text>
-<text class="nt" x="1641.6" y="1912.32" text-anchor="end">-&gt; EMPLEADO</text>
-<text class="at" x="1238.4" y="1933.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1933.92">nombre</text>
-<text class="at" x="1238.4" y="1955.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1955.52">apellido1</text>
-<text class="at" x="1238.4" y="1977.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="1977.12">apellido2</text>
-<text class="at" x="1238.4" y="1998.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="1261.44" y="1998.72">num_documento</text>
-<text class="at" x="1238.4" y="2020.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2020.32">fecha_nacimiento</text>
-<text class="at" x="1238.4" y="2041.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2041.92">email</text>
-<text class="at" x="1238.4" y="2063.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2063.52">telefono</text>
-<text class="at" x="1238.4" y="2085.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2085.12">puesto</text>
-<text class="at" x="1238.4" y="2106.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2106.72">departamento</text>
-<text class="at" x="1238.4" y="2128.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2128.32">fecha_contrato</text>
-<text class="at" x="1238.4" y="2149.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2149.92">tipo_contrato</text>
-<text class="at" x="1238.4" y="2171.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2171.52">turno</text>
-<text class="at" x="1238.4" y="2193.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2193.12">salario_bruto</text>
-<text class="at" x="1238.4" y="2214.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1261.44" y="2214.72">estado</text>
-<rect x="1792.8" y="1792.8" width="417.6" height="294.48" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
-<path d="M 1792.8 1832.4 L 1792.8 1798.8 A 6 6 0 0 1 1798.8 1792.8 L 2204.4 1792.8 A 6 6 0 0 1 2210.4 1798.8 L 2210.4 1832.4 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
-<text class="hdr" x="2001.6" y="1810.08" text-anchor="middle">PILOTO</text>
-<text class="sub" x="2001.6" y="1823.04" text-anchor="middle">subtipo de EMPLEADO</text>
-<text class="at" x="1800.0" y="1847.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
-<text class="pk" x="1823.04" y="1847.52">id_empleado</text>
-<text class="nt" x="2203.2" y="1847.52" text-anchor="end">-&gt; EMPLEADO</text>
-<text class="at" x="1800.0" y="1869.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="1823.04" y="1869.12">num_licencia_atpl</text>
-<text class="at" x="1800.0" y="1890.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1890.72">tipo_licencia</text>
-<text class="nt" x="2203.2" y="1890.72" text-anchor="end">ATPL / CPL</text>
-<text class="at" x="1800.0" y="1912.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1912.32">fecha_expedicion</text>
-<text class="at" x="1800.0" y="1933.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1933.92">fecha_caducidad_licencia</text>
-<text class="at" x="1800.0" y="1955.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1955.52">categoria</text>
-<text class="nt" x="2203.2" y="1955.52" text-anchor="end">cmte. / primer of.</text>
-<text class="at" x="1800.0" y="1977.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1977.12">horas_vuelo_totales</text>
-<text class="at" x="1800.0" y="1998.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="1998.72">horas_ultimos_90_dias</text>
-<text class="at" x="1800.0" y="2020.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="2020.32">habilitaciones_tipo</text>
-<text class="nt" x="2203.2" y="2020.32" text-anchor="end">A320, B737…</text>
-<text class="at" x="1800.0" y="2041.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="2041.92">clase_certif_medico</text>
-<text class="nt" x="2203.2" y="2041.92" text-anchor="end">clase 1</text>
-<text class="at" x="1800.0" y="2063.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="1823.04" y="2063.52">fecha_caducidad_medico</text>
-<rect x="2354.4" y="1792.8" width="417.6" height="337.68" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
-<path d="M 2354.4 1832.4 L 2354.4 1798.8 A 6 6 0 0 1 2360.4 1792.8 L 2766.0 1792.8 A 6 6 0 0 1 2772.0 1798.8 L 2772.0 1832.4 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
-<text class="hdr" x="2563.2" y="1810.08" text-anchor="middle">AZAFATA</text>
-<text class="sub" x="2563.2" y="1823.04" text-anchor="middle">subtipo de EMPLEADO (TCP)</text>
-<text class="at" x="2361.6" y="1847.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
-<text class="pk" x="2384.64" y="1847.52">id_empleado</text>
-<text class="nt" x="2764.8" y="1847.52" text-anchor="end">-&gt; EMPLEADO</text>
-<text class="at" x="2361.6" y="1869.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
-<text class="at" x="2384.64" y="1869.12">num_licencia_tcp</text>
-<text class="at" x="2361.6" y="1890.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="1890.72">fecha_expedicion_licencia</text>
-<text class="at" x="2361.6" y="1912.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="1912.32">fecha_caducidad_licencia</text>
-<text class="at" x="2361.6" y="1933.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="1933.92">categoria</text>
-<text class="nt" x="2764.8" y="1933.92" text-anchor="end">jefe cabina / TCP</text>
-<text class="at" x="2361.6" y="1955.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="1955.52">horas_vuelo_acumuladas</text>
-<text class="at" x="2361.6" y="1977.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="1977.12">cert_primeros_auxilios</text>
-<text class="at" x="2361.6" y="1998.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="1998.72">cert_evacuacion</text>
-<text class="at" x="2361.6" y="2020.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="2020.32">cert_mercancias_peligrosas</text>
-<text class="at" x="2361.6" y="2041.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="2041.92">formacion_seguridad</text>
-<text class="at" x="2361.6" y="2063.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="2063.52">talla_uniforme</text>
-<text class="at" x="2361.6" y="2085.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="2085.12">fecha_reconoc_medico</text>
-<text class="at" x="2361.6" y="2106.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
-<text class="at" x="2384.64" y="2106.72">estado</text>
+<rect width="4104.0" height="2898.72" fill="#FFFFFF"/>
+<polyline points="532.8,414.22 691.2,414.22" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="551.52" y="407.14">1</text>
+<text class="card" x="672.48" y="427.3">N</text>
+<rect x="591.5" y="401.72" width="41.0" height="10" fill="#FFFFFF"/>
+<text class="rel" x="612.0" y="409.72">dispone de</text>
+<polyline points="1108.8,383.98 1267.2,383.98" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1127.52" y="376.9">1</text>
+<text class="card" x="1248.48" y="397.06">N</text>
+<rect x="1164.2" y="371.48" width="47.599999999999994" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1188.0" y="379.48">se divide en</text>
+<polyline points="1684.8,368.86 1843.2,368.86" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1703.52" y="361.78">1</text>
+<text class="card" x="1824.48" y="381.94">N</text>
+<rect x="1746.8" y="356.36" width="34.4" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1764.0" y="364.36">contiene</text>
+<polyline points="1058.69,575.28 1058.69,686.16 1342.37,686.16 1342.37,733.68" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1068.77" y="597.0">1</text>
+<text class="card" x="1332.29" y="717.96">N</text>
+<rect x="1176.73" y="673.66" width="47.599999999999994" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1200.53" y="681.66">es inicio de</text>
+<polyline points="1108.8,502.83 1156.32,502.83 1156.32,654.48 1459.3,654.48 1459.3,733.68" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1127.52" y="495.75">1</text>
+<text class="card" x="1449.22" y="717.96">N</text>
+<rect x="1282.36" y="641.98" width="50.9" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1307.81" y="649.98">es destino de</text>
+<polyline points="1843.2,414.27 1732.32,414.27 1732.32,789.75 1684.8,789.75" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1824.48" y="427.35">1</text>
+<text class="card" x="1703.52" y="782.67">N</text>
+<rect x="1765.61" y="401.77" width="44.3" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1787.76" y="409.77">embarca por</text>
+<polyline points="2419.2,485.12 1764.0,485.12 1764.0,855.17 1684.8,855.17" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="2400.48" y="498.2">1</text>
+<text class="card" x="1703.52" y="848.09">N</text>
+<rect x="2079.35" y="472.62" width="24.5" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2091.6" y="480.62">opera</text>
+<polyline points="1684.8,959.98 2419.2,959.98" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1703.52" y="952.9">1</text>
+<text class="card" x="2400.48" y="973.06">N</text>
+<rect x="2039.75" y="947.48" width="24.5" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2052.0" y="955.48">cubre</text>
+<polyline points="2554.56,553.68 2554.56,733.68" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="2564.64" y="575.4">1</text>
+<text class="card" x="2544.48" y="717.96">N</text>
+<rect x="2532.41" y="631.18" width="44.3" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2554.56" y="639.18">posee flota</text>
+<polyline points="3646.37,532.08 3646.37,686.16 2786.69,686.16 2786.69,733.68" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="3656.45" y="553.8">1</text>
+<text class="card" x="2776.61" y="717.96">N</text>
+<rect x="3191.0800000000004" y="673.66" width="50.9" height="10" fill="#FFFFFF"/>
+<text class="rel" x="3216.53" y="681.66">es del modelo</text>
+<polyline points="2836.8,914.62 2995.2,914.62" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="2855.52" y="907.54">1</text>
+<text class="card" x="2976.48" y="927.7">N</text>
+<rect x="2883.95" y="902.12" width="64.1" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2916.0" y="910.12">esta equipado con</text>
+<polyline points="2554.56,1071.36 2554.56,1359.36" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="2564.64" y="1093.08">1</text>
+<text class="card" x="2544.48" y="1343.64">N</text>
+<rect x="2540.66" y="1202.86" width="27.799999999999997" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2554.56" y="1210.86">recibe</text>
+<polyline points="1684.8,2008.9 1764.0,2008.9 1764.0,1671.68 2419.2,1671.68" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1703.52" y="2001.82">1</text>
+<text class="card" x="2400.48" y="1684.76">N</text>
+<rect x="2076.0499999999997" y="1659.18" width="31.099999999999998" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2091.6" y="1667.18">ejecuta</text>
+<polyline points="1684.8,1116.85 2916.0,1116.85 2916.0,1399.88 2995.2,1399.88" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1703.52" y="1109.77">1</text>
+<text class="card" x="2976.48" y="1412.96">N</text>
+<rect x="2283.2000000000003" y="1104.35" width="34.4" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2300.4" y="1112.35">registra</text>
+<polyline points="1459.3,2322.72 1459.3,2409.84 3460.32,2409.84 3460.32,1636.26 3412.8,1636.26" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1469.38" y="2344.44">1</text>
+<text class="card" x="3431.52" y="1629.18">N</text>
+<rect x="2442.61" y="2397.34" width="34.4" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2459.81" y="2405.34">notifica</text>
+<polyline points="1634.69,1200.96 1634.69,1280.16 3646.37,1280.16 3646.37,1359.36" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1644.77" y="1222.68">1</text>
+<text class="card" x="3636.29" y="1343.64">N</text>
+<rect x="2624.98" y="1267.66" width="31.099999999999998" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2640.53" y="1275.66">consume</text>
+<polyline points="3706.56,1049.76 3706.56,1359.36" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="3716.64" y="1071.48">1</text>
+<text class="card" x="3696.48" y="1343.64">N</text>
+<rect x="3692.66" y="1192.06" width="27.799999999999997" height="10" fill="#FFFFFF"/>
+<text class="rel" x="3706.56" y="1200.06">presta</text>
+<polyline points="2836.8,414.22 2995.2,414.22" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="2855.52" y="407.14">1</text>
+<text class="card" x="2976.48" y="427.3">N</text>
+<rect x="2900.45" y="401.72" width="31.099999999999998" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2916.0" y="409.72">publica</text>
+<polyline points="1108.8,990.22 1267.2,990.22" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1127.52" y="983.14">1</text>
+<text class="card" x="1248.48" y="1003.3">N</text>
+<rect x="1174.1" y="977.72" width="27.799999999999997" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1188.0" y="985.72">admite</text>
+<polyline points="532.8,990.22 691.2,990.22" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="551.52" y="983.14">1</text>
+<text class="card" x="672.48" y="1003.3">N</text>
+<rect x="596.45" y="977.72" width="31.099999999999998" height="10" fill="#FFFFFF"/>
+<text class="rel" x="612.0" y="985.72">realiza</text>
+<polyline points="3070.37,172.8 3070.37,101.52 643.68,101.52 643.68,832.71 691.2,832.71" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="3060.29" y="157.08">1</text>
+<text class="card" x="672.48" y="845.79">N</text>
+<rect x="1834.87" y="89.02" width="44.3" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1857.02" y="97.02">se aplica a</text>
+<polyline points="691.2,1046.0 580.32,1046.0 580.32,1397.29 532.8,1397.29" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="672.48" y="1059.08">1</text>
+<text class="card" x="551.52" y="1390.21">N</text>
+<rect x="608.66" y="1033.5" width="54.199999999999996" height="10" fill="#FFFFFF"/>
+<text class="rel" x="635.76" y="1041.5">se liquida con</text>
+<polyline points="826.56,1114.56 826.56,1359.36" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="836.64" y="1136.28">1</text>
+<text class="card" x="816.48" y="1343.64">1</text>
+<rect x="812.66" y="1224.46" width="27.799999999999997" height="10" fill="#FFFFFF"/>
+<text class="rel" x="826.56" y="1232.46">genera</text>
+<polyline points="1108.8,1046.0 1156.32,1046.0 1156.32,1399.88 1267.2,1399.88" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1127.52" y="1038.92">1</text>
+<text class="card" x="1248.48" y="1412.96">N</text>
+<rect x="1196.21" y="1387.38" width="31.099999999999998" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1211.76" y="1395.38">factura</text>
+<polyline points="2995.2,957.44 2884.32,957.44 2884.32,1787.76 1000.22,1787.76 1000.22,1653.84" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="2976.48" y="970.52">1</text>
+<text class="card" x="1010.3" y="1675.56">N</text>
+<rect x="1930.02" y="1775.26" width="24.5" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1942.27" y="1783.26">ocupa</text>
+<polyline points="766.37,575.28 766.37,686.16 51.84,686.16 51.84,2127.64 1267.2,2127.64" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="776.45" y="597.0">1</text>
+<text class="card" x="1248.48" y="2140.72">N</text>
+<rect x="642.3199999999999" y="2115.14" width="34.4" height="10" fill="#FFFFFF"/>
+<text class="rel" x="659.52" y="2123.14">emplea a</text>
+<polyline points="2995.2,2140.11 2884.32,2140.11 2884.32,2370.24 1576.22,2370.24 1576.22,2322.72" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="2976.48" y="2153.19">1</text>
+<text class="card" x="1586.3" y="2344.44">N</text>
+<rect x="2211.42" y="2357.74" width="37.7" height="10" fill="#FFFFFF"/>
+<text class="rel" x="2230.27" y="2365.74">desempena</text>
+<polyline points="1375.78,1898.64 1375.78,1851.12 1459.3,1851.12 1459.3,1898.64" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text class="card" x="1365.7" y="1882.92">1</text>
+<text class="card" x="1449.22" y="1882.92">N</text>
+<rect x="1398.69" y="1838.62" width="37.7" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1417.54" y="1846.62">supervisa</text>
+<polyline points="1684.8,2094.7 1843.2,2094.7" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1703.52" y="2087.62">1</text>
+<text class="card" x="1824.48" y="2107.78">1</text>
+<rect x="1745.15" y="2082.2" width="37.7" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1764.0" y="2090.2">es piloto</text>
+<polyline points="1684.8,2246.39 2308.32,2246.39 2308.32,2193.25 2419.2,2193.25" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1703.52" y="2239.31">1</text>
+<text class="card" x="2400.48" y="2206.33">1</text>
+<rect x="1976.06" y="2233.89" width="41.0" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1996.56" y="2241.89">es azafata</text>
+<polyline points="1108.8,2034.22 1267.2,2034.22" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1127.52" y="2027.14">1</text>
+<text class="card" x="1248.48" y="2047.3">N</text>
+<rect x="1170.8" y="2021.72" width="34.4" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1188.0" y="2029.72">acredita</text>
+<polyline points="532.8,2003.98 691.2,2003.98" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="551.52" y="1996.9">1</text>
+<text class="card" x="672.48" y="2017.06">N</text>
+<rect x="586.55" y="1991.48" width="50.9" height="10" fill="#FFFFFF"/>
+<text class="rel" x="612.0" y="1999.48">es hablado en</text>
+<polyline points="1576.22,1200.96 1576.22,1311.84 1918.37,1311.84 1918.37,1359.36" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1586.3" y="1222.68">1</text>
+<text class="card" x="1908.29" y="1343.64">N</text>
+<rect x="1735.05" y="1299.34" width="24.5" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1747.3" y="1307.34">lleva</text>
+<polyline points="1684.8,1949.53 1732.32,1949.53 1732.32,1547.7 1843.2,1547.7" fill="none" stroke="#5A6B7B" stroke-width="0.9" stroke-linejoin="round"/>
+<text class="card" x="1703.52" y="1942.45">1</text>
+<text class="card" x="1824.48" y="1560.78">N</text>
+<rect x="1763.96" y="1535.2" width="47.599999999999994" height="10" fill="#FFFFFF"/>
+<text class="rel" x="1787.76" y="1543.2">participa en</text>
+<g class="ent" id="ent-PISTA" data-id="PISTA">
+<rect x="115.2" y="172.8" width="417.6" height="359.28" rx="6" fill="#EAF1F8" stroke="#1F4E79" stroke-width="0.9"/>
+<path d="M 115.2 212.4 L 115.2 178.8 A 6 6 0 0 1 121.2 172.8 L 526.8 172.8 A 6 6 0 0 1 532.8 178.8 L 532.8 212.4 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="0.9"/>
+<text class="hdr" x="324.0" y="198.72" text-anchor="middle">PISTA</text>
+<text class="at" x="122.4" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="145.44" y="227.52">id_pista</text>
+<text class="at" x="122.4" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="145.44" y="249.12">id_aeropuerto</text>
+<text class="at" x="122.4" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="145.44" y="270.72">designacion</text>
+<text class="nt" x="525.6" y="270.72" text-anchor="end">ej. 09L/27R</text>
+<text class="at" x="122.4" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="292.32">longitud_m</text>
+<text class="at" x="122.4" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="313.92">ancho_m</text>
+<text class="at" x="122.4" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="335.52">orientacion_grados</text>
+<text class="at" x="122.4" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="357.12">tipo_superficie</text>
+<text class="nt" x="525.6" y="357.12" text-anchor="end">asfalto / hormigon</text>
+<text class="at" x="122.4" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="378.72">resistencia_pcn</text>
+<text class="at" x="122.4" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="400.32">tipo_iluminacion</text>
+<text class="at" x="122.4" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="421.92">categoria_ils</text>
+<text class="nt" x="525.6" y="421.92" text-anchor="end">CAT I / II / III</text>
+<text class="at" x="122.4" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="443.52">permite_despegue</text>
+<text class="at" x="122.4" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="465.12">permite_aterrizaje</text>
+<text class="at" x="122.4" y="486.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="486.72">estado</text>
+<text class="at" x="122.4" y="508.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="508.32">fecha_ultima_inspeccion</text>
+</g>
+<g class="ent" id="ent-AEROPUERTO" data-id="AEROPUERTO">
+<rect x="691.2" y="172.8" width="417.6" height="402.48" rx="6" fill="#EAF1F8" stroke="#1F4E79" stroke-width="0.9"/>
+<path d="M 691.2 212.4 L 691.2 178.8 A 6 6 0 0 1 697.2 172.8 L 1102.8 172.8 A 6 6 0 0 1 1108.8 178.8 L 1108.8 212.4 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="0.9"/>
+<text class="hdr" x="900.0" y="198.72" text-anchor="middle">AEROPUERTO</text>
+<text class="at" x="698.4" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="721.44" y="227.52">id_aeropuerto</text>
+<text class="at" x="698.4" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="721.44" y="249.12">codigo_iata</text>
+<text class="nt" x="1101.6" y="249.12" text-anchor="end">3 letras</text>
+<text class="at" x="698.4" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="721.44" y="270.72">codigo_icao</text>
+<text class="nt" x="1101.6" y="270.72" text-anchor="end">4 letras</text>
+<text class="at" x="698.4" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="292.32">nombre</text>
+<text class="at" x="698.4" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="313.92">ciudad</text>
+<text class="at" x="698.4" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="335.52">pais</text>
+<text class="at" x="698.4" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="357.12">direccion</text>
+<text class="at" x="698.4" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="378.72">latitud</text>
+<text class="at" x="698.4" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="400.32">longitud</text>
+<text class="at" x="698.4" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="421.92">altitud_m</text>
+<text class="at" x="698.4" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="443.52">zona_horaria</text>
+<text class="at" x="698.4" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="465.12">num_terminales</text>
+<text class="at" x="698.4" y="486.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="486.72">num_pistas</text>
+<text class="at" x="698.4" y="508.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="508.32">superficie_ha</text>
+<text class="at" x="698.4" y="529.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="529.92">telefono_informacion</text>
+<text class="at" x="698.4" y="551.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="551.52">web</text>
+</g>
+<g class="ent" id="ent-TERMINAL" data-id="TERMINAL">
+<rect x="1267.2" y="172.8" width="417.6" height="316.08" rx="6" fill="#EAF1F8" stroke="#1F4E79" stroke-width="0.9"/>
+<path d="M 1267.2 212.4 L 1267.2 178.8 A 6 6 0 0 1 1273.2 172.8 L 1678.8 172.8 A 6 6 0 0 1 1684.8 178.8 L 1684.8 212.4 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="0.9"/>
+<text class="hdr" x="1476.0" y="198.72" text-anchor="middle">TERMINAL</text>
+<text class="at" x="1274.4" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="1297.44" y="227.52">id_terminal</text>
+<text class="at" x="1274.4" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="249.12">id_aeropuerto</text>
+<text class="at" x="1274.4" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="1297.44" y="270.72">codigo</text>
+<text class="nt" x="1677.6" y="270.72" text-anchor="end">ej. T4</text>
+<text class="at" x="1274.4" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="292.32">nombre</text>
+<text class="at" x="1274.4" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="313.92">tipo</text>
+<text class="nt" x="1677.6" y="313.92" text-anchor="end">nacional / internac.</text>
+<text class="at" x="1274.4" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="335.52">num_plantas</text>
+<text class="at" x="1274.4" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="357.12">superficie_m2</text>
+<text class="at" x="1274.4" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="378.72">capacidad_pax_hora</text>
+<text class="at" x="1274.4" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="400.32">num_mostradores</text>
+<text class="at" x="1274.4" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="421.92">num_controles_seguridad</text>
+<text class="at" x="1274.4" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="443.52">anio_apertura</text>
+<text class="at" x="1274.4" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="465.12">estado</text>
+</g>
+<g class="ent" id="ent-PUERTA_EMBARQUE" data-id="PUERTA_EMBARQUE">
+<rect x="1843.2" y="172.8" width="417.6" height="294.48" rx="6" fill="#EAF1F8" stroke="#1F4E79" stroke-width="0.9"/>
+<path d="M 1843.2 212.4 L 1843.2 178.8 A 6 6 0 0 1 1849.2 172.8 L 2254.8 172.8 A 6 6 0 0 1 2260.8 178.8 L 2260.8 212.4 Z" fill="#1F4E79" stroke="#1F4E79" stroke-width="0.9"/>
+<text class="hdr" x="2052.0" y="198.72" text-anchor="middle">PUERTA_EMBARQUE</text>
+<text class="at" x="1850.4" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="1873.44" y="227.52">id_puerta</text>
+<text class="at" x="1850.4" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1873.44" y="249.12">id_terminal</text>
+<text class="at" x="1850.4" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="1873.44" y="270.72">codigo</text>
+<text class="nt" x="2253.6" y="270.72" text-anchor="end">ej. T4-J52</text>
+<text class="at" x="1850.4" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="292.32">numero</text>
+<text class="at" x="1850.4" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="313.92">tipo</text>
+<text class="nt" x="2253.6" y="313.92" text-anchor="end">finger / remota</text>
+<text class="at" x="1850.4" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="335.52">dispone_pasarela</text>
+<text class="at" x="1850.4" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="357.12">capacidad_aeronave</text>
+<text class="nt" x="2253.6" y="357.12" text-anchor="end">tamano max.</text>
+<text class="at" x="1850.4" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="378.72">planta</text>
+<text class="at" x="1850.4" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="400.32">dispone_sala_vip</text>
+<text class="at" x="1850.4" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="421.92">estado</text>
+<text class="at" x="1850.4" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="443.52">fecha_ultima_revision</text>
+</g>
+<g class="ent" id="ent-AEROLINEA" data-id="AEROLINEA">
+<rect x="2419.2" y="172.8" width="417.6" height="380.88" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 2419.2 212.4 L 2419.2 178.8 A 6 6 0 0 1 2425.2 172.8 L 2830.8 172.8 A 6 6 0 0 1 2836.8 178.8 L 2836.8 212.4 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="2628.0" y="198.72" text-anchor="middle">AEROLINEA</text>
+<text class="at" x="2426.4" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="2449.44" y="227.52">id_aerolinea</text>
+<text class="at" x="2426.4" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="2449.44" y="249.12">codigo_iata</text>
+<text class="nt" x="2829.6" y="249.12" text-anchor="end">2 letras</text>
+<text class="at" x="2426.4" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="2449.44" y="270.72">codigo_icao</text>
+<text class="nt" x="2829.6" y="270.72" text-anchor="end">3 letras</text>
+<text class="at" x="2426.4" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="292.32">nombre</text>
+<text class="at" x="2426.4" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="313.92">razon_social</text>
+<text class="at" x="2426.4" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="2449.44" y="335.52">num_permiso_operacion</text>
+<text class="nt" x="2829.6" y="335.52" text-anchor="end">AOC</text>
+<text class="at" x="2426.4" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="357.12">autoridad_emisora</text>
+<text class="nt" x="2829.6" y="357.12" text-anchor="end">AESA / EASA / …</text>
+<text class="at" x="2426.4" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="378.72">fecha_expedicion_permiso</text>
+<text class="at" x="2426.4" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="400.32">fecha_caducidad_permiso</text>
+<text class="at" x="2426.4" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="421.92">pais_origen</text>
+<text class="at" x="2426.4" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="443.52">alianza</text>
+<text class="nt" x="2829.6" y="443.52" text-anchor="end">Star / SkyTeam / …</text>
+<text class="at" x="2426.4" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="465.12">tipo_operador</text>
+<text class="nt" x="2829.6" y="465.12" text-anchor="end">regular / charter</text>
+<text class="at" x="2426.4" y="486.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="486.72">flota_total</text>
+<text class="at" x="2426.4" y="508.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="508.32">telefono_atencion</text>
+<text class="at" x="2426.4" y="529.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="529.92">web</text>
+</g>
+<g class="ent" id="ent-TARIFA" data-id="TARIFA">
+<rect x="2995.2" y="172.8" width="417.6" height="359.28" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
+<path d="M 2995.2 212.4 L 2995.2 178.8 A 6 6 0 0 1 3001.2 172.8 L 3406.8 172.8 A 6 6 0 0 1 3412.8 178.8 L 3412.8 212.4 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
+<text class="hdr" x="3204.0" y="198.72" text-anchor="middle">TARIFA</text>
+<text class="at" x="3002.4" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="3025.44" y="227.52">id_tarifa</text>
+<text class="at" x="3002.4" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="3025.44" y="249.12">id_aerolinea</text>
+<text class="at" x="3002.4" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="3025.44" y="270.72">codigo</text>
+<text class="nt" x="3405.6" y="270.72" text-anchor="end">ej. YFLEX</text>
+<text class="at" x="3002.4" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="292.32">nombre</text>
+<text class="nt" x="3405.6" y="292.32" text-anchor="end">Basic / Flex / …</text>
+<text class="at" x="3002.4" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="313.92">clase</text>
+<text class="nt" x="3405.6" y="313.92" text-anchor="end">turista / business</text>
+<text class="at" x="3002.4" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="335.52">precio_base</text>
+<text class="at" x="3002.4" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="357.12">equipaje_incluido_kg</text>
+<text class="at" x="3002.4" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="378.72">num_maletas_incluidas</text>
+<text class="at" x="3002.4" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="400.32">permite_cambios</text>
+<text class="at" x="3002.4" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="421.92">costo_cambio</text>
+<text class="at" x="3002.4" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="443.52">reembolsable</text>
+<text class="at" x="3002.4" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="465.12">millas_otorgadas</text>
+<text class="at" x="3002.4" y="486.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="486.72">fecha_vigencia_inicio</text>
+<text class="at" x="3002.4" y="508.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="508.32">fecha_vigencia_fin</text>
+</g>
+<g class="ent" id="ent-MODELO_AVION" data-id="MODELO_AVION">
+<rect x="3571.2" y="172.8" width="417.6" height="359.28" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 3571.2 212.4 L 3571.2 178.8 A 6 6 0 0 1 3577.2 172.8 L 3982.8 172.8 A 6 6 0 0 1 3988.8 178.8 L 3988.8 212.4 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="3780.0" y="198.72" text-anchor="middle">MODELO_AVION</text>
+<text class="at" x="3578.4" y="227.52" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="3601.44" y="227.52">id_modelo</text>
+<text class="at" x="3578.4" y="249.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="249.12">fabricante</text>
+<text class="nt" x="3981.6" y="249.12" text-anchor="end">Airbus / Boeing</text>
+<text class="at" x="3578.4" y="270.72" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="3601.44" y="270.72">denominacion</text>
+<text class="nt" x="3981.6" y="270.72" text-anchor="end">ej. A320-200</text>
+<text class="at" x="3578.4" y="292.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="292.32">capacidad_max_pax</text>
+<text class="at" x="3578.4" y="313.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="313.92">capacidad_carga_kg</text>
+<text class="at" x="3578.4" y="335.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="335.52">autonomia_km</text>
+<text class="at" x="3578.4" y="357.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="357.12">velocidad_crucero_kmh</text>
+<text class="at" x="3578.4" y="378.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="378.72">techo_maximo_m</text>
+<text class="at" x="3578.4" y="400.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="400.32">num_motores</text>
+<text class="at" x="3578.4" y="421.92" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="421.92">tipo_motor</text>
+<text class="at" x="3578.4" y="443.52" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="443.52">envergadura_m</text>
+<text class="at" x="3578.4" y="465.12" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="465.12">longitud_m</text>
+<text class="at" x="3578.4" y="486.72" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="486.72">peso_max_despegue_kg</text>
+<text class="at" x="3578.4" y="508.32" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="508.32">consumo_medio_l_h</text>
+</g>
+<g class="ent" id="ent-PASAJERO" data-id="PASAJERO">
+<rect x="115.2" y="733.68" width="417.6" height="402.48" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
+<path d="M 115.2 773.28 L 115.2 739.68 A 6 6 0 0 1 121.2 733.68 L 526.8 733.68 A 6 6 0 0 1 532.8 739.68 L 532.8 773.28 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
+<text class="hdr" x="324.0" y="759.6" text-anchor="middle">PASAJERO</text>
+<text class="at" x="122.4" y="788.4" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="145.44" y="788.4">id_pasajero</text>
+<text class="at" x="122.4" y="810.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="810.0">tipo_documento</text>
+<text class="nt" x="525.6" y="810.0" text-anchor="end">DNI / pasaporte</text>
+<text class="at" x="122.4" y="831.6" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="145.44" y="831.6">num_documento</text>
+<text class="at" x="122.4" y="853.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="853.2">nombre</text>
+<text class="at" x="122.4" y="874.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="874.8">apellido1</text>
+<text class="at" x="122.4" y="896.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="896.4">apellido2</text>
+<text class="at" x="122.4" y="918.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="918.0">fecha_nacimiento</text>
+<text class="at" x="122.4" y="939.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="939.6">sexo</text>
+<text class="at" x="122.4" y="961.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="961.2">nacionalidad</text>
+<text class="at" x="122.4" y="982.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="982.8">email</text>
+<text class="at" x="122.4" y="1004.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1004.4">telefono</text>
+<text class="at" x="122.4" y="1026.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1026.0">direccion</text>
+<text class="at" x="122.4" y="1047.6" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="145.44" y="1047.6">num_viajero_frecuente</text>
+<text class="at" x="122.4" y="1069.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1069.2">millas_acumuladas</text>
+<text class="at" x="122.4" y="1090.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1090.8">nivel_fidelizacion</text>
+<text class="at" x="122.4" y="1112.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1112.4">fecha_alta</text>
+</g>
+<g class="ent" id="ent-RESERVA" data-id="RESERVA">
+<rect x="691.2" y="733.68" width="417.6" height="380.88" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
+<path d="M 691.2 773.28 L 691.2 739.68 A 6 6 0 0 1 697.2 733.68 L 1102.8 733.68 A 6 6 0 0 1 1108.8 739.68 L 1108.8 773.28 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
+<text class="hdr" x="900.0" y="759.6" text-anchor="middle">RESERVA</text>
+<text class="at" x="698.4" y="788.4" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="721.44" y="788.4">id_reserva</text>
+<text class="at" x="698.4" y="810.0" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="721.44" y="810.0">localizador</text>
+<text class="nt" x="1101.6" y="810.0" text-anchor="end">6 caracteres</text>
+<text class="at" x="698.4" y="831.6" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="721.44" y="831.6">id_pasajero</text>
+<text class="at" x="698.4" y="853.2" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="721.44" y="853.2">id_vuelo</text>
+<text class="at" x="698.4" y="874.8" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="721.44" y="874.8">id_tarifa</text>
+<text class="at" x="698.4" y="896.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="896.4">fecha_reserva</text>
+<text class="at" x="698.4" y="918.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="918.0">canal_venta</text>
+<text class="nt" x="1101.6" y="918.0" text-anchor="end">web / agencia / …</text>
+<text class="at" x="698.4" y="939.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="939.6">clase</text>
+<text class="at" x="698.4" y="961.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="961.2">tarifa_base</text>
+<text class="at" x="698.4" y="982.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="982.8">tasas</text>
+<text class="at" x="698.4" y="1004.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1004.4">descuento</text>
+<text class="at" x="698.4" y="1026.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1026.0">precio_total</text>
+<text class="at" x="698.4" y="1047.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1047.6">moneda</text>
+<text class="at" x="698.4" y="1069.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1069.2">estado</text>
+<text class="at" x="698.4" y="1090.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1090.8">fecha_cancelacion</text>
+</g>
+<g class="ent" id="ent-VUELO" data-id="VUELO">
+<rect x="1267.2" y="733.68" width="417.6" height="467.28" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 1267.2 773.28 L 1267.2 739.68 A 6 6 0 0 1 1273.2 733.68 L 1678.8 733.68 A 6 6 0 0 1 1684.8 739.68 L 1684.8 773.28 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="1476.0" y="759.6" text-anchor="middle">VUELO</text>
+<text class="at" x="1274.4" y="788.4" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="1297.44" y="788.4">id_vuelo</text>
+<text class="at" x="1274.4" y="810.0" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="1297.44" y="810.0">numero_vuelo</text>
+<text class="nt" x="1677.6" y="810.0" text-anchor="end">unico por fecha</text>
+<text class="at" x="1274.4" y="831.6" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="831.6">id_aerolinea</text>
+<text class="at" x="1274.4" y="853.2" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="853.2">matricula</text>
+<text class="at" x="1274.4" y="874.8" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="874.8">id_aerop_inicio</text>
+<text class="nt" x="1677.6" y="874.8" text-anchor="end">-&gt; AEROPUERTO</text>
+<text class="at" x="1274.4" y="896.4" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="896.4">id_aerop_destino</text>
+<text class="nt" x="1677.6" y="896.4" text-anchor="end">-&gt; AEROPUERTO</text>
+<text class="at" x="1274.4" y="918.0" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="918.0">id_puerta</text>
+<text class="at" x="1274.4" y="939.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="939.6">fecha</text>
+<text class="at" x="1274.4" y="961.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="961.2">hora_salida_prevista</text>
+<text class="at" x="1274.4" y="982.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="982.8">hora_llegada_prevista</text>
+<text class="at" x="1274.4" y="1004.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1004.4">hora_salida_real</text>
+<text class="at" x="1274.4" y="1026.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1026.0">hora_llegada_real</text>
+<text class="at" x="1274.4" y="1047.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1047.6">duracion_min</text>
+<text class="at" x="1274.4" y="1069.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1069.2">distancia_km</text>
+<text class="at" x="1274.4" y="1090.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1090.8">tipo</text>
+<text class="nt" x="1677.6" y="1090.8" text-anchor="end">nacional / internac.</text>
+<text class="at" x="1274.4" y="1112.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1112.4">plazas_ofertadas</text>
+<text class="at" x="1274.4" y="1134.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1134.0">plazas_libres</text>
+<text class="at" x="1274.4" y="1155.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1155.6">combustible_cargado_l</text>
+<text class="at" x="1274.4" y="1177.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1177.2">estado</text>
+</g>
+<g class="ent" id="ent-AVION" data-id="AVION">
+<rect x="2419.2" y="733.68" width="417.6" height="337.68" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 2419.2 773.28 L 2419.2 739.68 A 6 6 0 0 1 2425.2 733.68 L 2830.8 733.68 A 6 6 0 0 1 2836.8 739.68 L 2836.8 773.28 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="2628.0" y="759.6" text-anchor="middle">AVION</text>
+<text class="at" x="2426.4" y="788.4" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="2449.44" y="788.4">matricula</text>
+<text class="nt" x="2829.6" y="788.4" text-anchor="end">ej. EC-MXY</text>
+<text class="at" x="2426.4" y="810.0" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="2449.44" y="810.0">id_aerolinea</text>
+<text class="at" x="2426.4" y="831.6" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="2449.44" y="831.6">id_modelo</text>
+<text class="at" x="2426.4" y="853.2" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="2449.44" y="853.2">num_serie</text>
+<text class="at" x="2426.4" y="874.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="874.8">fecha_fabricacion</text>
+<text class="at" x="2426.4" y="896.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="896.4">fecha_alta_en_flota</text>
+<text class="at" x="2426.4" y="918.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="918.0">horas_vuelo_totales</text>
+<text class="at" x="2426.4" y="939.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="939.6">ciclos_totales</text>
+<text class="at" x="2426.4" y="961.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="961.2">configuracion_cabina</text>
+<text class="at" x="2426.4" y="982.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="982.8">num_asientos_total</text>
+<text class="at" x="2426.4" y="1004.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1004.4">estado</text>
+<text class="nt" x="2829.6" y="1004.4" text-anchor="end">operativo / taller</text>
+<text class="at" x="2426.4" y="1026.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1026.0">fecha_ultima_revision</text>
+<text class="at" x="2426.4" y="1047.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1047.6">fecha_proxima_revision</text>
+</g>
+<g class="ent" id="ent-ASIENTO" data-id="ASIENTO">
+<rect x="2995.2" y="733.68" width="417.6" height="272.88" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 2995.2 773.28 L 2995.2 739.68 A 6 6 0 0 1 3001.2 733.68 L 3406.8 733.68 A 6 6 0 0 1 3412.8 739.68 L 3412.8 773.28 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="3204.0" y="759.6" text-anchor="middle">ASIENTO</text>
+<text class="at" x="3002.4" y="788.4" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="3025.44" y="788.4">id_asiento</text>
+<text class="at" x="3002.4" y="810.0" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="3025.44" y="810.0">matricula</text>
+<text class="at" x="3002.4" y="831.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="831.6">fila</text>
+<text class="at" x="3002.4" y="853.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="853.2">letra</text>
+<text class="at" x="3002.4" y="874.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="874.8">clase</text>
+<text class="nt" x="3405.6" y="874.8" text-anchor="end">turista / business</text>
+<text class="at" x="3002.4" y="896.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="896.4">posicion</text>
+<text class="nt" x="3405.6" y="896.4" text-anchor="end">ventanilla / pasillo</text>
+<text class="at" x="3002.4" y="918.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="918.0">espacio_extra</text>
+<text class="at" x="3002.4" y="939.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="939.6">salida_emergencia</text>
+<text class="at" x="3002.4" y="961.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="961.2">reclinable</text>
+<text class="at" x="3002.4" y="982.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="982.8">suplemento</text>
+</g>
+<g class="ent" id="ent-PROVEEDOR" data-id="PROVEEDOR">
+<rect x="3571.2" y="733.68" width="417.6" height="316.08" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 3571.2 773.28 L 3571.2 739.68 A 6 6 0 0 1 3577.2 733.68 L 3982.8 733.68 A 6 6 0 0 1 3988.8 739.68 L 3988.8 773.28 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="3780.0" y="759.6" text-anchor="middle">PROVEEDOR</text>
+<text class="at" x="3578.4" y="788.4" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="3601.44" y="788.4">id_proveedor</text>
+<text class="at" x="3578.4" y="810.0" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="3601.44" y="810.0">cif</text>
+<text class="at" x="3578.4" y="831.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="831.6">nombre_comercial</text>
+<text class="at" x="3578.4" y="853.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="853.2">razon_social</text>
+<text class="at" x="3578.4" y="874.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="874.8">tipo_servicio</text>
+<text class="nt" x="3981.6" y="874.8" text-anchor="end">catering / handling</text>
+<text class="at" x="3578.4" y="896.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="896.4">persona_contacto</text>
+<text class="at" x="3578.4" y="918.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="918.0">telefono</text>
+<text class="at" x="3578.4" y="939.6" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="939.6">email</text>
+<text class="at" x="3578.4" y="961.2" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="961.2">pais</text>
+<text class="at" x="3578.4" y="982.8" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="982.8">fecha_alta_contrato</text>
+<text class="at" x="3578.4" y="1004.4" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1004.4">fecha_fin_contrato</text>
+<text class="at" x="3578.4" y="1026.0" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1026.0">estado_contrato</text>
+</g>
+<g class="ent" id="ent-PAGO" data-id="PAGO">
+<rect x="115.2" y="1359.36" width="417.6" height="316.08" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
+<path d="M 115.2 1398.96 L 115.2 1365.36 A 6 6 0 0 1 121.2 1359.36 L 526.8 1359.36 A 6 6 0 0 1 532.8 1365.36 L 532.8 1398.96 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
+<text class="hdr" x="324.0" y="1385.28" text-anchor="middle">PAGO</text>
+<text class="at" x="122.4" y="1414.08" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="145.44" y="1414.08">id_pago</text>
+<text class="at" x="122.4" y="1435.68" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="145.44" y="1435.68">id_reserva</text>
+<text class="at" x="122.4" y="1457.28" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="145.44" y="1457.28">num_transaccion</text>
+<text class="at" x="122.4" y="1478.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1478.88">metodo</text>
+<text class="nt" x="525.6" y="1478.88" text-anchor="end">tarjeta / transfer.</text>
+<text class="at" x="122.4" y="1500.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1500.48">importe</text>
+<text class="at" x="122.4" y="1522.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1522.08">moneda</text>
+<text class="at" x="122.4" y="1543.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1543.68">fecha_hora</text>
+<text class="at" x="122.4" y="1565.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1565.28">estado</text>
+<text class="nt" x="525.6" y="1565.28" text-anchor="end">aprobado / rechazado</text>
+<text class="at" x="122.4" y="1586.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1586.88">entidad_bancaria</text>
+<text class="at" x="122.4" y="1608.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1608.48">ultimos4_tarjeta</text>
+<text class="at" x="122.4" y="1630.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1630.08">fecha_reembolso</text>
+<text class="at" x="122.4" y="1651.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1651.68">importe_reembolsado</text>
+</g>
+<g class="ent" id="ent-TARJETA_EMBARQUE" data-id="TARJETA_EMBARQUE">
+<rect x="691.2" y="1359.36" width="417.6" height="294.48" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
+<path d="M 691.2 1398.96 L 691.2 1365.36 A 6 6 0 0 1 697.2 1359.36 L 1102.8 1359.36 A 6 6 0 0 1 1108.8 1365.36 L 1108.8 1398.96 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
+<text class="hdr" x="900.0" y="1385.28" text-anchor="middle">TARJETA_EMBARQUE</text>
+<text class="at" x="698.4" y="1414.08" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="721.44" y="1414.08">id_tarjeta</text>
+<text class="at" x="698.4" y="1435.68" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="721.44" y="1435.68">id_reserva</text>
+<text class="nt" x="1101.6" y="1435.68" text-anchor="end">UNIQUE -&gt; 1:1</text>
+<text class="at" x="698.4" y="1457.28" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="721.44" y="1457.28">id_asiento</text>
+<text class="at" x="698.4" y="1478.88" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="721.44" y="1478.88">codigo_barras</text>
+<text class="at" x="698.4" y="1500.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1500.48">grupo_embarque</text>
+<text class="at" x="698.4" y="1522.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1522.08">secuencia</text>
+<text class="at" x="698.4" y="1543.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1543.68">hora_embarque</text>
+<text class="at" x="698.4" y="1565.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1565.28">prioridad</text>
+<text class="at" x="698.4" y="1586.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1586.88">fecha_emision</text>
+<text class="at" x="698.4" y="1608.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1608.48">canal_emision</text>
+<text class="nt" x="1101.6" y="1608.48" text-anchor="end">web / mostrador</text>
+<text class="at" x="698.4" y="1630.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1630.08">embarcado</text>
+</g>
+<g class="ent" id="ent-EQUIPAJE" data-id="EQUIPAJE">
+<rect x="1267.2" y="1359.36" width="417.6" height="337.68" rx="6" fill="#FDF0E3" stroke="#B35C00" stroke-width="0.9"/>
+<path d="M 1267.2 1398.96 L 1267.2 1365.36 A 6 6 0 0 1 1273.2 1359.36 L 1678.8 1359.36 A 6 6 0 0 1 1684.8 1365.36 L 1684.8 1398.96 Z" fill="#B35C00" stroke="#B35C00" stroke-width="0.9"/>
+<text class="hdr" x="1476.0" y="1385.28" text-anchor="middle">EQUIPAJE</text>
+<text class="at" x="1274.4" y="1414.08" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="1297.44" y="1414.08">id_equipaje</text>
+<text class="at" x="1274.4" y="1435.68" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="1435.68">id_reserva</text>
+<text class="at" x="1274.4" y="1457.28" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="1297.44" y="1457.28">etiqueta</text>
+<text class="at" x="1274.4" y="1478.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1478.88">tipo</text>
+<text class="nt" x="1677.6" y="1478.88" text-anchor="end">mano / bodega</text>
+<text class="at" x="1274.4" y="1500.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1500.48">peso_kg</text>
+<text class="at" x="1274.4" y="1522.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1522.08">alto_cm</text>
+<text class="at" x="1274.4" y="1543.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1543.68">ancho_cm</text>
+<text class="at" x="1274.4" y="1565.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1565.28">largo_cm</text>
+<text class="at" x="1274.4" y="1586.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1586.88">exceso_peso</text>
+<text class="at" x="1274.4" y="1608.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1608.48">importe_exceso</text>
+<text class="at" x="1274.4" y="1630.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1630.08">es_especial</text>
+<text class="nt" x="1677.6" y="1630.08" text-anchor="end">instrumento, ski…</text>
+<text class="at" x="1274.4" y="1651.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1651.68">estado</text>
+<text class="at" x="1274.4" y="1673.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="1673.28">ubicacion_actual</text>
+</g>
+<g class="ent" id="ent-TRIPULACION_VUELO" data-id="TRIPULACION_VUELO">
+<rect x="1843.2" y="1359.36" width="417.6" height="229.68" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9" stroke-dasharray="5 3"/>
+<path d="M 1843.2 1398.96 L 1843.2 1365.36 A 6 6 0 0 1 1849.2 1359.36 L 2254.8 1359.36 A 6 6 0 0 1 2260.8 1365.36 L 2260.8 1398.96 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9" stroke-dasharray="5 3"/>
+<text class="hdr" x="2052.0" y="1376.64" text-anchor="middle">TRIPULACION_VUELO</text>
+<text class="sub" x="2052.0" y="1389.6" text-anchor="middle">entidad asociativa (N:M)</text>
+<text class="at" x="1850.4" y="1414.08" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
+<text class="pk" x="1873.44" y="1414.08">id_vuelo</text>
+<text class="at" x="1850.4" y="1435.68" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
+<text class="pk" x="1873.44" y="1435.68">id_empleado</text>
+<text class="at" x="1850.4" y="1457.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="1457.28">rol</text>
+<text class="nt" x="2253.6" y="1457.28" text-anchor="end">cmte. / copil. / TCP</text>
+<text class="at" x="1850.4" y="1478.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="1478.88">posicion_cabina</text>
+<text class="at" x="1850.4" y="1500.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="1500.48">hora_presentacion</text>
+<text class="at" x="1850.4" y="1522.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="1522.08">horas_servicio</text>
+<text class="at" x="1850.4" y="1543.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="1543.68">dietas</text>
+<text class="at" x="1850.4" y="1565.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="1565.28">observaciones</text>
+</g>
+<g class="ent" id="ent-MANTENIMIENTO" data-id="MANTENIMIENTO">
+<rect x="2419.2" y="1359.36" width="417.6" height="380.88" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 2419.2 1398.96 L 2419.2 1365.36 A 6 6 0 0 1 2425.2 1359.36 L 2830.8 1359.36 A 6 6 0 0 1 2836.8 1365.36 L 2836.8 1398.96 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="2628.0" y="1385.28" text-anchor="middle">MANTENIMIENTO</text>
+<text class="at" x="2426.4" y="1414.08" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="2449.44" y="1414.08">id_mantenimiento</text>
+<text class="at" x="2426.4" y="1435.68" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="2449.44" y="1435.68">matricula</text>
+<text class="at" x="2426.4" y="1457.28" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="2449.44" y="1457.28">id_empleado</text>
+<text class="at" x="2426.4" y="1478.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1478.88">tipo</text>
+<text class="nt" x="2829.6" y="1478.88" text-anchor="end">preventivo / correct.</text>
+<text class="at" x="2426.4" y="1500.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1500.48">nivel</text>
+<text class="nt" x="2829.6" y="1500.48" text-anchor="end">linea / hangar</text>
+<text class="at" x="2426.4" y="1522.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1522.08">descripcion</text>
+<text class="at" x="2426.4" y="1543.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1543.68">fecha_inicio</text>
+<text class="at" x="2426.4" y="1565.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1565.28">fecha_fin</text>
+<text class="at" x="2426.4" y="1586.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1586.88">horas_empleadas</text>
+<text class="at" x="2426.4" y="1608.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1608.48">piezas_sustituidas</text>
+<text class="at" x="2426.4" y="1630.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1630.08">costo_piezas</text>
+<text class="at" x="2426.4" y="1651.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1651.68">costo_mano_obra</text>
+<text class="at" x="2426.4" y="1673.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1673.28">costo_total</text>
+<text class="at" x="2426.4" y="1694.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1694.88">resultado</text>
+<text class="at" x="2426.4" y="1716.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1716.48">fecha_proxima_revision</text>
+</g>
+<g class="ent" id="ent-INCIDENCIA" data-id="INCIDENCIA">
+<rect x="2995.2" y="1359.36" width="417.6" height="337.68" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 2995.2 1398.96 L 2995.2 1365.36 A 6 6 0 0 1 3001.2 1359.36 L 3406.8 1359.36 A 6 6 0 0 1 3412.8 1365.36 L 3412.8 1398.96 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="3204.0" y="1385.28" text-anchor="middle">INCIDENCIA</text>
+<text class="at" x="3002.4" y="1414.08" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="3025.44" y="1414.08">id_incidencia</text>
+<text class="at" x="3002.4" y="1435.68" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="3025.44" y="1435.68">id_vuelo</text>
+<text class="at" x="3002.4" y="1457.28" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="3025.44" y="1457.28">id_empleado_registra</text>
+<text class="nt" x="3405.6" y="1457.28" text-anchor="end">-&gt; EMPLEADO</text>
+<text class="at" x="3002.4" y="1478.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1478.88">tipo</text>
+<text class="nt" x="3405.6" y="1478.88" text-anchor="end">retraso / cancelacion</text>
+<text class="at" x="3002.4" y="1500.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1500.48">categoria</text>
+<text class="at" x="3002.4" y="1522.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1522.08">descripcion</text>
+<text class="at" x="3002.4" y="1543.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1543.68">fecha_hora</text>
+<text class="at" x="3002.4" y="1565.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1565.28">gravedad</text>
+<text class="nt" x="3405.6" y="1565.28" text-anchor="end">leve / grave</text>
+<text class="at" x="3002.4" y="1586.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1586.88">minutos_retraso</text>
+<text class="at" x="3002.4" y="1608.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1608.48">causa</text>
+<text class="nt" x="3405.6" y="1608.48" text-anchor="end">meteo / tecnica / …</text>
+<text class="at" x="3002.4" y="1630.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1630.08">estado</text>
+<text class="at" x="3002.4" y="1651.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1651.68">compensacion_aplicada</text>
+<text class="at" x="3002.4" y="1673.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1673.28">importe_compensacion</text>
+</g>
+<g class="ent" id="ent-SERVICIO_VUELO" data-id="SERVICIO_VUELO">
+<rect x="3571.2" y="1359.36" width="417.6" height="316.08" rx="6" fill="#E7F4F1" stroke="#0F6B5C" stroke-width="0.9"/>
+<path d="M 3571.2 1398.96 L 3571.2 1365.36 A 6 6 0 0 1 3577.2 1359.36 L 3982.8 1359.36 A 6 6 0 0 1 3988.8 1365.36 L 3988.8 1398.96 Z" fill="#0F6B5C" stroke="#0F6B5C" stroke-width="0.9"/>
+<text class="hdr" x="3780.0" y="1385.28" text-anchor="middle">SERVICIO_VUELO</text>
+<text class="at" x="3578.4" y="1414.08" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="3601.44" y="1414.08">id_servicio</text>
+<text class="at" x="3578.4" y="1435.68" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="3601.44" y="1435.68">id_vuelo</text>
+<text class="at" x="3578.4" y="1457.28" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="3601.44" y="1457.28">id_proveedor</text>
+<text class="at" x="3578.4" y="1478.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1478.88">tipo</text>
+<text class="nt" x="3981.6" y="1478.88" text-anchor="end">catering / limpieza</text>
+<text class="at" x="3578.4" y="1500.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1500.48">descripcion</text>
+<text class="at" x="3578.4" y="1522.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1522.08">fecha_hora_solicitud</text>
+<text class="at" x="3578.4" y="1543.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1543.68">fecha_hora_ejecucion</text>
+<text class="at" x="3578.4" y="1565.28" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1565.28">cantidad</text>
+<text class="at" x="3578.4" y="1586.88" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1586.88">unidad</text>
+<text class="at" x="3578.4" y="1608.48" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1608.48">costo_unitario</text>
+<text class="at" x="3578.4" y="1630.08" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1630.08">costo_total</text>
+<text class="at" x="3578.4" y="1651.68" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3601.44" y="1651.68">estado</text>
+</g>
+<g class="ent" id="ent-IDIOMA" data-id="IDIOMA">
+<rect x="115.2" y="1898.64" width="417.6" height="164.88" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
+<path d="M 115.2 1938.24 L 115.2 1904.64 A 6 6 0 0 1 121.2 1898.64 L 526.8 1898.64 A 6 6 0 0 1 532.8 1904.64 L 532.8 1938.24 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
+<text class="hdr" x="324.0" y="1924.56" text-anchor="middle">IDIOMA</text>
+<text class="at" x="122.4" y="1953.36" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="145.44" y="1953.36">id_idioma</text>
+<text class="at" x="122.4" y="1974.96" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="145.44" y="1974.96">codigo_iso</text>
+<text class="nt" x="525.6" y="1974.96" text-anchor="end">ej. es, en</text>
+<text class="at" x="122.4" y="1996.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="1996.56">nombre</text>
+<text class="at" x="122.4" y="2018.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="2018.16">familia_linguistica</text>
+<text class="at" x="122.4" y="2039.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="145.44" y="2039.76">alfabeto</text>
+</g>
+<g class="ent" id="ent-EMPLEADO_IDIOMA" data-id="EMPLEADO_IDIOMA">
+<rect x="691.2" y="1898.64" width="417.6" height="208.08" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9" stroke-dasharray="5 3"/>
+<path d="M 691.2 1938.24 L 691.2 1904.64 A 6 6 0 0 1 697.2 1898.64 L 1102.8 1898.64 A 6 6 0 0 1 1108.8 1904.64 L 1108.8 1938.24 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9" stroke-dasharray="5 3"/>
+<text class="hdr" x="900.0" y="1915.92" text-anchor="middle">EMPLEADO_IDIOMA</text>
+<text class="sub" x="900.0" y="1928.88" text-anchor="middle">entidad asociativa (N:M)</text>
+<text class="at" x="698.4" y="1953.36" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
+<text class="pk" x="721.44" y="1953.36">id_empleado</text>
+<text class="at" x="698.4" y="1974.96" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
+<text class="pk" x="721.44" y="1974.96">id_idioma</text>
+<text class="at" x="698.4" y="1996.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="1996.56">nivel</text>
+<text class="nt" x="1101.6" y="1996.56" text-anchor="end">A1 … C2 (MCER)</text>
+<text class="at" x="698.4" y="2018.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="2018.16">certificado</text>
+<text class="at" x="698.4" y="2039.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="2039.76">entidad_certificadora</text>
+<text class="at" x="698.4" y="2061.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="2061.36">fecha_acreditacion</text>
+<text class="at" x="698.4" y="2082.96" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="721.44" y="2082.96">fecha_caducidad</text>
+</g>
+<g class="ent" id="ent-EMPLEADO" data-id="EMPLEADO">
+<rect x="1267.2" y="1898.64" width="417.6" height="424.08" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
+<path d="M 1267.2 1938.24 L 1267.2 1904.64 A 6 6 0 0 1 1273.2 1898.64 L 1678.8 1898.64 A 6 6 0 0 1 1684.8 1904.64 L 1684.8 1938.24 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
+<text class="hdr" x="1476.0" y="1924.56" text-anchor="middle">EMPLEADO</text>
+<text class="at" x="1274.4" y="1953.36" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="1297.44" y="1953.36">id_empleado</text>
+<text class="at" x="1274.4" y="1974.96" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="1297.44" y="1974.96">num_empleado</text>
+<text class="at" x="1274.4" y="1996.56" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="1996.56">id_aeropuerto</text>
+<text class="at" x="1274.4" y="2018.16" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="2018.16">id_puesto</text>
+<text class="at" x="1274.4" y="2039.76" font-weight="700" fill="#6B7C8C" font-size="6.6px">FK</text>
+<text class="fk" x="1297.44" y="2039.76">id_supervisor</text>
+<text class="nt" x="1677.6" y="2039.76" text-anchor="end">-&gt; EMPLEADO</text>
+<text class="at" x="1274.4" y="2061.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2061.36">nombre</text>
+<text class="at" x="1274.4" y="2082.96" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2082.96">apellido1</text>
+<text class="at" x="1274.4" y="2104.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2104.56">apellido2</text>
+<text class="at" x="1274.4" y="2126.16" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="1297.44" y="2126.16">num_documento</text>
+<text class="at" x="1274.4" y="2147.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2147.76">fecha_nacimiento</text>
+<text class="at" x="1274.4" y="2169.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2169.36">email</text>
+<text class="at" x="1274.4" y="2190.96" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2190.96">telefono</text>
+<text class="at" x="1274.4" y="2212.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2212.56">fecha_contrato</text>
+<text class="at" x="1274.4" y="2234.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2234.16">tipo_contrato</text>
+<text class="at" x="1274.4" y="2255.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2255.76">turno</text>
+<text class="at" x="1274.4" y="2277.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2277.36">salario_bruto</text>
+<text class="at" x="1274.4" y="2298.96" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1297.44" y="2298.96">estado</text>
+</g>
+<g class="ent" id="ent-PILOTO" data-id="PILOTO">
+<rect x="1843.2" y="1898.64" width="417.6" height="294.48" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
+<path d="M 1843.2 1938.24 L 1843.2 1904.64 A 6 6 0 0 1 1849.2 1898.64 L 2254.8 1898.64 A 6 6 0 0 1 2260.8 1904.64 L 2260.8 1938.24 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
+<text class="hdr" x="2052.0" y="1915.92" text-anchor="middle">PILOTO</text>
+<text class="sub" x="2052.0" y="1928.88" text-anchor="middle">subtipo de EMPLEADO</text>
+<text class="at" x="1850.4" y="1953.36" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
+<text class="pk" x="1873.44" y="1953.36">id_empleado</text>
+<text class="nt" x="2253.6" y="1953.36" text-anchor="end">-&gt; EMPLEADO</text>
+<text class="at" x="1850.4" y="1974.96" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="1873.44" y="1974.96">num_licencia_atpl</text>
+<text class="at" x="1850.4" y="1996.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="1996.56">tipo_licencia</text>
+<text class="nt" x="2253.6" y="1996.56" text-anchor="end">ATPL / CPL</text>
+<text class="at" x="1850.4" y="2018.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="2018.16">fecha_expedicion</text>
+<text class="at" x="1850.4" y="2039.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="2039.76">fecha_caducidad_licencia</text>
+<text class="at" x="1850.4" y="2061.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="2061.36">categoria</text>
+<text class="nt" x="2253.6" y="2061.36" text-anchor="end">cmte. / primer of.</text>
+<text class="at" x="1850.4" y="2082.96" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="2082.96">horas_vuelo_totales</text>
+<text class="at" x="1850.4" y="2104.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="2104.56">horas_ultimos_90_dias</text>
+<text class="at" x="1850.4" y="2126.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="2126.16">habilitaciones_tipo</text>
+<text class="nt" x="2253.6" y="2126.16" text-anchor="end">A320, B737…</text>
+<text class="at" x="1850.4" y="2147.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="2147.76">clase_certif_medico</text>
+<text class="nt" x="2253.6" y="2147.76" text-anchor="end">clase 1</text>
+<text class="at" x="1850.4" y="2169.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="1873.44" y="2169.36">fecha_caducidad_medico</text>
+</g>
+<g class="ent" id="ent-AZAFATA" data-id="AZAFATA">
+<rect x="2419.2" y="1898.64" width="417.6" height="359.28" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
+<path d="M 2419.2 1938.24 L 2419.2 1904.64 A 6 6 0 0 1 2425.2 1898.64 L 2830.8 1898.64 A 6 6 0 0 1 2836.8 1904.64 L 2836.8 1938.24 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
+<text class="hdr" x="2628.0" y="1915.92" text-anchor="middle">AZAFATA</text>
+<text class="sub" x="2628.0" y="1928.88" text-anchor="middle">subtipo de EMPLEADO (TCP)</text>
+<text class="at" x="2426.4" y="1953.36" font-weight="700" fill="#6B7C8C" font-size="6.6px">PF</text>
+<text class="pk" x="2449.44" y="1953.36">id_empleado</text>
+<text class="nt" x="2829.6" y="1953.36" text-anchor="end">-&gt; EMPLEADO</text>
+<text class="at" x="2426.4" y="1974.96" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="2449.44" y="1974.96">num_licencia_tcp</text>
+<text class="at" x="2426.4" y="1996.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="1996.56">fecha_expedicion_licencia</text>
+<text class="at" x="2426.4" y="2018.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2018.16">fecha_caducidad_licencia</text>
+<text class="at" x="2426.4" y="2039.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2039.76">categoria</text>
+<text class="nt" x="2829.6" y="2039.76" text-anchor="end">jefe cabina / TCP</text>
+<text class="at" x="2426.4" y="2061.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2061.36">horas_vuelo_acumuladas</text>
+<text class="at" x="2426.4" y="2082.96" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2082.96">cert_primeros_auxilios</text>
+<text class="at" x="2426.4" y="2104.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2104.56">cert_evacuacion</text>
+<text class="at" x="2426.4" y="2126.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2126.16">cert_mercancias_peligrosas</text>
+<text class="at" x="2426.4" y="2147.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2147.76">cert_extincion_incendios</text>
+<text class="at" x="2426.4" y="2169.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2169.36">formacion_seguridad</text>
+<text class="at" x="2426.4" y="2190.96" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2190.96">talla_uniforme</text>
+<text class="at" x="2426.4" y="2212.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2212.56">fecha_reconoc_medico</text>
+<text class="at" x="2426.4" y="2234.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="2449.44" y="2234.16">estado</text>
+</g>
+<g class="ent" id="ent-PUESTO" data-id="PUESTO">
+<rect x="2995.2" y="1898.64" width="417.6" height="294.48" rx="6" fill="#F1EAF9" stroke="#5B2C8D" stroke-width="0.9"/>
+<path d="M 2995.2 1938.24 L 2995.2 1904.64 A 6 6 0 0 1 3001.2 1898.64 L 3406.8 1898.64 A 6 6 0 0 1 3412.8 1904.64 L 3412.8 1938.24 Z" fill="#5B2C8D" stroke="#5B2C8D" stroke-width="0.9"/>
+<text class="hdr" x="3204.0" y="1924.56" text-anchor="middle">PUESTO</text>
+<text class="at" x="3002.4" y="1953.36" font-weight="700" fill="#6B7C8C" font-size="6.6px">PK</text>
+<text class="pk" x="3025.44" y="1953.36">id_puesto</text>
+<text class="at" x="3002.4" y="1974.96" font-weight="700" fill="#6B7C8C" font-size="6.6px">UK</text>
+<text class="at" x="3025.44" y="1974.96">codigo</text>
+<text class="at" x="3002.4" y="1996.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="1996.56">nombre</text>
+<text class="at" x="3002.4" y="2018.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="2018.16">departamento</text>
+<text class="at" x="3002.4" y="2039.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="2039.76">categoria</text>
+<text class="nt" x="3405.6" y="2039.76" text-anchor="end">A / B / C</text>
+<text class="at" x="3002.4" y="2061.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="2061.36">nivel_convenio</text>
+<text class="at" x="3002.4" y="2082.96" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="2082.96">salario_base_min</text>
+<text class="at" x="3002.4" y="2104.56" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="2104.56">salario_base_max</text>
+<text class="at" x="3002.4" y="2126.16" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="2126.16">requiere_licencia</text>
+<text class="at" x="3002.4" y="2147.76" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="2147.76">requiere_idiomas</text>
+<text class="at" x="3002.4" y="2169.36" font-weight="700" fill="#6B7C8C" font-size="6.6px"></text>
+<text class="at" x="3025.44" y="2169.36">descripcion</text>
+</g>
 <text class="ttl" x="108.0" y="72.0">Diagrama Entidad-Relacion — Gestion de un Aeropuerto</text>
-<text class="stl" x="108.0" y="106.56">Modelo logico relacional · 19 entidades · 24 relaciones · 3ª forma normal</text>
-<rect x="2916.0" y="172.8" width="417.6" height="468.0" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>
-<text class="lgb" x="2931.84" y="194.4">Leyenda</text>
-<text class="lg" x="2931.84" y="216.0"></text>
-<text class="lg" x="2931.84" y="237.6">PK    clave primaria  (negrita y subrayada)</text>
-<text class="lg" x="2931.84" y="259.2">FK    clave ajena  (cursiva)</text>
-<text class="lg" x="2931.84" y="280.8">PF    clave primaria compuesta</text>
-<text class="lg" x="2931.84" y="302.4">         que ademas es ajena</text>
-<text class="lg" x="2931.84" y="324.0">UK    clave alternativa / UNIQUE</text>
-<text class="lg" x="2931.84" y="345.6"></text>
-<text class="lg" x="2931.84" y="367.2">1 — N    uno a muchos</text>
-<text class="lg" x="2931.84" y="388.8">1 — 1    uno a uno</text>
-<text class="lg" x="2931.84" y="410.4"></text>
-<text class="lg" x="2931.84" y="432.0">Borde discontinuo:  entidad debil</text>
-<text class="lg" x="2931.84" y="453.6">o asociativa (resuelve un N:M)</text>
-<text class="lg" x="2931.84" y="475.2"></text>
-<text class="lg" x="2931.84" y="496.8">Areas funcionales:</text>
-<rect x="2933.28" y="540.72" width="18.72" height="12.24" fill="#1F4E79"/>
-<text class="lg" x="2959.2" y="551.52">Infraestructura aeroportuaria</text>
-<rect x="2933.28" y="562.32" width="18.72" height="12.24" fill="#0F6B5C"/>
-<text class="lg" x="2959.2" y="573.12">Operacion aerea y flota</text>
-<rect x="2933.28" y="583.92" width="18.72" height="12.24" fill="#B35C00"/>
-<text class="lg" x="2959.2" y="594.72">Comercial / pasajero</text>
-<rect x="2933.28" y="605.52" width="18.72" height="12.24" fill="#5B2C8D"/>
-<text class="lg" x="2959.2" y="616.32">Personal y tripulacion</text>
-<rect x="2354.4" y="1288.8" width="979.2" height="381.6" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>
-<text class="lgb" x="2370.24" y="1310.4">Reglas de negocio aplicadas</text>
-<text class="lg" x="2370.24" y="1332.18"></text>
-<text class="lg" x="2370.24" y="1353.96">1.  VUELO referencia dos veces a AEROPUERTO, en inicio y en destino: son dos claves</text>
-<text class="lg" x="2370.24" y="1375.74">     ajenas distintas sobre la misma tabla, no un atributo 'pais'.</text>
-<text class="lg" x="2370.24" y="1397.52">2.  AEROLINEA se identifica por su permiso de operacion (AOC): numero, autoridad que</text>
-<text class="lg" x="2370.24" y="1419.3">     lo expide y fechas de expedicion y caducidad. No almacena precios: el importe es</text>
-<text class="lg" x="2370.24" y="1441.08">     un hecho de la RESERVA, no de la compania.</text>
-<text class="lg" x="2370.24" y="1462.86">3.  PASAJERO no guarda datos del billete. El billete se reparte entre RESERVA (contrato</text>
-<text class="lg" x="2370.24" y="1484.64">     y precio) y TARJETA_EMBARQUE (asiento y embarque), que son hechos de cada vuelo.</text>
-<text class="lg" x="2370.24" y="1506.42">4.  Los idiomas de la tripulacion son un atributo multivaluado: se modelan con la entidad</text>
-<text class="lg" x="2370.24" y="1528.2">     IDIOMA y la asociativa EMPLEADO_IDIOMA, que ademas guarda el nivel MCER y el</text>
-<text class="lg" x="2370.24" y="1549.98">     certificado. Nunca como una columna 'idiomas' con valores separados por comas.</text>
-<text class="lg" x="2370.24" y="1571.76">5.  PILOTO y AZAFATA son subtipos de EMPLEADO en relacion 1:1: comparten la clave</text>
-<text class="lg" x="2370.24" y="1593.54">     id_empleado y anaden sus licencias, certificados y horas de vuelo propias.</text>
-<text class="lg" x="2370.24" y="1615.32">6.  TRIPULACION_VUELO resuelve el N:M entre VUELO y EMPLEADO; su clave es compuesta.</text>
-<text class="lg" x="2370.24" y="1637.1">7.  EMPLEADO tiene una relacion reflexiva 1:N (id_supervisor), que admite NULL en la raiz.</text>
-<text class="lg" x="2370.24" y="1658.88">8.  RESERVA -&gt; TARJETA_EMBARQUE es 1:1, implementada con UNIQUE sobre id_reserva.</text>
+<text class="stl" x="108.0" y="106.56">Modelo logico relacional · 26 entidades · 34 relaciones · 3ª forma normal</text>
+<rect x="2995.2" y="2495.52" width="417.6" height="331.2" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>
+<text class="lgb" x="3011.04" y="2518.56">Leyenda</text>
+<text class="lg" x="3011.04" y="2543.16"></text>
+<text class="lg" x="3011.04" y="2567.76">PK    clave primaria  (negrita y subrayada)</text>
+<text class="lg" x="3011.04" y="2592.36">FK    clave ajena  (cursiva)</text>
+<text class="lg" x="3011.04" y="2616.96">PF    clave primaria compuesta</text>
+<text class="lg" x="3011.04" y="2641.56">         que ademas es ajena</text>
+<text class="lg" x="3011.04" y="2666.16">UK    clave alternativa / UNIQUE</text>
+<text class="lg" x="3011.04" y="2690.76"></text>
+<text class="lg" x="3011.04" y="2715.36">1 — N    uno a muchos</text>
+<text class="lg" x="3011.04" y="2739.96">1 — 1    uno a uno</text>
+<text class="lg" x="3011.04" y="2764.56"></text>
+<text class="lg" x="3011.04" y="2789.16">Borde discontinuo:  entidad debil</text>
+<text class="lg" x="3011.04" y="2813.76">o asociativa (resuelve un N:M)</text>
+<rect x="3571.2" y="2495.52" width="417.6" height="331.2" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>
+<text class="lgb" x="3587.04" y="2518.56">Areas funcionales</text>
+<rect x="3588.48" y="2589.7" width="21.6" height="14.4" fill="#1F4E79" stroke="#1F4E79"/>
+<text class="lg" x="3620.16" y="2599.78">Infraestructura aeroportuaria</text>
+<rect x="3588.48" y="2648.74" width="21.6" height="14.4" fill="#0F6B5C" stroke="#0F6B5C"/>
+<text class="lg" x="3620.16" y="2658.82">Operacion aerea y flota</text>
+<rect x="3588.48" y="2707.78" width="21.6" height="14.4" fill="#B35C00" stroke="#B35C00"/>
+<text class="lg" x="3620.16" y="2717.86">Comercial / pasajero</text>
+<rect x="3588.48" y="2766.82" width="21.6" height="14.4" fill="#5B2C8D" stroke="#5B2C8D"/>
+<text class="lg" x="3620.16" y="2776.9">Personal y tripulacion</text>
+<rect x="115.2" y="2495.52" width="2721.6" height="331.2" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>
+<text class="lgb" x="131.04" y="2517.12">Reglas de negocio aplicadas</text>
+<text class="lg" x="131.04" y="2536.99"></text>
+<text class="lg" x="131.04" y="2556.86">1.  VUELO referencia dos veces a AEROPUERTO, en inicio y en destino: son dos claves ajenas distintas sobre la misma tabla, no un atributo 'pais'.</text>
+<text class="lg" x="131.04" y="2576.74">2.  AEROLINEA se identifica por su permiso de operacion (AOC): numero, autoridad emisora y fechas de expedicion y caducidad. No almacena precios: el</text>
+<text class="lg" x="131.04" y="2596.61">     precio vive en TARIFA (lo que la compania publica) y en RESERVA (lo que el pasajero paga de hecho).</text>
+<text class="lg" x="131.04" y="2616.48">3.  PASAJERO no guarda datos del billete. El billete se reparte entre RESERVA (contrato y precio), PAGO (cobro) y TARJETA_EMBARQUE (asiento y</text>
+<text class="lg" x="131.04" y="2636.35">     embarque), porque son hechos de cada vuelo concreto y no de la persona.</text>
+<text class="lg" x="131.04" y="2656.22">4.  Los idiomas de la tripulacion son un atributo multivaluado: se modelan con la entidad IDIOMA y la asociativa EMPLEADO_IDIOMA, que ademas guarda</text>
+<text class="lg" x="131.04" y="2676.1">     el nivel MCER y el certificado. Nunca como una columna 'idiomas' con valores separados por comas: eso rompe la 1ª forma normal.</text>
+<text class="lg" x="131.04" y="2695.97">5.  PILOTO y AZAFATA son subtipos de EMPLEADO en relacion 1:1: comparten la clave id_empleado y anaden licencias, certificados y horas de vuelo.</text>
+<text class="lg" x="131.04" y="2715.84">6.  TRIPULACION_VUELO resuelve el N:M entre VUELO y EMPLEADO; EMPLEADO_IDIOMA hace lo mismo entre EMPLEADO e IDIOMA. Claves compuestas.</text>
+<text class="lg" x="131.04" y="2735.71">7.  EMPLEADO tiene una relacion reflexiva 1:N (id_supervisor), que admite NULL en la raiz de la jerarquia.</text>
+<text class="lg" x="131.04" y="2755.58">8.  RESERVA -&gt; TARJETA_EMBARQUE es 1:1, implementada con UNIQUE sobre id_reserva en TARJETA_EMBARQUE.</text>
+<text class="lg" x="131.04" y="2775.46">9.  MODELO_AVION se separa de AVION para no repetir las caracteristicas tecnicas en cada aeronave; ASIENTO se separa porque la configuracion de</text>
+<text class="lg" x="131.04" y="2795.33">     cabina depende de la unidad concreta, no solo del modelo.</text>
+<text class="lg" x="131.04" y="2815.2">10. PUESTO se separa de EMPLEADO para no repetir departamento, categoria y banda salarial en cada ficha de personal.</text>
 </svg>

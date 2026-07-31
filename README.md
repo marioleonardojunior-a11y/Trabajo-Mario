@@ -1,73 +1,97 @@
 # Diagrama Entidad-Relación — Gestión de un Aeropuerto
 
-Modelo lógico relacional de un aeropuerto: **19 entidades**, **24 relaciones**,
-en 3ª forma normal, generado como archivo **Visio nativo (`.vsdx`)** totalmente
-editable. Lienzo de 48 × 33 pulgadas (tamaño póster: en Visio se ve completo con
-`Ver → Ajustar a la ventana` y se hace zoom sin perder calidad).
+Modelo lógico relacional de un aeropuerto: **26 entidades**, **34 relaciones**,
+**330 atributos**, en 3ª forma normal. Se genera en cuatro formatos desde una
+única fuente (`modelo.py`).
 
 ## Archivos
 
 | Archivo | Para qué sirve |
 |---|---|
+| `aeropuerto_ER.html` | **Para abrir en el navegador.** Diagrama con zoom y arrastre, esquema completo filtrable y las reglas de negocio. Autocontenido: un solo archivo, sin internet. |
 | `aeropuerto_ER.vsdx` | **El diagrama en Visio.** Doble clic para abrirlo; todas las formas son editables. |
-| `aeropuerto_ER.svg` | Vector alternativo. Visio también lo abre (`Archivo → Abrir`) y lo convierte en formas. Sirve igual para Word, PowerPoint o Google Docs. |
-| `aeropuerto_ER.png` | Vista previa en imagen, lista para pegar en cualquier documento. |
-| `modelo.py` | Entidades, atributos, relaciones y posiciones. **Única fuente de verdad.** |
+| `aeropuerto_ER.svg` | Vector. Visio también lo abre (`Archivo → Abrir`) y lo convierte en formas. Sirve para Word, PowerPoint o Google Docs. |
+| `aeropuerto_ER.png` | Imagen, lista para pegar en cualquier documento. |
+| `modelo.py` | Entidades, atributos, relaciones y rejilla de colocación. **Única fuente de verdad.** |
+| `rutas.py` | Router: calcula el trazado de los conectores y verifica que no haya cruces. |
 | `generar_vsdx.py` | Construye el paquete `.vsdx` (OPC/ZIP + XML de Visio). Sin dependencias. |
-| `generar_svg.py` | Construye el SVG a partir del mismo modelo. |
+| `generar_svg.py` | Construye el SVG. |
+| `generar_html.py` | Construye la página HTML incrustando el SVG. |
+| `rutas_cache.json` | Trazado ya calculado. Se regenera solo si cambia el modelo. |
 
 ## Entidades
 
-**Infraestructura aeroportuaria** — `AEROPUERTO`, `TERMINAL`, `PUERTA_EMBARQUE`, `PISTA`
+**Infraestructura aeroportuaria (4)** — `AEROPUERTO`, `TERMINAL`, `PUERTA_EMBARQUE`, `PISTA`
 
-**Operación aérea y flota** — `AEROLINEA`, `MODELO_AVION`, `AVION`, `VUELO`, `MANTENIMIENTO`
+**Operación aérea y flota (9)** — `AEROLINEA`, `MODELO_AVION`, `AVION`, `ASIENTO`, `VUELO`, `MANTENIMIENTO`, `INCIDENCIA`, `PROVEEDOR`, `SERVICIO_VUELO`
 
-**Comercial / pasajero** — `PASAJERO`, `RESERVA`, `TARJETA_EMBARQUE`, `EQUIPAJE`
+**Comercial / pasajero (6)** — `PASAJERO`, `TARIFA`, `RESERVA`, `PAGO`, `TARJETA_EMBARQUE`, `EQUIPAJE`
 
-**Personal y tripulación** — `EMPLEADO`, `PILOTO`, `AZAFATA`, `IDIOMA`, `EMPLEADO_IDIOMA`, `TRIPULACION_VUELO`
+**Personal y tripulación (7)** — `EMPLEADO`, `PUESTO`, `PILOTO`, `AZAFATA`, `IDIOMA`, `EMPLEADO_IDIOMA`, `TRIPULACION_VUELO`
 
 ## Decisiones de modelado
 
 1. **`VUELO` lleva inicio y destino, no país.** `id_aerop_inicio` e
-   `id_aerop_destino` son dos claves ajenas distintas hacia `AEROPUERTO`. El país
-   se consulta a través del aeropuerto; duplicarlo en el vuelo rompería la 3FN.
-2. **`AEROLINEA` se identifica por su permiso de operación (AOC)**, con número,
+   `id_aerop_destino` son dos claves ajenas distintas hacia `AEROPUERTO`.
+2. **`AEROLINEA` se identifica por su permiso de operación (AOC)**: número,
    autoridad emisora y fechas de expedición y caducidad. **No almacena precios**:
-   el importe es un hecho de la `RESERVA`, no de la compañía.
+   el precio vive en `TARIFA` (lo que la compañía publica) y en `RESERVA` (lo que
+   el pasajero paga de hecho).
 3. **`PASAJERO` no guarda datos del billete.** El billete se reparte entre
-   `RESERVA` (contrato, clase y precio) y `TARJETA_EMBARQUE` (asiento y embarque),
-   porque son hechos de cada vuelo concreto, no de la persona.
-4. **Los idiomas de la tripulación son un atributo multivaluado**, así que se
-   modelan con la entidad `IDIOMA` y la asociativa `EMPLEADO_IDIOMA`, que además
-   guarda el nivel MCER y el certificado. Nunca como una columna `idiomas` con
-   valores separados por comas.
-5. **`PILOTO` y `AZAFATA` son subtipos de `EMPLEADO`** en relación 1:1: comparten
-   la clave `id_empleado` y añaden sus licencias, certificados y horas de vuelo.
-6. `TRIPULACION_VUELO` resuelve el N:M entre `VUELO` y `EMPLEADO`; su clave
-   primaria es compuesta.
+   `RESERVA` (contrato y precio), `PAGO` (cobro) y `TARJETA_EMBARQUE` (asiento y
+   embarque), porque son hechos de cada vuelo concreto y no de la persona.
+4. **Los idiomas de la tripulación son un atributo multivaluado**: entidad
+   `IDIOMA` más la asociativa `EMPLEADO_IDIOMA`, que guarda el nivel MCER y el
+   certificado. Una columna `idiomas` con valores separados por comas rompería
+   la 1ª forma normal.
+5. **`PILOTO` y `AZAFATA` son subtipos de `EMPLEADO`** en relación 1:1:
+   comparten `id_empleado` y añaden licencias, certificados y horas de vuelo.
+6. `TRIPULACION_VUELO` y `EMPLEADO_IDIOMA` resuelven los dos N:M del modelo, con
+   clave primaria compuesta.
 7. `EMPLEADO` tiene una relación reflexiva 1:N (`id_supervisor`), que admite
    `NULL` en la raíz de la jerarquía.
-8. `RESERVA → TARJETA_EMBARQUE` es 1:1, implementada con `UNIQUE` sobre
-   `id_reserva`.
+8. `RESERVA → TARJETA_EMBARQUE` es 1:1, con `UNIQUE` sobre `id_reserva`.
 9. `MODELO_AVION` se separa de `AVION` para no repetir las características
-   técnicas del modelo en cada aeronave de la flota.
+   técnicas; `ASIENTO` se separa porque la configuración de cabina depende de la
+   unidad concreta, no solo del modelo.
+10. `PUESTO` se separa de `EMPLEADO` para no repetir departamento, categoría y
+    banda salarial en cada ficha.
 
-## Organización del lienzo
+## Cómo se coloca el diagrama
 
-Rejilla de **6 columnas × 4 filas**. Las celdas que quedan libres se usan a
-propósito como corredores de trazado y para la leyenda y las notas, de modo que
-las líneas discurren por canales despejados. El resultado no tiene ningún cruce
-de líneas:
+La posición se declara con una rejilla (`GRID` en `modelo.py`): 7 columnas × 4
+filas. El alto de cada fila, el tamaño de página y el centro de cada caja se
+calculan solos a partir del número de atributos, así que añadir un campo no
+descuadra nada.
 
-- Canales horizontales entre filas (`CH_A1`, `CH_A2`, `CH_B1`, `CH_B2`, `CH_C1`,
-  `CH_C2`) para los conectores que cambian de fila.
-- Canal vertical por el margen izquierdo (`CH_IZQ`) para la única relación que
-  atraviesa el diagrama de arriba abajo (`AEROPUERTO → EMPLEADO`).
-- Las dos claves ajenas `AEROPUERTO → VUELO` se **anidan** (la salida más a la
-  izquierda usa el canal más bajo) para que no se corten entre sí.
-- Los helpers `_straight()` y `_vert()` **validan** que el conector quede dentro
-  de ambas cajas: si mueves una entidad y una línea deja de encajar, el generador
-  falla con un error en vez de producir un diagrama torcido.
+Las celdas que quedan vacías son deliberadas: sirven de corredor de trazado.
+
+## Cómo se trazan las líneas
+
+`rutas.py` genera varias rutas candidatas por relación (recta, en Z por un
+canal, en L por dos canales) y elige la de menor penalización:
+
+| Situación | Penalización |
+|---|---|
+| La línea pasaría por encima de una caja | prohibitiva |
+| Cruza otro conector | alta |
+| Se solapa en paralelo con otro conector | muy alta |
+| Sale por un punto ya usado en ese lado | media |
+| Longitud y número de giros | desempate |
+
+Se trazan de la relación más corta a la más larga (las vecinas se quedan el
+camino directo, las largas rodean), y después se hacen varias pasadas de
+*rip-up & reroute*: se quita una línea, se vuelve a trazar contra el resto y
+solo se acepta si mejora.
+
+Resultado verificado sobre el trazado final:
+
+- **0** líneas por encima de una caja
+- **0** solapamientos
+- **9** cruces entre líneas (de 34 relaciones)
+
+El cálculo tarda unos 3 minutos, así que el resultado se guarda en
+`rutas_cache.json` y solo se recalcula si cambia el modelo o los pesos.
 
 ## Notación
 
@@ -78,26 +102,31 @@ de líneas:
 - Borde discontinuo: entidad débil o asociativa
 - Color del encabezado: área funcional del subsistema
 
-## Regenerar el diagrama
+## Regenerar
 
 Edita `modelo.py` y ejecuta:
 
 ```bash
-python3 generar_vsdx.py   # -> aeropuerto_ER.vsdx
+python3 generar_vsdx.py   # -> aeropuerto_ER.vsdx  (recalcula el trazado si hace falta)
 python3 generar_svg.py    # -> aeropuerto_ER.svg
+python3 generar_html.py   # -> aeropuerto_ER.html
 ```
 
-No hace falta instalar nada: sólo Python 3.
+Sin dependencias: sólo Python 3.
 
 ## Validación
 
-El `.vsdx` se comprueba de forma independiente con **libvisio** (`vsd2text`,
-`vsd2raw`), el mismo parser de Visio que usan LibreOffice e Inkscape:
+El `.vsdx` se comprueba con **libvisio** (`vsd2text`, `vsd2raw`), el mismo parser
+de Visio que usan LibreOffice e Inkscape:
 
-- Página de 48 × 33 in, 148 formas, 136 trazados con sus colores de relleno y borde.
-- Formato de texto intacto: 21 subrayados, que son exactamente las 21 claves
-  primarias del modelo (15 `PK` simples + 6 `PF` compuestas), 91 negritas y 46 cursivas.
-- Las 19 entidades y los 24 nombres de relación aparecen en el texto extraído.
+- Página de 57 × 40,3 in, 204 formas, 186 trazados con sus colores.
+- Formato de texto intacto: 28 subrayados, exactamente las 28 claves primarias
+  del modelo (`PK` + `PF`); 126 negritas y 66 cursivas.
+- Las 26 entidades y los 34 nombres de relación aparecen en el texto extraído.
 
-Nota: es una validación fuerte, pero no equivale a haber abierto el archivo en
-Microsoft Visio, que no está disponible en el entorno donde se genera.
+La página HTML se prueba con Playwright: sin errores de consola, zoom y filtro
+operativos, el tema explícito gana sobre la preferencia del sistema, y sin
+desborde horizontal a 390, 768 ni 1440 px.
+
+Nota: es una validación fuerte, pero no equivale a abrir el `.vsdx` en Microsoft
+Visio, que no está disponible en el entorno donde se genera.

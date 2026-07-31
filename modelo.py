@@ -1,19 +1,17 @@
 """Modelo entidad-relacion de un aeropuerto.
 
-Define las entidades, sus atributos y las relaciones entre ellas, junto con la
-posicion de cada caja en el lienzo. Este modulo es la unica fuente de verdad:
-tanto el generador de Visio (.vsdx) como el de SVG lo consumen.
+Unica fuente de verdad: la consumen el generador de Visio (.vsdx), el de SVG y
+la pagina HTML.
+
+La posicion de cada entidad se declara con una rejilla (GRID); el tamano de las
+cajas, los anchos de fila y el tamano de pagina se calculan solos. El trazado de
+los conectores lo resuelve `rutas.calcular_rutas`, que elige canales despejados
+y minimiza los cruces.
 
 Sistema de coordenadas: pulgadas, origen abajo-izquierda (convencion Visio).
-
-Disposicion: rejilla de 6 columnas x 4 filas. Las celdas libres (C4R2, C6R1,
-C5R3, C6R3, C6R4) se usan como corredores de trazado y para leyenda/notas, de
-modo que las lineas discurren por canales despejados y casi no se cruzan.
 """
 
-# --- Lienzo ---------------------------------------------------------------
-PAGE_W = 48.0
-PAGE_H = 33.0
+import rutas
 
 # --- Paleta por area funcional -------------------------------------------
 AREAS = {
@@ -23,371 +21,475 @@ AREAS = {
     "personal": ("#5B2C8D", "#F1EAF9", "Personal y tripulacion"),
 }
 
-# Geometria de las cajas
+# --- Geometria ------------------------------------------------------------
 BOX_W = 5.8
 HEADER_H = 0.55
 ATTR_H = 0.30
 BODY_PAD = 0.24
 
-# Centros de columna (paso 7.8 = 5.8 de caja + 2.0 de corredor)
-C1, C2, C3, C4, C5, C6 = 4.4, 12.2, 20.0, 27.8, 35.6, 43.4
-# Borde superior de cada fila (paso 7.3 / 8.2 segun altura maxima de la fila)
-R1, R2, R3, R4 = 30.6, 23.3, 15.1, 8.1
-
-# Canales horizontales despejados entre filas
-CH_A1, CH_A2 = 24.10, 24.50   # entre R1 y R2
-CH_B1, CH_B2 = 15.90, 16.30   # entre R2 y R3
-CH_C1, CH_C2 = 9.00, 9.50     # entre R3 y R4
-CH_IZQ = 0.75                 # canal vertical por el margen izquierdo
+MARGEN_X = 1.6
+MARGEN_INF = 1.0
+COL_GAP = 2.2       # corredor vertical entre columnas
+ROW_GAP = 2.2       # corredor horizontal entre filas
+TITULO_H = 2.4
+BANDA_GAP = 2.4     # hueco entre la ultima fila y la banda de leyenda/notas
+BANDA_H = 4.6
 
 # Marcadores de atributo
 PK, FK, PFK, UK, AT = "PK", "FK", "PF", "UK", ""
 
 
-def _attr(name, kind=AT, note=""):
+def _a(name, kind=AT, note=""):
     return {"name": name, "kind": kind, "note": note}
 
 
 # --- Entidades ------------------------------------------------------------
-# cx = centro X, top = borde superior. La altura se calcula sola.
-ENTITIES = [
-    # ---------------- Fila 1: infraestructura + aerolinea ----------------
-    {
-        "id": "PISTA", "area": "infra", "cx": C1, "top": R1,
-        "attrs": [
-            _attr("id_pista", PK),
-            _attr("id_aeropuerto", FK),
-            _attr("designacion", UK, "ej. 09L/27R"),
-            _attr("longitud_m"),
-            _attr("ancho_m"),
-            _attr("orientacion_grados"),
-            _attr("tipo_superficie", AT, "asfalto / hormigon"),
-            _attr("resistencia_pcn"),
-            _attr("tipo_iluminacion"),
-            _attr("categoria_ils", AT, "CAT I / II / III"),
-            _attr("estado", AT, "operativa / cerrada"),
-            _attr("fecha_ultima_inspeccion"),
-        ],
-    },
-    {
-        "id": "AEROPUERTO", "area": "infra", "cx": C2, "top": R1,
-        "attrs": [
-            _attr("id_aeropuerto", PK),
-            _attr("codigo_iata", UK, "3 letras"),
-            _attr("codigo_icao", UK, "4 letras"),
-            _attr("nombre"),
-            _attr("ciudad"),
-            _attr("pais"),
-            _attr("direccion"),
-            _attr("latitud"),
-            _attr("longitud"),
-            _attr("altitud_m"),
-            _attr("zona_horaria"),
-            _attr("num_terminales"),
-            _attr("num_pistas"),
-            _attr("telefono_informacion"),
-            _attr("web"),
-        ],
-    },
-    {
-        "id": "TERMINAL", "area": "infra", "cx": C3, "top": R1,
-        "attrs": [
-            _attr("id_terminal", PK),
-            _attr("id_aeropuerto", FK),
-            _attr("codigo", UK, "ej. T4"),
-            _attr("nombre"),
-            _attr("tipo", AT, "nacional / internac."),
-            _attr("num_plantas"),
-            _attr("superficie_m2"),
-            _attr("capacidad_pax_hora"),
-            _attr("num_mostradores"),
-            _attr("anio_apertura"),
-            _attr("estado"),
-        ],
-    },
-    {
-        "id": "PUERTA_EMBARQUE", "area": "infra", "cx": C4, "top": R1,
-        "attrs": [
-            _attr("id_puerta", PK),
-            _attr("id_terminal", FK),
-            _attr("codigo", UK, "ej. T4-J52"),
-            _attr("numero"),
-            _attr("tipo", AT, "finger / remota"),
-            _attr("dispone_pasarela"),
-            _attr("capacidad_aeronave", AT, "tamano max."),
-            _attr("planta"),
-            _attr("estado"),
-            _attr("fecha_ultima_revision"),
-        ],
-    },
-    {
-        "id": "AEROLINEA", "area": "oper", "cx": C5, "top": R1,
-        "attrs": [
-            _attr("id_aerolinea", PK),
-            _attr("codigo_iata", UK, "2 letras"),
-            _attr("codigo_icao", UK, "3 letras"),
-            _attr("nombre"),
-            _attr("num_permiso_operacion", UK, "AOC"),
-            _attr("autoridad_emisora", AT, "AESA / EASA / …"),
-            _attr("fecha_expedicion_permiso"),
-            _attr("fecha_caducidad_permiso"),
-            _attr("pais_origen"),
-            _attr("alianza", AT, "Star / SkyTeam / …"),
-            _attr("tipo_operador", AT, "regular / charter"),
-            _attr("flota_total"),
-            _attr("telefono_atencion"),
-            _attr("web"),
-        ],
-    },
-    # ---------------- Fila 2: comercial + vuelo + flota ------------------
-    {
-        "id": "PASAJERO", "area": "comercial", "cx": C1, "top": R2,
-        "attrs": [
-            _attr("id_pasajero", PK),
-            _attr("tipo_documento", AT, "DNI / pasaporte"),
-            _attr("num_documento", UK),
-            _attr("nombre"),
-            _attr("apellido1"),
-            _attr("apellido2"),
-            _attr("fecha_nacimiento"),
-            _attr("sexo"),
-            _attr("nacionalidad"),
-            _attr("email"),
-            _attr("telefono"),
-            _attr("direccion"),
-            _attr("num_viajero_frecuente", UK),
-            _attr("nivel_fidelizacion"),
-        ],
-    },
-    {
-        "id": "RESERVA", "area": "comercial", "cx": C2, "top": R2,
-        "attrs": [
-            _attr("id_reserva", PK),
-            _attr("localizador", UK, "6 caracteres"),
-            _attr("id_pasajero", FK),
-            _attr("id_vuelo", FK),
-            _attr("fecha_reserva"),
-            _attr("canal_venta", AT, "web / agencia / …"),
-            _attr("clase", AT, "turista / business"),
-            _attr("tarifa_base"),
-            _attr("tasas"),
-            _attr("precio_total"),
-            _attr("moneda"),
-            _attr("estado"),
-            _attr("fecha_cancelacion"),
-        ],
-    },
-    {
-        "id": "VUELO", "area": "oper", "cx": C3, "top": R2,
-        "attrs": [
-            _attr("id_vuelo", PK),
-            _attr("numero_vuelo", UK, "unico por fecha"),
-            _attr("id_aerolinea", FK),
-            _attr("matricula", FK),
-            _attr("id_aerop_inicio", FK, "-> AEROPUERTO"),
-            _attr("id_aerop_destino", FK, "-> AEROPUERTO"),
-            _attr("id_puerta", FK),
-            _attr("fecha"),
-            _attr("hora_salida_prevista"),
-            _attr("hora_llegada_prevista"),
-            _attr("hora_salida_real"),
-            _attr("hora_llegada_real"),
-            _attr("duracion_min"),
-            _attr("distancia_km"),
-            _attr("tipo", AT, "nacional / internac."),
-            _attr("plazas_ofertadas"),
-            _attr("plazas_libres"),
-            _attr("estado"),
-        ],
-    },
-    {
-        "id": "AVION", "area": "oper", "cx": C5, "top": R2,
-        "attrs": [
-            _attr("matricula", PK, "ej. EC-MXY"),
-            _attr("id_aerolinea", FK),
-            _attr("id_modelo", FK),
-            _attr("num_serie", UK),
-            _attr("fecha_fabricacion"),
-            _attr("fecha_alta_en_flota"),
-            _attr("horas_vuelo_totales"),
-            _attr("ciclos_totales"),
-            _attr("configuracion_cabina"),
-            _attr("estado", AT, "operativo / taller"),
-            _attr("fecha_proxima_revision"),
-        ],
-    },
-    {
-        "id": "MODELO_AVION", "area": "oper", "cx": C6, "top": R2,
-        "attrs": [
-            _attr("id_modelo", PK),
-            _attr("fabricante", AT, "Airbus / Boeing"),
-            _attr("denominacion", UK, "ej. A320-200"),
-            _attr("capacidad_max_pax"),
-            _attr("capacidad_carga_kg"),
-            _attr("autonomia_km"),
-            _attr("velocidad_crucero_kmh"),
-            _attr("num_motores"),
-            _attr("tipo_motor"),
-            _attr("envergadura_m"),
-            _attr("longitud_m"),
-            _attr("peso_max_despegue_kg"),
-        ],
-    },
-    # ---------------- Fila 3: documentos + puentes -----------------------
-    {
-        "id": "TARJETA_EMBARQUE", "area": "comercial", "cx": C1, "top": R3,
-        "attrs": [
-            _attr("id_tarjeta", PK),
-            _attr("id_reserva", FK, "UNIQUE -> 1:1"),
-            _attr("codigo_barras", UK),
-            _attr("asiento"),
-            _attr("grupo_embarque"),
-            _attr("secuencia"),
-            _attr("hora_embarque"),
-            _attr("prioridad"),
-            _attr("fecha_emision"),
-            _attr("canal_emision", AT, "web / mostrador"),
-        ],
-    },
-    {
-        "id": "EQUIPAJE", "area": "comercial", "cx": C2, "top": R3,
-        "attrs": [
-            _attr("id_equipaje", PK),
-            _attr("id_reserva", FK),
-            _attr("etiqueta", UK),
-            _attr("tipo", AT, "mano / bodega"),
-            _attr("peso_kg"),
-            _attr("alto_cm"),
-            _attr("ancho_cm"),
-            _attr("largo_cm"),
-            _attr("exceso_peso"),
-            _attr("importe_exceso"),
-            _attr("estado"),
-            _attr("ubicacion_actual"),
-        ],
-    },
-    {
-        "id": "TRIPULACION_VUELO", "area": "personal", "cx": C3, "top": R3,
-        "weak": True, "subtitle": "entidad asociativa (N:M)",
-        "attrs": [
-            _attr("id_vuelo", PFK),
-            _attr("id_empleado", PFK),
-            _attr("rol", AT, "cmte. / copil. / TCP"),
-            _attr("posicion_cabina"),
-            _attr("hora_presentacion"),
-            _attr("horas_servicio"),
-            _attr("dietas"),
-            _attr("observaciones"),
-        ],
-    },
-    {
-        "id": "MANTENIMIENTO", "area": "oper", "cx": C4, "top": R3,
-        "attrs": [
-            _attr("id_mantenimiento", PK),
-            _attr("matricula", FK),
-            _attr("id_empleado", FK),
-            _attr("tipo", AT, "preventivo / correct."),
-            _attr("nivel", AT, "linea / hangar"),
-            _attr("descripcion"),
-            _attr("fecha_inicio"),
-            _attr("fecha_fin"),
-            _attr("horas_empleadas"),
-            _attr("costo_piezas"),
-            _attr("costo_mano_obra"),
-            _attr("costo_total"),
-            _attr("resultado"),
-            _attr("fecha_proxima_revision"),
-        ],
-    },
-    # ---------------- Fila 4: personal -----------------------------------
-    {
-        "id": "IDIOMA", "area": "personal", "cx": C1, "top": R4,
-        "attrs": [
-            _attr("id_idioma", PK),
-            _attr("codigo_iso", UK, "ej. es, en"),
-            _attr("nombre"),
-            _attr("familia_linguistica"),
-        ],
-    },
-    {
-        "id": "EMPLEADO_IDIOMA", "area": "personal", "cx": C2, "top": R4,
-        "weak": True, "subtitle": "entidad asociativa (N:M)",
-        "attrs": [
-            _attr("id_empleado", PFK),
-            _attr("id_idioma", PFK),
-            _attr("nivel", AT, "A1 … C2 (MCER)"),
-            _attr("certificado"),
-            _attr("entidad_certificadora"),
-            _attr("fecha_acreditacion"),
-            _attr("fecha_caducidad"),
-        ],
-    },
-    {
-        "id": "EMPLEADO", "area": "personal", "cx": C3, "top": R4,
-        "attrs": [
-            _attr("id_empleado", PK),
-            _attr("num_empleado", UK),
-            _attr("id_aeropuerto", FK),
-            _attr("id_supervisor", FK, "-> EMPLEADO"),
-            _attr("nombre"),
-            _attr("apellido1"),
-            _attr("apellido2"),
-            _attr("num_documento", UK),
-            _attr("fecha_nacimiento"),
-            _attr("email"),
-            _attr("telefono"),
-            _attr("puesto"),
-            _attr("departamento"),
-            _attr("fecha_contrato"),
-            _attr("tipo_contrato"),
-            _attr("turno"),
-            _attr("salario_bruto"),
-            _attr("estado"),
-        ],
-    },
-    {
-        "id": "PILOTO", "area": "personal", "cx": C4, "top": R4,
-        "subtitle": "subtipo de EMPLEADO",
-        "attrs": [
-            _attr("id_empleado", PFK, "-> EMPLEADO"),
-            _attr("num_licencia_atpl", UK),
-            _attr("tipo_licencia", AT, "ATPL / CPL"),
-            _attr("fecha_expedicion"),
-            _attr("fecha_caducidad_licencia"),
-            _attr("categoria", AT, "cmte. / primer of."),
-            _attr("horas_vuelo_totales"),
-            _attr("horas_ultimos_90_dias"),
-            _attr("habilitaciones_tipo", AT, "A320, B737…"),
-            _attr("clase_certif_medico", AT, "clase 1"),
-            _attr("fecha_caducidad_medico"),
-        ],
-    },
-    {
-        "id": "AZAFATA", "area": "personal", "cx": C5, "top": R4,
-        "subtitle": "subtipo de EMPLEADO (TCP)",
-        "attrs": [
-            _attr("id_empleado", PFK, "-> EMPLEADO"),
-            _attr("num_licencia_tcp", UK),
-            _attr("fecha_expedicion_licencia"),
-            _attr("fecha_caducidad_licencia"),
-            _attr("categoria", AT, "jefe cabina / TCP"),
-            _attr("horas_vuelo_acumuladas"),
-            _attr("cert_primeros_auxilios"),
-            _attr("cert_evacuacion"),
-            _attr("cert_mercancias_peligrosas"),
-            _attr("formacion_seguridad"),
-            _attr("talla_uniforme"),
-            _attr("fecha_reconoc_medico"),
-            _attr("estado"),
-        ],
-    },
+DEF = {
+    # ================= Infraestructura =================
+    "AEROPUERTO": ("infra", None, [
+        _a("id_aeropuerto", PK),
+        _a("codigo_iata", UK, "3 letras"),
+        _a("codigo_icao", UK, "4 letras"),
+        _a("nombre"),
+        _a("ciudad"),
+        _a("pais"),
+        _a("direccion"),
+        _a("latitud"),
+        _a("longitud"),
+        _a("altitud_m"),
+        _a("zona_horaria"),
+        _a("num_terminales"),
+        _a("num_pistas"),
+        _a("superficie_ha"),
+        _a("telefono_informacion"),
+        _a("web"),
+    ]),
+    "TERMINAL": ("infra", None, [
+        _a("id_terminal", PK),
+        _a("id_aeropuerto", FK),
+        _a("codigo", UK, "ej. T4"),
+        _a("nombre"),
+        _a("tipo", AT, "nacional / internac."),
+        _a("num_plantas"),
+        _a("superficie_m2"),
+        _a("capacidad_pax_hora"),
+        _a("num_mostradores"),
+        _a("num_controles_seguridad"),
+        _a("anio_apertura"),
+        _a("estado"),
+    ]),
+    "PUERTA_EMBARQUE": ("infra", None, [
+        _a("id_puerta", PK),
+        _a("id_terminal", FK),
+        _a("codigo", UK, "ej. T4-J52"),
+        _a("numero"),
+        _a("tipo", AT, "finger / remota"),
+        _a("dispone_pasarela"),
+        _a("capacidad_aeronave", AT, "tamano max."),
+        _a("planta"),
+        _a("dispone_sala_vip"),
+        _a("estado"),
+        _a("fecha_ultima_revision"),
+    ]),
+    "PISTA": ("infra", None, [
+        _a("id_pista", PK),
+        _a("id_aeropuerto", FK),
+        _a("designacion", UK, "ej. 09L/27R"),
+        _a("longitud_m"),
+        _a("ancho_m"),
+        _a("orientacion_grados"),
+        _a("tipo_superficie", AT, "asfalto / hormigon"),
+        _a("resistencia_pcn"),
+        _a("tipo_iluminacion"),
+        _a("categoria_ils", AT, "CAT I / II / III"),
+        _a("permite_despegue"),
+        _a("permite_aterrizaje"),
+        _a("estado"),
+        _a("fecha_ultima_inspeccion"),
+    ]),
+    # ================= Operacion aerea y flota =================
+    "AEROLINEA": ("oper", None, [
+        _a("id_aerolinea", PK),
+        _a("codigo_iata", UK, "2 letras"),
+        _a("codigo_icao", UK, "3 letras"),
+        _a("nombre"),
+        _a("razon_social"),
+        _a("num_permiso_operacion", UK, "AOC"),
+        _a("autoridad_emisora", AT, "AESA / EASA / …"),
+        _a("fecha_expedicion_permiso"),
+        _a("fecha_caducidad_permiso"),
+        _a("pais_origen"),
+        _a("alianza", AT, "Star / SkyTeam / …"),
+        _a("tipo_operador", AT, "regular / charter"),
+        _a("flota_total"),
+        _a("telefono_atencion"),
+        _a("web"),
+    ]),
+    "MODELO_AVION": ("oper", None, [
+        _a("id_modelo", PK),
+        _a("fabricante", AT, "Airbus / Boeing"),
+        _a("denominacion", UK, "ej. A320-200"),
+        _a("capacidad_max_pax"),
+        _a("capacidad_carga_kg"),
+        _a("autonomia_km"),
+        _a("velocidad_crucero_kmh"),
+        _a("techo_maximo_m"),
+        _a("num_motores"),
+        _a("tipo_motor"),
+        _a("envergadura_m"),
+        _a("longitud_m"),
+        _a("peso_max_despegue_kg"),
+        _a("consumo_medio_l_h"),
+    ]),
+    "AVION": ("oper", None, [
+        _a("matricula", PK, "ej. EC-MXY"),
+        _a("id_aerolinea", FK),
+        _a("id_modelo", FK),
+        _a("num_serie", UK),
+        _a("fecha_fabricacion"),
+        _a("fecha_alta_en_flota"),
+        _a("horas_vuelo_totales"),
+        _a("ciclos_totales"),
+        _a("configuracion_cabina"),
+        _a("num_asientos_total"),
+        _a("estado", AT, "operativo / taller"),
+        _a("fecha_ultima_revision"),
+        _a("fecha_proxima_revision"),
+    ]),
+    "ASIENTO": ("oper", None, [
+        _a("id_asiento", PK),
+        _a("matricula", FK),
+        _a("fila"),
+        _a("letra"),
+        _a("clase", AT, "turista / business"),
+        _a("posicion", AT, "ventanilla / pasillo"),
+        _a("espacio_extra"),
+        _a("salida_emergencia"),
+        _a("reclinable"),
+        _a("suplemento"),
+    ]),
+    "VUELO": ("oper", None, [
+        _a("id_vuelo", PK),
+        _a("numero_vuelo", UK, "unico por fecha"),
+        _a("id_aerolinea", FK),
+        _a("matricula", FK),
+        _a("id_aerop_inicio", FK, "-> AEROPUERTO"),
+        _a("id_aerop_destino", FK, "-> AEROPUERTO"),
+        _a("id_puerta", FK),
+        _a("fecha"),
+        _a("hora_salida_prevista"),
+        _a("hora_llegada_prevista"),
+        _a("hora_salida_real"),
+        _a("hora_llegada_real"),
+        _a("duracion_min"),
+        _a("distancia_km"),
+        _a("tipo", AT, "nacional / internac."),
+        _a("plazas_ofertadas"),
+        _a("plazas_libres"),
+        _a("combustible_cargado_l"),
+        _a("estado"),
+    ]),
+    "MANTENIMIENTO": ("oper", None, [
+        _a("id_mantenimiento", PK),
+        _a("matricula", FK),
+        _a("id_empleado", FK),
+        _a("tipo", AT, "preventivo / correct."),
+        _a("nivel", AT, "linea / hangar"),
+        _a("descripcion"),
+        _a("fecha_inicio"),
+        _a("fecha_fin"),
+        _a("horas_empleadas"),
+        _a("piezas_sustituidas"),
+        _a("costo_piezas"),
+        _a("costo_mano_obra"),
+        _a("costo_total"),
+        _a("resultado"),
+        _a("fecha_proxima_revision"),
+    ]),
+    "INCIDENCIA": ("oper", None, [
+        _a("id_incidencia", PK),
+        _a("id_vuelo", FK),
+        _a("id_empleado_registra", FK, "-> EMPLEADO"),
+        _a("tipo", AT, "retraso / cancelacion"),
+        _a("categoria"),
+        _a("descripcion"),
+        _a("fecha_hora"),
+        _a("gravedad", AT, "leve / grave"),
+        _a("minutos_retraso"),
+        _a("causa", AT, "meteo / tecnica / …"),
+        _a("estado"),
+        _a("compensacion_aplicada"),
+        _a("importe_compensacion"),
+    ]),
+    "PROVEEDOR": ("oper", None, [
+        _a("id_proveedor", PK),
+        _a("cif", UK),
+        _a("nombre_comercial"),
+        _a("razon_social"),
+        _a("tipo_servicio", AT, "catering / handling"),
+        _a("persona_contacto"),
+        _a("telefono"),
+        _a("email"),
+        _a("pais"),
+        _a("fecha_alta_contrato"),
+        _a("fecha_fin_contrato"),
+        _a("estado_contrato"),
+    ]),
+    "SERVICIO_VUELO": ("oper", None, [
+        _a("id_servicio", PK),
+        _a("id_vuelo", FK),
+        _a("id_proveedor", FK),
+        _a("tipo", AT, "catering / limpieza"),
+        _a("descripcion"),
+        _a("fecha_hora_solicitud"),
+        _a("fecha_hora_ejecucion"),
+        _a("cantidad"),
+        _a("unidad"),
+        _a("costo_unitario"),
+        _a("costo_total"),
+        _a("estado"),
+    ]),
+    # ================= Comercial / pasajero =================
+    "PASAJERO": ("comercial", None, [
+        _a("id_pasajero", PK),
+        _a("tipo_documento", AT, "DNI / pasaporte"),
+        _a("num_documento", UK),
+        _a("nombre"),
+        _a("apellido1"),
+        _a("apellido2"),
+        _a("fecha_nacimiento"),
+        _a("sexo"),
+        _a("nacionalidad"),
+        _a("email"),
+        _a("telefono"),
+        _a("direccion"),
+        _a("num_viajero_frecuente", UK),
+        _a("millas_acumuladas"),
+        _a("nivel_fidelizacion"),
+        _a("fecha_alta"),
+    ]),
+    "TARIFA": ("comercial", None, [
+        _a("id_tarifa", PK),
+        _a("id_aerolinea", FK),
+        _a("codigo", UK, "ej. YFLEX"),
+        _a("nombre", AT, "Basic / Flex / …"),
+        _a("clase", AT, "turista / business"),
+        _a("precio_base"),
+        _a("equipaje_incluido_kg"),
+        _a("num_maletas_incluidas"),
+        _a("permite_cambios"),
+        _a("costo_cambio"),
+        _a("reembolsable"),
+        _a("millas_otorgadas"),
+        _a("fecha_vigencia_inicio"),
+        _a("fecha_vigencia_fin"),
+    ]),
+    "RESERVA": ("comercial", None, [
+        _a("id_reserva", PK),
+        _a("localizador", UK, "6 caracteres"),
+        _a("id_pasajero", FK),
+        _a("id_vuelo", FK),
+        _a("id_tarifa", FK),
+        _a("fecha_reserva"),
+        _a("canal_venta", AT, "web / agencia / …"),
+        _a("clase"),
+        _a("tarifa_base"),
+        _a("tasas"),
+        _a("descuento"),
+        _a("precio_total"),
+        _a("moneda"),
+        _a("estado"),
+        _a("fecha_cancelacion"),
+    ]),
+    "PAGO": ("comercial", None, [
+        _a("id_pago", PK),
+        _a("id_reserva", FK),
+        _a("num_transaccion", UK),
+        _a("metodo", AT, "tarjeta / transfer."),
+        _a("importe"),
+        _a("moneda"),
+        _a("fecha_hora"),
+        _a("estado", AT, "aprobado / rechazado"),
+        _a("entidad_bancaria"),
+        _a("ultimos4_tarjeta"),
+        _a("fecha_reembolso"),
+        _a("importe_reembolsado"),
+    ]),
+    "TARJETA_EMBARQUE": ("comercial", None, [
+        _a("id_tarjeta", PK),
+        _a("id_reserva", FK, "UNIQUE -> 1:1"),
+        _a("id_asiento", FK),
+        _a("codigo_barras", UK),
+        _a("grupo_embarque"),
+        _a("secuencia"),
+        _a("hora_embarque"),
+        _a("prioridad"),
+        _a("fecha_emision"),
+        _a("canal_emision", AT, "web / mostrador"),
+        _a("embarcado"),
+    ]),
+    "EQUIPAJE": ("comercial", None, [
+        _a("id_equipaje", PK),
+        _a("id_reserva", FK),
+        _a("etiqueta", UK),
+        _a("tipo", AT, "mano / bodega"),
+        _a("peso_kg"),
+        _a("alto_cm"),
+        _a("ancho_cm"),
+        _a("largo_cm"),
+        _a("exceso_peso"),
+        _a("importe_exceso"),
+        _a("es_especial", AT, "instrumento, ski…"),
+        _a("estado"),
+        _a("ubicacion_actual"),
+    ]),
+    # ================= Personal y tripulacion =================
+    "EMPLEADO": ("personal", None, [
+        _a("id_empleado", PK),
+        _a("num_empleado", UK),
+        _a("id_aeropuerto", FK),
+        _a("id_puesto", FK),
+        _a("id_supervisor", FK, "-> EMPLEADO"),
+        _a("nombre"),
+        _a("apellido1"),
+        _a("apellido2"),
+        _a("num_documento", UK),
+        _a("fecha_nacimiento"),
+        _a("email"),
+        _a("telefono"),
+        _a("fecha_contrato"),
+        _a("tipo_contrato"),
+        _a("turno"),
+        _a("salario_bruto"),
+        _a("estado"),
+    ]),
+    "PUESTO": ("personal", None, [
+        _a("id_puesto", PK),
+        _a("codigo", UK),
+        _a("nombre"),
+        _a("departamento"),
+        _a("categoria", AT, "A / B / C"),
+        _a("nivel_convenio"),
+        _a("salario_base_min"),
+        _a("salario_base_max"),
+        _a("requiere_licencia"),
+        _a("requiere_idiomas"),
+        _a("descripcion"),
+    ]),
+    "PILOTO": ("personal", "subtipo de EMPLEADO", [
+        _a("id_empleado", PFK, "-> EMPLEADO"),
+        _a("num_licencia_atpl", UK),
+        _a("tipo_licencia", AT, "ATPL / CPL"),
+        _a("fecha_expedicion"),
+        _a("fecha_caducidad_licencia"),
+        _a("categoria", AT, "cmte. / primer of."),
+        _a("horas_vuelo_totales"),
+        _a("horas_ultimos_90_dias"),
+        _a("habilitaciones_tipo", AT, "A320, B737…"),
+        _a("clase_certif_medico", AT, "clase 1"),
+        _a("fecha_caducidad_medico"),
+    ]),
+    "AZAFATA": ("personal", "subtipo de EMPLEADO (TCP)", [
+        _a("id_empleado", PFK, "-> EMPLEADO"),
+        _a("num_licencia_tcp", UK),
+        _a("fecha_expedicion_licencia"),
+        _a("fecha_caducidad_licencia"),
+        _a("categoria", AT, "jefe cabina / TCP"),
+        _a("horas_vuelo_acumuladas"),
+        _a("cert_primeros_auxilios"),
+        _a("cert_evacuacion"),
+        _a("cert_mercancias_peligrosas"),
+        _a("cert_extincion_incendios"),
+        _a("formacion_seguridad"),
+        _a("talla_uniforme"),
+        _a("fecha_reconoc_medico"),
+        _a("estado"),
+    ]),
+    "IDIOMA": ("personal", None, [
+        _a("id_idioma", PK),
+        _a("codigo_iso", UK, "ej. es, en"),
+        _a("nombre"),
+        _a("familia_linguistica"),
+        _a("alfabeto"),
+    ]),
+    "EMPLEADO_IDIOMA": ("personal", "entidad asociativa (N:M)", [
+        _a("id_empleado", PFK),
+        _a("id_idioma", PFK),
+        _a("nivel", AT, "A1 … C2 (MCER)"),
+        _a("certificado"),
+        _a("entidad_certificadora"),
+        _a("fecha_acreditacion"),
+        _a("fecha_caducidad"),
+    ]),
+    "TRIPULACION_VUELO": ("personal", "entidad asociativa (N:M)", [
+        _a("id_vuelo", PFK),
+        _a("id_empleado", PFK),
+        _a("rol", AT, "cmte. / copil. / TCP"),
+        _a("posicion_cabina"),
+        _a("hora_presentacion"),
+        _a("horas_servicio"),
+        _a("dietas"),
+        _a("observaciones"),
+    ]),
+}
+
+# Entidades debiles / asociativas: borde discontinuo
+DEBILES = {"EMPLEADO_IDIOMA", "TRIPULACION_VUELO"}
+
+# --- Rejilla de colocacion ------------------------------------------------
+# Cada None es una celda libre que queda como corredor de trazado.
+GRID = [
+    ["PISTA",  "AEROPUERTO",       "TERMINAL", "PUERTA_EMBARQUE",   "AEROLINEA",     "TARIFA",     "MODELO_AVION"],
+    ["PASAJERO", "RESERVA",        "VUELO",     None,               "AVION",         "ASIENTO",    "PROVEEDOR"],
+    ["PAGO",   "TARJETA_EMBARQUE", "EQUIPAJE", "TRIPULACION_VUELO", "MANTENIMIENTO", "INCIDENCIA", "SERVICIO_VUELO"],
+    ["IDIOMA", "EMPLEADO_IDIOMA",  "EMPLEADO", "PILOTO",            "AZAFATA",       "PUESTO",     None],
 ]
+
+N_COLS = len(GRID[0])
+
+
+def _altura(attrs):
+    return HEADER_H + len(attrs) * ATTR_H + BODY_PAD
+
+
+# --- Calculo de la geometria ---------------------------------------------
+_alturas_fila = [
+    max(_altura(DEF[e][2]) for e in fila if e) for fila in GRID
+]
+
+PAGE_W = 2 * MARGEN_X + N_COLS * BOX_W + (N_COLS - 1) * COL_GAP
+PAGE_H = (TITULO_H + sum(_alturas_fila) + ROW_GAP * (len(GRID) - 1)
+          + BANDA_GAP + BANDA_H + MARGEN_INF)
+
+_tops = []
+_y = PAGE_H - TITULO_H
+for h in _alturas_fila:
+    _tops.append(_y)
+    _y -= h + ROW_GAP
+
+
+def col_left(i):
+    return MARGEN_X + i * (BOX_W + COL_GAP)
+
+
+ENTITIES = []
+for _r, _fila in enumerate(GRID):
+    for _c, _eid in enumerate(_fila):
+        if not _eid:
+            continue
+        _area, _sub, _attrs = DEF[_eid]
+        ENTITIES.append({
+            "id": _eid, "area": _area, "subtitle": _sub, "attrs": _attrs,
+            "weak": _eid in DEBILES,
+            "cx": col_left(_c) + BOX_W / 2, "top": _tops[_r],
+            "fila": _r, "col": _c,
+        })
 
 BY_ID = {e["id"]: e for e in ENTITIES}
 
 
 def box_height(entity):
-    return HEADER_H + len(entity["attrs"]) * ATTR_H + BODY_PAD
+    return _altura(entity["attrs"])
 
 
 def rect(entity):
@@ -397,242 +499,93 @@ def rect(entity):
     return (left, entity["top"] - h, left + BOX_W, entity["top"])
 
 
-def anchor(eid, side, f=0.5):
-    """Punto sobre un lado de la caja; f = fraccion 0..1 a lo largo del lado."""
-    l, b, r, t = rect(BY_ID[eid])
-    if side == "top":
-        return (l + (r - l) * f, t)
-    if side == "bottom":
-        return (l + (r - l) * f, b)
-    if side == "left":
-        return (l, b + (t - b) * f)
-    if side == "right":
-        return (r, b + (t - b) * f)
-    raise ValueError(side)
+RECTS = {e["id"]: rect(e) for e in ENTITIES}
 
+# --- Banda inferior: notas (izquierda) y leyenda (derecha) ----------------
+_banda_top = _tops[-1] - _alturas_fila[-1] - BANDA_GAP
+NOTES_BOX = (col_left(0), _banda_top - BANDA_H,
+             col_left(4) + BOX_W - col_left(0), BANDA_H)
+LEGEND_BOX = (col_left(5), _banda_top - BANDA_H, BOX_W, BANDA_H)
+# La clave de colores va en su propia caja: asi su posicion no depende de
+# cuanto ocupe el texto de la leyenda, que Visio y SVG maquetan distinto.
+AREAS_BOX = (col_left(6), _banda_top - BANDA_H, BOX_W, BANDA_H)
 
-A = anchor
+# --- Relaciones -----------------------------------------------------------
+# El trazado lo calcula el router; aqui solo se declara la semantica.
+RELATIONSHIPS = [
+    # Infraestructura
+    {"name": "dispone de", "from": "AEROPUERTO", "to": "PISTA", "card": ("1", "N")},
+    {"name": "se divide en", "from": "AEROPUERTO", "to": "TERMINAL", "card": ("1", "N")},
+    {"name": "contiene", "from": "TERMINAL", "to": "PUERTA_EMBARQUE", "card": ("1", "N")},
+    # Vuelo
+    {"name": "es inicio de", "from": "AEROPUERTO", "to": "VUELO", "card": ("1", "N")},
+    {"name": "es destino de", "from": "AEROPUERTO", "to": "VUELO", "card": ("1", "N")},
+    {"name": "embarca por", "from": "PUERTA_EMBARQUE", "to": "VUELO", "card": ("1", "N")},
+    {"name": "opera", "from": "AEROLINEA", "to": "VUELO", "card": ("1", "N")},
+    {"name": "cubre", "from": "AVION", "to": "VUELO", "card": ("1", "N")},
+    # Flota
+    {"name": "posee flota", "from": "AEROLINEA", "to": "AVION", "card": ("1", "N")},
+    {"name": "es del modelo", "from": "MODELO_AVION", "to": "AVION", "card": ("1", "N")},
+    {"name": "esta equipado con", "from": "AVION", "to": "ASIENTO", "card": ("1", "N")},
+    {"name": "recibe", "from": "AVION", "to": "MANTENIMIENTO", "card": ("1", "N")},
+    {"name": "ejecuta", "from": "EMPLEADO", "to": "MANTENIMIENTO", "card": ("1", "N")},
+    # Incidencias y servicios
+    {"name": "registra", "from": "VUELO", "to": "INCIDENCIA", "card": ("1", "N")},
+    {"name": "notifica", "from": "EMPLEADO", "to": "INCIDENCIA", "card": ("1", "N")},
+    {"name": "consume", "from": "VUELO", "to": "SERVICIO_VUELO", "card": ("1", "N")},
+    {"name": "presta", "from": "PROVEEDOR", "to": "SERVICIO_VUELO", "card": ("1", "N")},
+    # Comercial
+    {"name": "publica", "from": "AEROLINEA", "to": "TARIFA", "card": ("1", "N")},
+    {"name": "admite", "from": "VUELO", "to": "RESERVA", "card": ("1", "N")},
+    {"name": "realiza", "from": "PASAJERO", "to": "RESERVA", "card": ("1", "N")},
+    {"name": "se aplica a", "from": "TARIFA", "to": "RESERVA", "card": ("1", "N")},
+    {"name": "se liquida con", "from": "RESERVA", "to": "PAGO", "card": ("1", "N")},
+    {"name": "genera", "from": "RESERVA", "to": "TARJETA_EMBARQUE", "card": ("1", "1")},
+    {"name": "factura", "from": "RESERVA", "to": "EQUIPAJE", "card": ("1", "N")},
+    {"name": "ocupa", "from": "ASIENTO", "to": "TARJETA_EMBARQUE", "card": ("1", "N")},
+    # Personal
+    {"name": "emplea a", "from": "AEROPUERTO", "to": "EMPLEADO", "card": ("1", "N")},
+    {"name": "desempena", "from": "PUESTO", "to": "EMPLEADO", "card": ("1", "N")},
+    {"name": "supervisa", "from": "EMPLEADO", "to": "EMPLEADO", "card": ("1", "N"),
+     "recursive": True},
+    {"name": "es piloto", "from": "EMPLEADO", "to": "PILOTO", "card": ("1", "1")},
+    {"name": "es azafata", "from": "EMPLEADO", "to": "AZAFATA", "card": ("1", "1")},
+    {"name": "acredita", "from": "EMPLEADO", "to": "EMPLEADO_IDIOMA", "card": ("1", "N")},
+    {"name": "es hablado en", "from": "IDIOMA", "to": "EMPLEADO_IDIOMA", "card": ("1", "N")},
+    {"name": "lleva", "from": "VUELO", "to": "TRIPULACION_VUELO", "card": ("1", "N")},
+    {"name": "participa en", "from": "EMPLEADO", "to": "TRIPULACION_VUELO", "card": ("1", "N")},
+]
 
-
-def _straight(left_id, right_id, y):
-    """Segmento perfectamente horizontal entre el lado derecho de `left_id` y el
-    izquierdo de `right_id`, a la altura `y`. Evita escalones innecesarios."""
-    for eid in (left_id, right_id):
-        _, b, _, t = rect(BY_ID[eid])
-        if not (b <= y <= t):
-            raise ValueError(f"y={y} fuera de {eid} (rango {b:.2f}-{t:.2f})")
-    return [(rect(BY_ID[left_id])[2], y), (rect(BY_ID[right_id])[0], y)]
-
-
-def _vert(top_id, bottom_id, x):
-    """Segmento perfectamente vertical entre la base de `top_id` y el borde
-    superior de `bottom_id`."""
-    for eid in (top_id, bottom_id):
-        l, _, r, _ = rect(BY_ID[eid])
-        if not (l <= x <= r):
-            raise ValueError(f"x={x} fuera de {eid} (rango {l:.2f}-{r:.2f})")
-    return [(x, rect(BY_ID[top_id])[1]), (x, rect(BY_ID[bottom_id])[3])]
-
-
-def _bajar_girar(desde, hasta, canal):
-    """Sale hacia abajo, recorre `canal` en horizontal y vuelve a bajar."""
-    return [desde, (desde[0], canal), (hasta[0], canal), hasta]
+# --- Trazado automatico ---------------------------------------------------
+INFORME_RUTAS = rutas.calcular_rutas(
+    rects=RECTS,
+    relaciones=RELATIONSHIPS,
+    obstaculos_extra=[NOTES_BOX, LEGEND_BOX, AREAS_BOX],
+    page_w=PAGE_W, page_h=PAGE_H,
+    margen_x=MARGEN_X, box_w=BOX_W, col_gap=COL_GAP,
+    n_cols=N_COLS, tops=_tops, alturas_fila=_alturas_fila, row_gap=ROW_GAP,
+)
 
 
 def label_segment(points):
-    """Indice del tramo donde colocar el nombre de la relacion.
-
-    Se prefiere el tramo horizontal mas largo: el texto se lee en horizontal y
-    asi nunca queda pegado a un tramo vertical ni se sale del lienzo.
-    """
-    mejor, mejor_len = 0, -1.0
+    """Indice del tramo donde colocar el nombre de la relacion: el horizontal
+    mas largo, para que el texto se lea siempre en horizontal."""
+    mejor, mejor_peso = 0, -1.0
     for k in range(len(points) - 1):
         (x1, y1), (x2, y2) = points[k], points[k + 1]
         largo = ((x2 - x1) ** 2 + (y2 - y1) ** 2) ** 0.5
-        # Los tramos horizontales puntuan por encima de cualquier vertical.
         peso = largo + (1000.0 if abs(y2 - y1) < 1e-6 else 0.0)
-        if peso > mejor_len:
-            mejor_len, mejor = peso, k
+        if peso > mejor_peso:
+            mejor_peso, mejor = peso, k
     return mejor
 
 
-# --- Relaciones -----------------------------------------------------------
-RELATIONSHIPS = [
-    # ------- Infraestructura -------
-    {
-        "name": "dispone de", "from": "AEROPUERTO", "to": "PISTA",
-        "card": ("1", "N"),
-        "points": _straight("PISTA", "AEROPUERTO", 28.50)[::-1],
-    },
-    {
-        "name": "se divide en", "from": "AEROPUERTO", "to": "TERMINAL",
-        "card": ("1", "N"),
-        "points": _straight("AEROPUERTO", "TERMINAL", 28.50),
-    },
-    {
-        "name": "contiene", "from": "TERMINAL", "to": "PUERTA_EMBARQUE",
-        "card": ("1", "N"),
-        "points": _straight("TERMINAL", "PUERTA_EMBARQUE", 28.50),
-    },
-    # ------- Aeropuerto -> vuelo (dos claves ajenas) -------
-    # Se anidan: la salida mas a la izquierda usa el canal mas bajo, para que
-    # las dos lineas no se corten entre si.
-    {
-        "name": "es inicio de", "from": "AEROPUERTO", "to": "VUELO",
-        "card": ("1", "N"),
-        "points": _bajar_girar(A("AEROPUERTO", "bottom", 0.55),
-                               A("VUELO", "top", 0.18), CH_A1),
-    },
-    {
-        "name": "es destino de", "from": "AEROPUERTO", "to": "VUELO",
-        "card": ("1", "N"),
-        "points": _bajar_girar(A("AEROPUERTO", "bottom", 0.75),
-                               A("VUELO", "top", 0.32), CH_A2),
-    },
-    {
-        "name": "embarca por", "from": "PUERTA_EMBARQUE", "to": "VUELO",
-        "card": ("1", "N"),
-        "points": _bajar_girar(A("PUERTA_EMBARQUE", "bottom", 0.15),
-                               A("VUELO", "top", 0.82), CH_A2),
-    },
-    # ------- Flota -------
-    {
-        "name": "opera", "from": "AEROLINEA", "to": "VUELO",
-        "card": ("1", "N"),
-        # Entra por el lateral derecho de VUELO usando el corredor C3/C4.
-        "points": [
-            A("AEROLINEA", "bottom", 0.10),
-            (A("AEROLINEA", "bottom", 0.10)[0], CH_A1),
-            (24.00, CH_A1),
-            (24.00, 22.50),
-            A("VUELO", "right", 0.87),
-        ],
-    },
-    {
-        "name": "posee flota", "from": "AEROLINEA", "to": "AVION",
-        "card": ("1", "N"),
-        "points": _vert("AEROLINEA", "AVION", C5),
-    },
-    {
-        "name": "es del modelo", "from": "MODELO_AVION", "to": "AVION",
-        "card": ("1", "N"),
-        "points": _straight("AVION", "MODELO_AVION", 21.00)[::-1],
-    },
-    {
-        "name": "cubre", "from": "AVION", "to": "VUELO",
-        "card": ("1", "N"),
-        "points": _straight("VUELO", "AVION", 20.00)[::-1],
-    },
-    # ------- Comercial -------
-    {
-        "name": "admite", "from": "VUELO", "to": "RESERVA",
-        "card": ("1", "N"),
-        "points": _straight("RESERVA", "VUELO", 20.50)[::-1],
-    },
-    {
-        "name": "realiza", "from": "PASAJERO", "to": "RESERVA",
-        "card": ("1", "N"),
-        "points": _straight("PASAJERO", "RESERVA", 21.00),
-    },
-    {
-        "name": "genera", "from": "RESERVA", "to": "TARJETA_EMBARQUE",
-        "card": ("1", "1"),
-        "points": _bajar_girar(A("RESERVA", "bottom", 0.25),
-                               A("TARJETA_EMBARQUE", "top", 0.60), CH_B2),
-    },
-    {
-        "name": "factura", "from": "RESERVA", "to": "EQUIPAJE",
-        "card": ("1", "N"),
-        "points": _vert("RESERVA", "EQUIPAJE", C2 + 1.0),
-    },
-    # ------- Puentes vuelo <-> personal -------
-    {
-        "name": "lleva", "from": "VUELO", "to": "TRIPULACION_VUELO",
-        "card": ("1", "N"),
-        "points": _vert("VUELO", "TRIPULACION_VUELO", C3),
-    },
-    {
-        "name": "participa en", "from": "EMPLEADO", "to": "TRIPULACION_VUELO",
-        "card": ("1", "N"),
-        "points": _vert("TRIPULACION_VUELO", "EMPLEADO", C3 + 1.16)[::-1],
-    },
-    {
-        "name": "recibe", "from": "AVION", "to": "MANTENIMIENTO",
-        "card": ("1", "N"),
-        "points": _bajar_girar(A("AVION", "bottom", 0.20),
-                               A("MANTENIMIENTO", "top", 0.75), CH_B2),
-    },
-    {
-        "name": "ejecuta", "from": "EMPLEADO", "to": "MANTENIMIENTO",
-        "card": ("1", "N"),
-        "points": [
-            A("EMPLEADO", "top", 0.92),
-            (A("EMPLEADO", "top", 0.92)[0], CH_C1),
-            (A("MANTENIMIENTO", "bottom", 0.36)[0], CH_C1),
-            A("MANTENIMIENTO", "bottom", 0.36),
-        ],
-    },
-    # ------- Personal -------
-    {
-        "name": "emplea a", "from": "AEROPUERTO", "to": "EMPLEADO",
-        "card": ("1", "N"),
-        # Baja por el margen izquierdo, que esta completamente despejado.
-        "points": [
-            A("AEROPUERTO", "left", 0.22),
-            (CH_IZQ, A("AEROPUERTO", "left", 0.22)[1]),
-            (CH_IZQ, CH_C2),
-            (A("EMPLEADO", "top", 0.08)[0], CH_C2),
-            A("EMPLEADO", "top", 0.08),
-        ],
-    },
-    {
-        "name": "supervisa", "from": "EMPLEADO", "to": "EMPLEADO",
-        "card": ("1", "N"), "recursive": True,
-        "points": [
-            A("EMPLEADO", "top", 0.25),
-            (A("EMPLEADO", "top", 0.25)[0], 8.70),
-            (A("EMPLEADO", "top", 0.45)[0], 8.70),
-            A("EMPLEADO", "top", 0.45),
-        ],
-    },
-    {
-        "name": "es piloto", "from": "EMPLEADO", "to": "PILOTO",
-        "card": ("1", "1"),
-        "points": _straight("EMPLEADO", "PILOTO", 6.00),
-    },
-    {
-        "name": "es azafata", "from": "EMPLEADO", "to": "AZAFATA",
-        "card": ("1", "1"),
-        # Pasa por debajo de PILOTO y sube por el corredor C4/C5.
-        "points": [
-            A("EMPLEADO", "right", 0.18),
-            (31.70, A("EMPLEADO", "right", 0.18)[1]),
-            (31.70, A("AZAFATA", "left", 0.45)[1]),
-            A("AZAFATA", "left", 0.45),
-        ],
-    },
-    {
-        "name": "acredita", "from": "EMPLEADO", "to": "EMPLEADO_IDIOMA",
-        "card": ("1", "N"),
-        "points": _straight("EMPLEADO_IDIOMA", "EMPLEADO", 6.50)[::-1],
-    },
-    {
-        "name": "es hablado en", "from": "IDIOMA", "to": "EMPLEADO_IDIOMA",
-        "card": ("1", "N"),
-        "points": _straight("IDIOMA", "EMPLEADO_IDIOMA", 7.00),
-    },
-]
-
-# --- Textos y cajas auxiliares -------------------------------------------
+# --- Textos ---------------------------------------------------------------
 TITLE = "Diagrama Entidad-Relacion — Gestion de un Aeropuerto"
 SUBTITLE = (
     f"Modelo logico relacional · {len(ENTITIES)} entidades · "
     f"{len(RELATIONSHIPS)} relaciones · 3ª forma normal"
 )
-
-# (x_izq, y_inf, ancho, alto) — ocupan celdas libres de la rejilla
-LEGEND_BOX = (40.50, 24.10, 5.80, 6.50)  # celda libre C6R1
-NOTES_BOX = (32.70, 9.80, 13.60, 5.30)   # celdas libres C5R3 + C6R3
 
 LEGEND = [
     "Leyenda",
@@ -648,26 +601,23 @@ LEGEND = [
     "",
     "Borde discontinuo:  entidad debil",
     "o asociativa (resuelve un N:M)",
-    "",
-    "Areas funcionales:",
 ]
 
 NOTES = [
     "Reglas de negocio aplicadas",
     "",
-    "1.  VUELO referencia dos veces a AEROPUERTO, en inicio y en destino: son dos claves",
-    "     ajenas distintas sobre la misma tabla, no un atributo 'pais'.",
-    "2.  AEROLINEA se identifica por su permiso de operacion (AOC): numero, autoridad que",
-    "     lo expide y fechas de expedicion y caducidad. No almacena precios: el importe es",
-    "     un hecho de la RESERVA, no de la compania.",
-    "3.  PASAJERO no guarda datos del billete. El billete se reparte entre RESERVA (contrato",
-    "     y precio) y TARJETA_EMBARQUE (asiento y embarque), que son hechos de cada vuelo.",
-    "4.  Los idiomas de la tripulacion son un atributo multivaluado: se modelan con la entidad",
-    "     IDIOMA y la asociativa EMPLEADO_IDIOMA, que ademas guarda el nivel MCER y el",
-    "     certificado. Nunca como una columna 'idiomas' con valores separados por comas.",
-    "5.  PILOTO y AZAFATA son subtipos de EMPLEADO en relacion 1:1: comparten la clave",
-    "     id_empleado y anaden sus licencias, certificados y horas de vuelo propias.",
-    "6.  TRIPULACION_VUELO resuelve el N:M entre VUELO y EMPLEADO; su clave es compuesta.",
-    "7.  EMPLEADO tiene una relacion reflexiva 1:N (id_supervisor), que admite NULL en la raiz.",
-    "8.  RESERVA -> TARJETA_EMBARQUE es 1:1, implementada con UNIQUE sobre id_reserva.",
+    "1.  VUELO referencia dos veces a AEROPUERTO, en inicio y en destino: son dos claves ajenas distintas sobre la misma tabla, no un atributo 'pais'.",
+    "2.  AEROLINEA se identifica por su permiso de operacion (AOC): numero, autoridad emisora y fechas de expedicion y caducidad. No almacena precios: el",
+    "     precio vive en TARIFA (lo que la compania publica) y en RESERVA (lo que el pasajero paga de hecho).",
+    "3.  PASAJERO no guarda datos del billete. El billete se reparte entre RESERVA (contrato y precio), PAGO (cobro) y TARJETA_EMBARQUE (asiento y",
+    "     embarque), porque son hechos de cada vuelo concreto y no de la persona.",
+    "4.  Los idiomas de la tripulacion son un atributo multivaluado: se modelan con la entidad IDIOMA y la asociativa EMPLEADO_IDIOMA, que ademas guarda",
+    "     el nivel MCER y el certificado. Nunca como una columna 'idiomas' con valores separados por comas: eso rompe la 1ª forma normal.",
+    "5.  PILOTO y AZAFATA son subtipos de EMPLEADO en relacion 1:1: comparten la clave id_empleado y anaden licencias, certificados y horas de vuelo.",
+    "6.  TRIPULACION_VUELO resuelve el N:M entre VUELO y EMPLEADO; EMPLEADO_IDIOMA hace lo mismo entre EMPLEADO e IDIOMA. Claves compuestas.",
+    "7.  EMPLEADO tiene una relacion reflexiva 1:N (id_supervisor), que admite NULL en la raiz de la jerarquia.",
+    "8.  RESERVA -> TARJETA_EMBARQUE es 1:1, implementada con UNIQUE sobre id_reserva en TARJETA_EMBARQUE.",
+    "9.  MODELO_AVION se separa de AVION para no repetir las caracteristicas tecnicas en cada aeronave; ASIENTO se separa porque la configuracion de",
+    "     cabina depende de la unidad concreta, no solo del modelo.",
+    "10. PUESTO se separa de EMPLEADO para no repetir departamento, categoria y banda salarial en cada ficha de personal.",
 ]

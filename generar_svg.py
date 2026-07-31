@@ -77,6 +77,7 @@ def build():
         l, b, r, t = M.rect(e)
         h = M.box_height(e)
         dash = ' stroke-dasharray="5 3"' if e.get("weak") else ""
+        o.append(f'<g class="ent" id="ent-{e["id"]}" data-id="{e["id"]}">')
         o.append(
             f'<rect x="{X(l)}" y="{Y(t)}" width="{X(M.BOX_W)}" height="{X(h)}" '
             f'rx="6" fill="{body}" stroke="{hdr}" stroke-width="0.9"{dash}/>'
@@ -110,6 +111,7 @@ def build():
                 o.append(f'<text class="nt" x="{X(r - 0.1)}" y="{Y(y)}" '
                          f'text-anchor="end">{escape(a["note"])}</text>')
             y -= M.ATTR_H
+        o.append('</g>')
 
     # --- Titulo ---
     o.append(f'<text class="ttl" x="{X(1.5)}" y="{Y(M.PAGE_H - 1.00)}">'
@@ -121,19 +123,27 @@ def build():
     lg_l, lg_b, lg_w, lg_h = M.LEGEND_BOX
     o.append(f'<rect x="{X(lg_l)}" y="{Y(lg_b + lg_h)}" width="{X(lg_w)}" '
              f'height="{X(lg_h)}" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>')
-    yy = lg_b + lg_h - 0.30
+    paso = (lg_h - 0.5) / max(len(M.LEGEND) - 1, 1)
+    yy = lg_b + lg_h - 0.32
     for i, txt in enumerate(M.LEGEND):
         cls = "lgb" if i == 0 else "lg"
         o.append(f'<text class="{cls}" x="{X(lg_l + 0.22)}" y="{Y(yy)}">{escape(txt)}</text>')
-        yy -= 0.30
+        yy -= paso
 
-    ay = lg_b + 0.32 + 0.30 * (len(M.AREAS) - 1)
+    # --- Areas funcionales (caja propia) ---
+    ar_l, ar_b, ar_w, ar_h = M.AREAS_BOX
+    o.append(f'<rect x="{X(ar_l)}" y="{Y(ar_b + ar_h)}" width="{X(ar_w)}" '
+             f'height="{X(ar_h)}" rx="4" fill="#FBFBFD" stroke="#B9C4CF" stroke-width="0.8"/>')
+    paso = (ar_h - 0.5) / (len(M.AREAS) + 1)
+    yy = ar_b + ar_h - 0.32
+    o.append(f'<text class="lgb" x="{X(ar_l + 0.22)}" y="{Y(yy)}">Areas funcionales</text>')
+    yy -= paso * 1.4
     for key, (hc, bc, label) in M.AREAS.items():
-        o.append(f'<rect x="{X(lg_l + 0.24)}" y="{Y(ay + 0.17)}" width="{X(0.26)}" '
-                 f'height="{X(0.17)}" fill="{hc}"/>')
-        o.append(f'<text class="lg" x="{X(lg_l + 0.60)}" y="{Y(ay + 0.02)}">'
+        o.append(f'<rect x="{X(ar_l + 0.24)}" y="{Y(yy + 0.16)}" width="{X(0.30)}" '
+                 f'height="{X(0.20)}" fill="{hc}" stroke="{hc}"/>')
+        o.append(f'<text class="lg" x="{X(ar_l + 0.68)}" y="{Y(yy + 0.02)}">'
                  f'{escape(label)}</text>')
-        ay -= 0.30
+        yy -= paso
 
     # --- Notas ---
     nt_l, nt_b, nt_w, nt_h = M.NOTES_BOX
@@ -148,6 +158,15 @@ def build():
 
     o.append("</svg>")
     return "\n".join(o)
+
+
+def cajas_svg():
+    """Caja de cada entidad en coordenadas SVG, para el visor HTML."""
+    out = {}
+    for e in M.ENTITIES:
+        l, b, r, t = M.rect(e)
+        out[e["id"]] = {"x": X(l), "y": Y(t), "w": X(r - l), "h": X(t - b)}
+    return out
 
 
 if __name__ == "__main__":
