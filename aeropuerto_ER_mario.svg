@@ -1,0 +1,583 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100.0" height="2046.0" viewBox="0 0 2100.0 2046.0" font-family="Helvetica,Arial,sans-serif">
+<style>#lienzo .t{font-size:13px;font-weight:700;fill:#1A1A2E}#lienzo .n{font-size:11px;fill:#1A1A2E}#lienzo .k{font-size:10px;fill:#334155}#lienzo .r{font-size:10.5px;font-style:italic;fill:#334155}#lienzo .ent{cursor:pointer}</style>
+<rect width="2100.0" height="2046.0" fill="#FFFFFF"/>
+<polyline points="780.0,360.6 900.0,360.6" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="821.5" y="346.6" width="37.0" height="13" fill="#FFFFFF"/>
+<text class="r" x="840.0" y="356.6" text-anchor="middle">tiene</text>
+<polyline points="360.0,297.6 480.0,297.6" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="388.0" y="283.6" width="64.0" height="13" fill="#FFFFFF"/>
+<text class="r" x="420.0" y="293.6" text-anchor="middle">dispone de</text>
+<polyline points="1200.0,360.6 1320.0,360.6" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1241.5" y="346.6" width="37.0" height="13" fill="#FFFFFF"/>
+<text class="r" x="1260.0" y="356.6" text-anchor="middle">posee</text>
+<polyline points="1200.0,415.8 1236.0,415.8 1236.0,552.0 1794.0,552.0 1794.0,486.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1488.4" y="538.0" width="53.2" height="13" fill="#FFFFFF"/>
+<text class="r" x="1515.0" y="548.0" text-anchor="middle">contrata</text>
+<polyline points="1122.0,96.0 1122.0,42.0 2073.0,42.0 2073.0,895.2 1620.0,895.2" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1570.9" y="28.0" width="53.2" height="13" fill="#FFFFFF"/>
+<text class="r" x="1597.5" y="38.0" text-anchor="middle">contrata</text>
+<polyline points="1374.0,516.0 1374.0,600.0 1164.0,600.0 1164.0,636.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1245.1" y="586.0" width="47.800000000000004" height="13" fill="#FFFFFF"/>
+<text class="r" x="1269.0" y="596.0" text-anchor="middle">realiza</text>
+<polyline points="1836.0,486.0 1836.0,576.0 1122.0,576.0 1122.0,636.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1457.8" y="562.0" width="42.400000000000006" height="13" fill="#FFFFFF"/>
+<text class="r" x="1479.0" y="572.0" text-anchor="middle">pilota</text>
+<polyline points="1075.8,486.0 1075.8,636.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1057.3" y="547.0" width="37.0" height="13" fill="#FFFFFF"/>
+<text class="r" x="1075.8" y="557.0" text-anchor="middle">opera</text>
+<polyline points="360.0,882.0 396.0,882.0 396.0,921.6 900.0,921.6" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="629.5" y="907.6" width="37.0" height="13" fill="#FFFFFF"/>
+<text class="r" x="648.0" y="917.6" text-anchor="middle">vende</text>
+<polyline points="324.0,396.0 324.0,576.0 996.0,576.0 996.0,636.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="633.4" y="562.0" width="53.2" height="13" fill="#FFFFFF"/>
+<text class="r" x="660.0" y="572.0" text-anchor="middle">controla</text>
+<polyline points="780.0,816.6 900.0,816.6" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="797.2" y="802.6" width="85.60000000000001" height="13" fill="#FFFFFF"/>
+<text class="r" x="840.0" y="812.6" text-anchor="middle">se programa en</text>
+<polyline points="954.0,1056.0 954.0,1200.0 744.0,1200.0 744.0,1236.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="817.0" y="1186.0" width="64.0" height="13" fill="#FFFFFF"/>
+<text class="r" x="849.0" y="1196.0" text-anchor="middle">transporta</text>
+<polyline points="534.0,1596.0 534.0,1680.0 324.0,1680.0 324.0,1716.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="405.1" y="1666.0" width="47.800000000000004" height="13" fill="#FFFFFF"/>
+<text class="r" x="429.0" y="1676.0" text-anchor="middle">realiza</text>
+<polyline points="998.4,1056.0 998.4,1236.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="979.9" y="1132.0" width="37.0" height="13" fill="#FFFFFF"/>
+<text class="r" x="998.4" y="1142.0" text-anchor="middle">lleva</text>
+<polyline points="1374.0,1116.0 1374.0,1200.0 1164.0,1200.0 1164.0,1236.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1245.1" y="1186.0" width="47.800000000000004" height="13" fill="#FFFFFF"/>
+<text class="r" x="1269.0" y="1196.0" text-anchor="middle">atiende</text>
+<polyline points="744.0,516.0 744.0,600.0 954.0,600.0 954.0,636.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="811.6" y="586.0" width="74.80000000000001" height="13" fill="#FFFFFF"/>
+<text class="r" x="849.0" y="596.0" text-anchor="middle">es inicio de</text>
+<polyline points="780.0,440.4 816.0,440.4 816.0,552.0 1038.0,552.0 1038.0,636.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="886.9" y="538.0" width="80.2" height="13" fill="#FFFFFF"/>
+<text class="r" x="927.0" y="548.0" text-anchor="middle">es destino de</text>
+<polyline points="1418.4,1116.0 1418.4,1236.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1399.9" y="1162.0" width="37.0" height="13" fill="#FFFFFF"/>
+<text class="r" x="1418.4" y="1172.0" text-anchor="middle">habla</text>
+<polyline points="1740.0,734.4 1656.0,734.4 1656.0,1257.6 1620.0,1257.6" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="1655.2" y="720.4" width="85.60000000000001" height="13" fill="#FFFFFF"/>
+<text class="r" x="1698.0" y="730.4" text-anchor="middle">se acredita en</text>
+<polyline points="360.0,1458.6 480.0,1458.6" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="398.8" y="1444.6" width="42.400000000000006" height="13" fill="#FFFFFF"/>
+<text class="r" x="420.0" y="1454.6" text-anchor="middle">compra</text>
+<polyline points="900.0,980.4 396.0,980.4 396.0,1275.6 360.0,1275.6" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="607.9" y="966.4" width="80.2" height="13" fill="#FFFFFF"/>
+<text class="r" x="648.0" y="976.4" text-anchor="middle">se emite para</text>
+<polyline points="158.4,936.0 158.4,1236.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="137.2" y="1072.0" width="42.400000000000006" height="13" fill="#FFFFFF"/>
+<text class="r" x="158.4" y="1082.0" text-anchor="middle">expide</text>
+<g class="ent" id="ent-AEROPUERTO" data-id="AEROPUERTO">
+<rect x="480.0" y="96.0" width="300.0" height="420.0" rx="3" fill="#F8D7DA" stroke="#B85C68" stroke-width="1.4"/>
+<line x1="480.0" y1="126.0" x2="780.0" y2="126.0" stroke="#B85C68" stroke-width="1.2"/>
+<text class="t" x="630.0" y="116.4" text-anchor="middle">AEROPUERTO</text>
+<text class="n" x="486.0" y="145.8" text-decoration="underline">ID_Aeropuerto</text>
+<text class="k" x="654.0" y="145.8" text-anchor="middle">PK</text>
+<text class="k" x="732.0" y="145.8" text-anchor="middle">INT</text>
+<text class="n" x="486.0" y="175.8">Nombre</text>
+<text class="k" x="654.0" y="175.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="175.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="486.0" y="205.8">Codigo_IATA</text>
+<text class="k" x="654.0" y="205.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="205.8" text-anchor="middle">VARCHAR(3)</text>
+<text class="n" x="486.0" y="235.8">Codigo_OACI</text>
+<text class="k" x="654.0" y="235.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="235.8" text-anchor="middle">VARCHAR(4)</text>
+<text class="n" x="486.0" y="265.8">Ubicacion</text>
+<text class="k" x="654.0" y="265.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="265.8" text-anchor="middle">VARCHAR(250)</text>
+<text class="n" x="486.0" y="295.8">Ciudad</text>
+<text class="k" x="654.0" y="295.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="295.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="486.0" y="325.8">Pais</text>
+<text class="k" x="654.0" y="325.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="325.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="486.0" y="355.8">Pistas</text>
+<text class="k" x="654.0" y="355.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="355.8" text-anchor="middle">INT</text>
+<text class="n" x="486.0" y="385.8">Terminales</text>
+<text class="k" x="654.0" y="385.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="385.8" text-anchor="middle">INT</text>
+<text class="n" x="486.0" y="415.8">Hangar</text>
+<text class="k" x="654.0" y="415.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="415.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="486.0" y="445.8">Propietario</text>
+<text class="k" x="654.0" y="445.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="445.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="486.0" y="475.8">Zona_horaria</text>
+<text class="k" x="654.0" y="475.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="475.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="486.0" y="505.8">Telefono</text>
+<text class="k" x="654.0" y="505.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="505.8" text-anchor="middle">VARCHAR(20)</text>
+</g>
+<g class="ent" id="ent-TORRE_CONTROL" data-id="TORRE_CONTROL">
+<rect x="60.0" y="96.0" width="300.0" height="300.0" rx="3" fill="#F8D7DA" stroke="#B85C68" stroke-width="1.4"/>
+<line x1="60.0" y1="126.0" x2="360.0" y2="126.0" stroke="#B85C68" stroke-width="1.2"/>
+<text class="t" x="210.0" y="116.4" text-anchor="middle">TORRE_CONTROL</text>
+<text class="n" x="66.0" y="145.8" text-decoration="underline">ID_Torre</text>
+<text class="k" x="234.0" y="145.8" text-anchor="middle">PK</text>
+<text class="k" x="312.0" y="145.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="175.8" font-style="italic">ID_Aeropuerto</text>
+<text class="k" x="234.0" y="175.8" text-anchor="middle">FK</text>
+<text class="k" x="312.0" y="175.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="205.8">Rastreo_vuelo</text>
+<text class="k" x="234.0" y="205.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="205.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="66.0" y="235.8">Radar</text>
+<text class="k" x="234.0" y="235.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="235.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="66.0" y="265.8">Frecuencia_radio</text>
+<text class="k" x="234.0" y="265.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="265.8" text-anchor="middle">VARCHAR(20)</text>
+<text class="n" x="66.0" y="295.8">Altura_m</text>
+<text class="k" x="234.0" y="295.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="295.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="325.8">Num_controladores</text>
+<text class="k" x="234.0" y="325.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="325.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="355.8">Horario</text>
+<text class="k" x="234.0" y="355.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="355.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="66.0" y="385.8">Estado</text>
+<text class="k" x="234.0" y="385.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="385.8" text-anchor="middle">VARCHAR(30)</text>
+</g>
+<g class="ent" id="ent-AEROLINEA" data-id="AEROLINEA">
+<rect x="900.0" y="96.0" width="300.0" height="390.0" rx="3" fill="#D6EEE8" stroke="#2F6F62" stroke-width="1.4"/>
+<line x1="900.0" y1="126.0" x2="1200.0" y2="126.0" stroke="#2F6F62" stroke-width="1.2"/>
+<text class="t" x="1050.0" y="116.4" text-anchor="middle">AEROLINEA</text>
+<text class="n" x="906.0" y="145.8" text-decoration="underline">ID_Aerolinea</text>
+<text class="k" x="1074.0" y="145.8" text-anchor="middle">PK</text>
+<text class="k" x="1152.0" y="145.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="175.8" font-style="italic">ID_Aeropuerto</text>
+<text class="k" x="1074.0" y="175.8" text-anchor="middle">FK</text>
+<text class="k" x="1152.0" y="175.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="205.8">Nombre</text>
+<text class="k" x="1074.0" y="205.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="205.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="906.0" y="235.8">Codigo_IATA</text>
+<text class="k" x="1074.0" y="235.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="235.8" text-anchor="middle">VARCHAR(2)</text>
+<text class="n" x="906.0" y="265.8" font-weight="700" fill="#B45309">Permiso_operacion</text>
+<text class="k" x="1074.0" y="265.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="265.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="906.0" y="295.8" font-weight="700" fill="#B45309">Autoridad_emisora</text>
+<text class="k" x="1074.0" y="295.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="295.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="906.0" y="325.8" font-weight="700" fill="#B45309">Fecha_permiso</text>
+<text class="k" x="1074.0" y="325.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="325.8" text-anchor="middle">DATE</text>
+<text class="n" x="906.0" y="355.8" font-weight="700" fill="#B45309">Fecha_caducidad_permiso</text>
+<text class="k" x="1074.0" y="355.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="355.8" text-anchor="middle">DATE</text>
+<text class="n" x="906.0" y="385.8">Pais_origen</text>
+<text class="k" x="1074.0" y="385.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="385.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="906.0" y="415.8">Alianza</text>
+<text class="k" x="1074.0" y="415.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="415.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="906.0" y="445.8">Flota_total</text>
+<text class="k" x="1074.0" y="445.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="445.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="475.8">Telefono</text>
+<text class="k" x="1074.0" y="475.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="475.8" text-anchor="middle">VARCHAR(20)</text>
+</g>
+<g class="ent" id="ent-AVION" data-id="AVION">
+<rect x="1320.0" y="96.0" width="300.0" height="420.0" rx="3" fill="#D6EEE8" stroke="#2F6F62" stroke-width="1.4"/>
+<line x1="1320.0" y1="126.0" x2="1620.0" y2="126.0" stroke="#2F6F62" stroke-width="1.2"/>
+<text class="t" x="1470.0" y="116.4" text-anchor="middle">AVION</text>
+<text class="n" x="1326.0" y="145.8" text-decoration="underline">ID_Avion</text>
+<text class="k" x="1494.0" y="145.8" text-anchor="middle">PK</text>
+<text class="k" x="1572.0" y="145.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="175.8" font-style="italic">ID_Aerolinea</text>
+<text class="k" x="1494.0" y="175.8" text-anchor="middle">FK</text>
+<text class="k" x="1572.0" y="175.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="205.8">Matricula</text>
+<text class="k" x="1494.0" y="205.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="205.8" text-anchor="middle">VARCHAR(20)</text>
+<text class="n" x="1326.0" y="235.8">Modelo</text>
+<text class="k" x="1494.0" y="235.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="235.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="1326.0" y="265.8">Fabricante</text>
+<text class="k" x="1494.0" y="265.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="265.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="1326.0" y="295.8">Clase</text>
+<text class="k" x="1494.0" y="295.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="295.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="1326.0" y="325.8">Asientos</text>
+<text class="k" x="1494.0" y="325.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="325.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="355.8">Bano</text>
+<text class="k" x="1494.0" y="355.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="355.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="385.8">GPS</text>
+<text class="k" x="1494.0" y="385.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="385.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="1326.0" y="415.8">Autonomia_km</text>
+<text class="k" x="1494.0" y="415.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="415.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="445.8">Anio_fabricacion</text>
+<text class="k" x="1494.0" y="445.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="445.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="475.8">Horas_vuelo</text>
+<text class="k" x="1494.0" y="475.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="475.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="505.8">Estado</text>
+<text class="k" x="1494.0" y="505.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="505.8" text-anchor="middle">VARCHAR(30)</text>
+</g>
+<g class="ent" id="ent-PILOTO" data-id="PILOTO">
+<rect x="1740.0" y="96.0" width="300.0" height="390.0" rx="3" fill="#D6EEE8" stroke="#2F6F62" stroke-width="1.4"/>
+<line x1="1740.0" y1="126.0" x2="2040.0" y2="126.0" stroke="#2F6F62" stroke-width="1.2"/>
+<text class="t" x="1890.0" y="116.4" text-anchor="middle">PILOTO</text>
+<text class="n" x="1746.0" y="145.8" text-decoration="underline">ID_Piloto</text>
+<text class="k" x="1914.0" y="145.8" text-anchor="middle">PK</text>
+<text class="k" x="1992.0" y="145.8" text-anchor="middle">INT</text>
+<text class="n" x="1746.0" y="175.8" font-style="italic">ID_Aerolinea</text>
+<text class="k" x="1914.0" y="175.8" text-anchor="middle">FK</text>
+<text class="k" x="1992.0" y="175.8" text-anchor="middle">INT</text>
+<text class="n" x="1746.0" y="205.8">Nombre</text>
+<text class="k" x="1914.0" y="205.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="205.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="1746.0" y="235.8">Apellidos</text>
+<text class="k" x="1914.0" y="235.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="235.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="1746.0" y="265.8">Titulo</text>
+<text class="k" x="1914.0" y="265.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="265.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="1746.0" y="295.8">Licencia</text>
+<text class="k" x="1914.0" y="295.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="295.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="1746.0" y="325.8">Tipo_licencia</text>
+<text class="k" x="1914.0" y="325.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="325.8" text-anchor="middle">VARCHAR(20)</text>
+<text class="n" x="1746.0" y="355.8">Fecha_caducidad_licencia</text>
+<text class="k" x="1914.0" y="355.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="355.8" text-anchor="middle">DATE</text>
+<text class="n" x="1746.0" y="385.8">Horas_vuelo</text>
+<text class="k" x="1914.0" y="385.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="385.8" text-anchor="middle">INT</text>
+<text class="n" x="1746.0" y="415.8">Categoria</text>
+<text class="k" x="1914.0" y="415.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="415.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="1746.0" y="445.8">Certificado_medico</text>
+<text class="k" x="1914.0" y="445.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="445.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="1746.0" y="475.8">Telefono</text>
+<text class="k" x="1914.0" y="475.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="475.8" text-anchor="middle">VARCHAR(20)</text>
+</g>
+<g class="ent" id="ent-AZAFATA" data-id="AZAFATA">
+<rect x="1320.0" y="636.0" width="300.0" height="480.0" rx="3" fill="#D6EEE8" stroke="#2F6F62" stroke-width="1.4"/>
+<line x1="1320.0" y1="666.0" x2="1620.0" y2="666.0" stroke="#2F6F62" stroke-width="1.2"/>
+<text class="t" x="1470.0" y="656.4" text-anchor="middle">AZAFATA</text>
+<text class="n" x="1326.0" y="685.8" text-decoration="underline">ID_Azafata</text>
+<text class="k" x="1494.0" y="685.8" text-anchor="middle">PK</text>
+<text class="k" x="1572.0" y="685.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="715.8" font-style="italic">ID_Aerolinea</text>
+<text class="k" x="1494.0" y="715.8" text-anchor="middle">FK</text>
+<text class="k" x="1572.0" y="715.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="745.8">Nombre</text>
+<text class="k" x="1494.0" y="745.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="745.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="1326.0" y="775.8">Apellidos</text>
+<text class="k" x="1494.0" y="775.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="775.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="1326.0" y="805.8">Titulo</text>
+<text class="k" x="1494.0" y="805.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="805.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="1326.0" y="835.8">Licencia_TCP</text>
+<text class="k" x="1494.0" y="835.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="835.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="1326.0" y="865.8">Fecha_caducidad_licencia</text>
+<text class="k" x="1494.0" y="865.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="865.8" text-anchor="middle">DATE</text>
+<text class="n" x="1326.0" y="895.8">Categoria</text>
+<text class="k" x="1494.0" y="895.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="895.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="1326.0" y="925.8">Horas_vuelo</text>
+<text class="k" x="1494.0" y="925.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="925.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="955.8">Primeros_auxilios</text>
+<text class="k" x="1494.0" y="955.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="955.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="1326.0" y="985.8">Evacuacion</text>
+<text class="k" x="1494.0" y="985.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="985.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="1326.0" y="1015.8">Mercancias_peligrosas</text>
+<text class="k" x="1494.0" y="1015.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="1015.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="1326.0" y="1045.8">Talla_uniforme</text>
+<text class="k" x="1494.0" y="1045.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="1045.8" text-anchor="middle">VARCHAR(10)</text>
+<text class="n" x="1326.0" y="1075.8">Reconocimiento_medico</text>
+<text class="k" x="1494.0" y="1075.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="1075.8" text-anchor="middle">DATE</text>
+<text class="n" x="1326.0" y="1105.8">Telefono</text>
+<text class="k" x="1494.0" y="1105.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="1105.8" text-anchor="middle">VARCHAR(20)</text>
+</g>
+<g class="ent" id="ent-IDIOMA" data-id="IDIOMA">
+<rect x="1740.0" y="636.0" width="300.0" height="120.0" rx="3" fill="#D6EEE8" stroke="#2F6F62" stroke-width="1.4"/>
+<line x1="1740.0" y1="666.0" x2="2040.0" y2="666.0" stroke="#2F6F62" stroke-width="1.2"/>
+<text class="t" x="1890.0" y="656.4" text-anchor="middle">IDIOMA</text>
+<text class="n" x="1746.0" y="685.8" text-decoration="underline">ID_Idioma</text>
+<text class="k" x="1914.0" y="685.8" text-anchor="middle">PK</text>
+<text class="k" x="1992.0" y="685.8" text-anchor="middle">INT</text>
+<text class="n" x="1746.0" y="715.8">Codigo</text>
+<text class="k" x="1914.0" y="715.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="715.8" text-anchor="middle">VARCHAR(5)</text>
+<text class="n" x="1746.0" y="745.8">Nombre</text>
+<text class="k" x="1914.0" y="745.8" text-anchor="middle"></text>
+<text class="k" x="1992.0" y="745.8" text-anchor="middle">VARCHAR(50)</text>
+</g>
+<g class="ent" id="ent-AZAFATA_IDIOMA" data-id="AZAFATA_IDIOMA">
+<rect x="1320.0" y="1236.0" width="300.0" height="180.0" rx="3" fill="#D6EEE8" stroke="#2F6F62" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="1320.0" y1="1266.0" x2="1620.0" y2="1266.0" stroke="#2F6F62" stroke-width="1.2"/>
+<text class="t" x="1470.0" y="1256.4" text-anchor="middle">AZAFATA_IDIOMA</text>
+<text class="n" x="1326.0" y="1285.8" text-decoration="underline">ID_Azafata</text>
+<text class="k" x="1494.0" y="1285.8" text-anchor="middle">PK/FK</text>
+<text class="k" x="1572.0" y="1285.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="1315.8" text-decoration="underline">ID_Idioma</text>
+<text class="k" x="1494.0" y="1315.8" text-anchor="middle">PK/FK</text>
+<text class="k" x="1572.0" y="1315.8" text-anchor="middle">INT</text>
+<text class="n" x="1326.0" y="1345.8">Nivel</text>
+<text class="k" x="1494.0" y="1345.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="1345.8" text-anchor="middle">VARCHAR(10)</text>
+<text class="n" x="1326.0" y="1375.8">Certificado</text>
+<text class="k" x="1494.0" y="1375.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="1375.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="1326.0" y="1405.8">Fecha_acreditacion</text>
+<text class="k" x="1494.0" y="1405.8" text-anchor="middle"></text>
+<text class="k" x="1572.0" y="1405.8" text-anchor="middle">DATE</text>
+</g>
+<g class="ent" id="ent-AGENCIA_VIAJES" data-id="AGENCIA_VIAJES">
+<rect x="60.0" y="636.0" width="300.0" height="300.0" rx="3" fill="#FBEAD2" stroke="#A66A1F" stroke-width="1.4"/>
+<line x1="60.0" y1="666.0" x2="360.0" y2="666.0" stroke="#A66A1F" stroke-width="1.2"/>
+<text class="t" x="210.0" y="656.4" text-anchor="middle">AGENCIA_VIAJES</text>
+<text class="n" x="66.0" y="685.8" text-decoration="underline">ID_Agencia</text>
+<text class="k" x="234.0" y="685.8" text-anchor="middle">PK</text>
+<text class="k" x="312.0" y="685.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="715.8">Codigo</text>
+<text class="k" x="234.0" y="715.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="715.8" text-anchor="middle">VARCHAR(20)</text>
+<text class="n" x="66.0" y="745.8">Nombre</text>
+<text class="k" x="234.0" y="745.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="745.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="66.0" y="775.8">Direccion</text>
+<text class="k" x="234.0" y="775.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="775.8" text-anchor="middle">VARCHAR(250)</text>
+<text class="n" x="66.0" y="805.8">Telefono</text>
+<text class="k" x="234.0" y="805.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="805.8" text-anchor="middle">VARCHAR(20)</text>
+<text class="n" x="66.0" y="835.8">Email</text>
+<text class="k" x="234.0" y="835.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="835.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="66.0" y="865.8">Comision</text>
+<text class="k" x="234.0" y="865.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="865.8" text-anchor="middle">DECIMAL(5,2)</text>
+<text class="n" x="66.0" y="895.8">Venta_boletos</text>
+<text class="k" x="234.0" y="895.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="895.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="925.8">Fecha_alta</text>
+<text class="k" x="234.0" y="925.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="925.8" text-anchor="middle">DATE</text>
+</g>
+<g class="ent" id="ent-VUELO" data-id="VUELO">
+<rect x="900.0" y="636.0" width="300.0" height="420.0" rx="3" fill="#D6E4F2" stroke="#2A5C8A" stroke-width="1.4"/>
+<line x1="900.0" y1="666.0" x2="1200.0" y2="666.0" stroke="#2A5C8A" stroke-width="1.2"/>
+<text class="t" x="1050.0" y="656.4" text-anchor="middle">VUELO</text>
+<text class="n" x="906.0" y="685.8" text-decoration="underline">ID_Vuelo</text>
+<text class="k" x="1074.0" y="685.8" text-anchor="middle">PK</text>
+<text class="k" x="1152.0" y="685.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="715.8" font-style="italic">ID_Avion</text>
+<text class="k" x="1074.0" y="715.8" text-anchor="middle">FK</text>
+<text class="k" x="1152.0" y="715.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="745.8" font-style="italic">ID_Piloto</text>
+<text class="k" x="1074.0" y="745.8" text-anchor="middle">FK</text>
+<text class="k" x="1152.0" y="745.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="775.8" font-style="italic">ID_Aerolinea</text>
+<text class="k" x="1074.0" y="775.8" text-anchor="middle">FK</text>
+<text class="k" x="1152.0" y="775.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="805.8" font-style="italic">ID_Agencia</text>
+<text class="k" x="1074.0" y="805.8" text-anchor="middle">FK</text>
+<text class="k" x="1152.0" y="805.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="835.8" font-style="italic">ID_Torre</text>
+<text class="k" x="1074.0" y="835.8" text-anchor="middle">FK</text>
+<text class="k" x="1152.0" y="835.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="865.8" font-style="italic" font-weight="700" fill="#B45309">ID_Aeropuerto_Inicio</text>
+<text class="k" x="1074.0" y="865.8" text-anchor="middle">FK</text>
+<text class="k" x="1152.0" y="865.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="895.8" font-style="italic" font-weight="700" fill="#B45309">ID_Aeropuerto_Destino</text>
+<text class="k" x="1074.0" y="895.8" text-anchor="middle">FK</text>
+<text class="k" x="1152.0" y="895.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="925.8">Numero_vuelo</text>
+<text class="k" x="1074.0" y="925.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="925.8" text-anchor="middle">VARCHAR(10)</text>
+<text class="n" x="906.0" y="955.8">Duracion</text>
+<text class="k" x="1074.0" y="955.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="955.8" text-anchor="middle">TIME</text>
+<text class="n" x="906.0" y="985.8">Distancia_km</text>
+<text class="k" x="1074.0" y="985.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="985.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="1015.8">Plazas_libres</text>
+<text class="k" x="1074.0" y="1015.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="1015.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="1045.8">Estado</text>
+<text class="k" x="1074.0" y="1045.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="1045.8" text-anchor="middle">VARCHAR(30)</text>
+</g>
+<g class="ent" id="ent-CALENDARIO_VUELOS" data-id="CALENDARIO_VUELOS">
+<rect x="480.0" y="636.0" width="300.0" height="270.0" rx="3" fill="#D6E4F2" stroke="#2A5C8A" stroke-width="1.4"/>
+<line x1="480.0" y1="666.0" x2="780.0" y2="666.0" stroke="#2A5C8A" stroke-width="1.2"/>
+<text class="t" x="630.0" y="656.4" text-anchor="middle">CALENDARIO_VUELOS</text>
+<text class="n" x="486.0" y="685.8" text-decoration="underline">ID_Calendario</text>
+<text class="k" x="654.0" y="685.8" text-anchor="middle">PK</text>
+<text class="k" x="732.0" y="685.8" text-anchor="middle">INT</text>
+<text class="n" x="486.0" y="715.8" font-style="italic">ID_Vuelo</text>
+<text class="k" x="654.0" y="715.8" text-anchor="middle">FK</text>
+<text class="k" x="732.0" y="715.8" text-anchor="middle">INT</text>
+<text class="n" x="486.0" y="745.8">Horario_vuelo</text>
+<text class="k" x="654.0" y="745.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="745.8" text-anchor="middle">DATETIME</text>
+<text class="n" x="486.0" y="775.8">Fecha_salida</text>
+<text class="k" x="654.0" y="775.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="775.8" text-anchor="middle">DATETIME</text>
+<text class="n" x="486.0" y="805.8">Fecha_llegada</text>
+<text class="k" x="654.0" y="805.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="805.8" text-anchor="middle">DATETIME</text>
+<text class="n" x="486.0" y="835.8">Puerta_embarque</text>
+<text class="k" x="654.0" y="835.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="835.8" text-anchor="middle">VARCHAR(10)</text>
+<text class="n" x="486.0" y="865.8">Terminal</text>
+<text class="k" x="654.0" y="865.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="865.8" text-anchor="middle">VARCHAR(10)</text>
+<text class="n" x="486.0" y="895.8">Estado</text>
+<text class="k" x="654.0" y="895.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="895.8" text-anchor="middle">VARCHAR(30)</text>
+</g>
+<g class="ent" id="ent-VUELO_AZAFATA" data-id="VUELO_AZAFATA">
+<rect x="900.0" y="1236.0" width="300.0" height="180.0" rx="3" fill="#D6E4F2" stroke="#2A5C8A" stroke-width="1.4" stroke-dasharray="7 4"/>
+<line x1="900.0" y1="1266.0" x2="1200.0" y2="1266.0" stroke="#2A5C8A" stroke-width="1.2"/>
+<text class="t" x="1050.0" y="1256.4" text-anchor="middle">VUELO_AZAFATA</text>
+<text class="n" x="906.0" y="1285.8" text-decoration="underline">ID_Vuelo</text>
+<text class="k" x="1074.0" y="1285.8" text-anchor="middle">PK/FK</text>
+<text class="k" x="1152.0" y="1285.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="1315.8" text-decoration="underline">ID_Azafata</text>
+<text class="k" x="1074.0" y="1315.8" text-anchor="middle">PK/FK</text>
+<text class="k" x="1152.0" y="1315.8" text-anchor="middle">INT</text>
+<text class="n" x="906.0" y="1345.8">Rol</text>
+<text class="k" x="1074.0" y="1345.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="1345.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="906.0" y="1375.8">Posicion_cabina</text>
+<text class="k" x="1074.0" y="1375.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="1375.8" text-anchor="middle">VARCHAR(20)</text>
+<text class="n" x="906.0" y="1405.8">Horas_servicio</text>
+<text class="k" x="1074.0" y="1405.8" text-anchor="middle"></text>
+<text class="k" x="1152.0" y="1405.8" text-anchor="middle">DECIMAL(5,2)</text>
+</g>
+<g class="ent" id="ent-PASAJERO" data-id="PASAJERO">
+<rect x="480.0" y="1236.0" width="300.0" height="360.0" rx="3" fill="#FBEAD2" stroke="#A66A1F" stroke-width="1.4"/>
+<line x1="480.0" y1="1266.0" x2="780.0" y2="1266.0" stroke="#A66A1F" stroke-width="1.2"/>
+<text class="t" x="630.0" y="1256.4" text-anchor="middle">PASAJERO</text>
+<text class="n" x="486.0" y="1285.8" text-decoration="underline">ID_Pasajero</text>
+<text class="k" x="654.0" y="1285.8" text-anchor="middle">PK</text>
+<text class="k" x="732.0" y="1285.8" text-anchor="middle">INT</text>
+<text class="n" x="486.0" y="1315.8" font-style="italic">ID_Vuelo</text>
+<text class="k" x="654.0" y="1315.8" text-anchor="middle">FK</text>
+<text class="k" x="732.0" y="1315.8" text-anchor="middle">INT</text>
+<text class="n" x="486.0" y="1345.8">Nombre</text>
+<text class="k" x="654.0" y="1345.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1345.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="486.0" y="1375.8">Apellidos</text>
+<text class="k" x="654.0" y="1375.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1375.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="486.0" y="1405.8">Pasaporte</text>
+<text class="k" x="654.0" y="1405.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1405.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="486.0" y="1435.8">Nacionalidad</text>
+<text class="k" x="654.0" y="1435.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1435.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="486.0" y="1465.8">Documentacion</text>
+<text class="k" x="654.0" y="1465.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1465.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="486.0" y="1495.8">Fecha_nacimiento</text>
+<text class="k" x="654.0" y="1495.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1495.8" text-anchor="middle">DATE</text>
+<text class="n" x="486.0" y="1525.8">Email</text>
+<text class="k" x="654.0" y="1525.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1525.8" text-anchor="middle">VARCHAR(100)</text>
+<text class="n" x="486.0" y="1555.8">Telefono</text>
+<text class="k" x="654.0" y="1555.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1555.8" text-anchor="middle">VARCHAR(20)</text>
+<text class="n" x="486.0" y="1585.8">Maleta</text>
+<text class="k" x="654.0" y="1585.8" text-anchor="middle"></text>
+<text class="k" x="732.0" y="1585.8" text-anchor="middle">INT</text>
+</g>
+<g class="ent" id="ent-BOLETO" data-id="BOLETO">
+<rect x="60.0" y="1236.0" width="300.0" height="330.0" rx="3" fill="#FBEAD2" stroke="#A66A1F" stroke-width="1.4"/>
+<line x1="60.0" y1="1266.0" x2="360.0" y2="1266.0" stroke="#A66A1F" stroke-width="1.2"/>
+<text class="t" x="210.0" y="1256.4" text-anchor="middle">BOLETO</text>
+<text class="n" x="66.0" y="1285.8" text-decoration="underline">ID_Boleto</text>
+<text class="k" x="234.0" y="1285.8" text-anchor="middle">PK</text>
+<text class="k" x="312.0" y="1285.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="1315.8" font-style="italic">ID_Pasajero</text>
+<text class="k" x="234.0" y="1315.8" text-anchor="middle">FK</text>
+<text class="k" x="312.0" y="1315.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="1345.8" font-style="italic">ID_Vuelo</text>
+<text class="k" x="234.0" y="1345.8" text-anchor="middle">FK</text>
+<text class="k" x="312.0" y="1345.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="1375.8" font-style="italic">ID_Agencia</text>
+<text class="k" x="234.0" y="1375.8" text-anchor="middle">FK</text>
+<text class="k" x="312.0" y="1375.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="1405.8">Localizador</text>
+<text class="k" x="234.0" y="1405.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1405.8" text-anchor="middle">VARCHAR(10)</text>
+<text class="n" x="66.0" y="1435.8">Clase</text>
+<text class="k" x="234.0" y="1435.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1435.8" text-anchor="middle">VARCHAR(30)</text>
+<text class="n" x="66.0" y="1465.8">Asiento</text>
+<text class="k" x="234.0" y="1465.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1465.8" text-anchor="middle">VARCHAR(5)</text>
+<text class="n" x="66.0" y="1495.8">Precio</text>
+<text class="k" x="234.0" y="1495.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1495.8" text-anchor="middle">DECIMAL(10,2)</text>
+<text class="n" x="66.0" y="1525.8">Fecha_emision</text>
+<text class="k" x="234.0" y="1525.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1525.8" text-anchor="middle">DATE</text>
+<text class="n" x="66.0" y="1555.8">Estado</text>
+<text class="k" x="234.0" y="1555.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1555.8" text-anchor="middle">VARCHAR(30)</text>
+</g>
+<g class="ent" id="ent-CHECK_IN" data-id="CHECK_IN">
+<rect x="60.0" y="1716.0" width="300.0" height="270.0" rx="3" fill="#FBEAD2" stroke="#A66A1F" stroke-width="1.4"/>
+<line x1="60.0" y1="1746.0" x2="360.0" y2="1746.0" stroke="#A66A1F" stroke-width="1.2"/>
+<text class="t" x="210.0" y="1736.4" text-anchor="middle">CHECK_IN</text>
+<text class="n" x="66.0" y="1765.8" text-decoration="underline">ID_CheckIn</text>
+<text class="k" x="234.0" y="1765.8" text-anchor="middle">PK</text>
+<text class="k" x="312.0" y="1765.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="1795.8" font-style="italic">ID_Pasajero</text>
+<text class="k" x="234.0" y="1795.8" text-anchor="middle">FK</text>
+<text class="k" x="312.0" y="1795.8" text-anchor="middle">INT</text>
+<text class="n" x="66.0" y="1825.8">Escaner</text>
+<text class="k" x="234.0" y="1825.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1825.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="66.0" y="1855.8">Banda_maletas</text>
+<text class="k" x="234.0" y="1855.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1855.8" text-anchor="middle">VARCHAR(50)</text>
+<text class="n" x="66.0" y="1885.8">Mostrador</text>
+<text class="k" x="234.0" y="1885.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1885.8" text-anchor="middle">VARCHAR(10)</text>
+<text class="n" x="66.0" y="1915.8">Fecha_hora</text>
+<text class="k" x="234.0" y="1915.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1915.8" text-anchor="middle">DATETIME</text>
+<text class="n" x="66.0" y="1945.8">Peso_equipaje</text>
+<text class="k" x="234.0" y="1945.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1945.8" text-anchor="middle">DECIMAL(5,2)</text>
+<text class="n" x="66.0" y="1975.8">Estado</text>
+<text class="k" x="234.0" y="1975.8" text-anchor="middle"></text>
+<text class="k" x="312.0" y="1975.8" text-anchor="middle">VARCHAR(30)</text>
+</g>
+</svg>
