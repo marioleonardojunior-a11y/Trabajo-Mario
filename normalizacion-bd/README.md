@@ -23,6 +23,17 @@ método de las dos referencias en video (1FN, 2FN y 3FN de Edgar F. Codd).
    y al artículo (`CODIGO_ARTICULO` → `FN2.CODIGO`), guardando solo lo que
    depende de esa transacción en concreto: fecha, cantidad y forma de pago.
 
+## Claves
+
+Notación igual a la del modelo del aeropuerto en este repo: `PK` clave
+primaria (negrita y subrayada), `FK` clave ajena (cursiva).
+
+| Tabla | PK | FK |
+|---|---|---|
+| FN1 | `NUMERO` | — |
+| FN2 - ARTICULO | `CODIGO` | — |
+| FN3 - FACTURA | `ID_FACTURA` | `NUMERO` → FN1.NUMERO · `CODIGO_ARTICULO` → FN2.CODIGO |
+
 ## Nota sobre los datos de origen
 
 Las filas 11 y 12 (alumno matrícula 45) tienen el mismo `ITEM FACTURA` (1) y
